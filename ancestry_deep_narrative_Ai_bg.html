@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+
+<html lang="bg">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>Ай Мацушита — Разкопката, разказна версия</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --parchment:#f5efe4;--parchment-dark:#ede3d0;--ink:#1c1610;--ink-mid:#4a3f30;
+  --ink-light:#8a7a65;--accent:#7a3a1a;--accent-light:#c4845a;--gold:#b89a5a;
+  --gold-light:#e8d5a0;--steppe:#6b8a6b;--sea:#3a6b8a;--stone:#8a8a7a;
+  --cinnabar:#8a2a1a;--era-line:#c8b89a;--east:#2a6b5a;
+}
+body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.9}
+
+.lang-bar{position:fixed;top:1rem;right:1.2rem;z-index:200;display:flex;gap:.4rem}
+.lang-btn{font-family:'Inter',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-decoration:none;padding:.3rem .7rem;border-radius:3px;background:rgba(28,22,16,.85);color:var(--ink-light);border:1px solid #3a3020;backdrop-filter:blur(4px);transition:color .15s,border-color .15s}
+.lang-btn:hover{color:var(--gold-light);border-color:var(--gold)}
+.lang-btn--active{color:var(--gold);border-color:var(--gold);pointer-events:none}
+
+.cover{background:var(--ink);color:var(--parchment);padding:6rem 4rem 5rem;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(255,255,255,.015) 40px,rgba(255,255,255,.015) 41px);pointer-events:none}
+.cover-eyebrow{font-family:'Inter',sans-serif;font-size:.7rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.cover h1{font-size:3.5rem;font-weight:400;letter-spacing:-.02em;color:var(--parchment);line-height:1.1;margin-bottom:.5rem}
+.cover-sub{font-size:1.3rem;font-style:italic;color:var(--gold-light);margin-bottom:.8rem}
+.cover-sub2{font-family:'Inter',sans-serif;font-size:.78rem;color:#a09070;letter-spacing:.08em;margin-bottom:3.5rem}
+.cover-meta{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-light);border-top:1px solid #3a3020;padding-top:1.5rem;display:flex;gap:2.5rem;flex-wrap:wrap}
+.cover-stat{display:flex;flex-direction:column}
+.cover-stat-val{font-size:1.8rem;font-weight:600;color:var(--gold-light);font-family:'EB Garamond',serif}
+.cover-stat-label{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-light)}
+
+.nav-sidebar{position:fixed;left:0;top:0;bottom:0;width:200px;background:var(--ink);padding:2rem 1rem;overflow-y:auto;z-index:100}
+.nav-sidebar h4{font-family:'Inter',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;padding-bottom:.6rem;border-bottom:1px solid #3a3020}
+.nav-link{display:block;font-family:'Inter',sans-serif;font-size:.73rem;color:var(--ink-light);text-decoration:none;padding:.3rem .4rem;border-radius:3px;margin-bottom:.1rem;line-height:1.4;transition:color .15s,background .15s}
+.nav-link:hover{color:var(--gold-light);background:rgba(255,255,255,.05)}
+.nav-divider{border:none;border-top:1px solid #2a2218;margin:.8rem 0}
+.main-content{margin-left:200px}
+
+.era-block{display:flex;gap:0;padding:3.5rem 4rem 3.5rem 0;border-bottom:1px solid var(--parchment-dark);max-width:1100px;margin:0 auto}
+.era-marker{width:120px;flex-shrink:0;position:relative;padding-top:.35rem;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.era-marker::before{content:'';position:absolute;left:50%;top:0;bottom:-3.5rem;width:1px;background:var(--era-line);transform:translateX(-50%);z-index:0}
+.era-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid var(--parchment);box-shadow:0 0 0 3px var(--gold);align-self: center;z-index:1;flex-shrink:0}
+.era-dot--mid{background:var(--steppe);box-shadow:0 0 0 3px var(--steppe)}
+.era-dot--ancient{background:var(--stone);box-shadow:0 0 0 3px var(--stone)}
+.era-dot--special{background:var(--accent);box-shadow:0 0 0 3px var(--accent)}
+.era-label{font-family:'Inter',sans-serif;font-size:.62rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-light);text-align:center;line-height:1.4;background-color: var(--parchment);z-index:1}
+.era-content{flex:1;padding-left:2.5rem}
+.era-content h2{font-size:1.7rem;font-weight:600;color:var(--ink);margin-bottom:1.2rem;letter-spacing:-.01em;line-height:1.2}
+.era-content p{margin-bottom:1.1rem;color:var(--ink-mid);font-size:1rem;line-height:1.85}
+.sub-heading{font-size:1.15rem;font-weight:600;color:var(--ink);margin:2rem 0 .8rem;padding-bottom:.3rem;border-bottom:1px solid var(--parchment-dark)}
+.descent-note{font-style:italic;color:var(--ink-light)!important;font-size:.95rem!important;margin-bottom:1.6rem!important;padding-bottom:1rem;border-bottom:1px dashed var(--era-line)}
+
+.insight-box{background:var(--parchment-dark);border-left:4px solid var(--gold);padding:1.1rem 1.4rem;margin:1.5rem 0;border-radius:0 6px 6px 0}
+.insight-box--final{background:var(--ink);color:var(--parchment);border-color:var(--gold)}
+.insight-label{font-family:'Inter',sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.plain-box{background:rgba(58,107,138,.07);border-left:4px solid var(--sea);padding:1.1rem 1.4rem;margin:1.6rem 0;border-radius:0 6px 6px 0;color:var(--ink-mid)}
+.plain-box strong{color:var(--ink);font-weight:600}
+.plain-box em{font-style:italic;color:var(--ink)}
+.plain-box mark{background:var(--gold-light);color:var(--ink);padding:.05em .25em;border-radius:3px;font-style:normal}
+.plain-label{font-family:'Inter',sans-serif;font-style:normal;font-size:.63rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sea);display:block;margin-bottom:.45rem}
+.insight-label--white{color:var(--gold-light)}
+.equation{font-family:'Inter',sans-serif;font-size:.88rem;line-height:2.1;color:var(--gold-light)}
+.equation strong{color:#fff;font-size:1rem}
+
+.dist-table{width:100%;border-collapse:collapse;font-size:.85rem;margin:1.2rem 0}
+.dist-table th{font-family:'Inter',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-light);padding:.4rem .5rem;border-bottom:2px solid var(--parchment-dark);text-align:left}
+.dist-table td{padding:.32rem .5rem;border-bottom:1px solid var(--parchment-dark);vertical-align:middle}
+.dist-table tr:first-child td{font-weight:600;color:var(--ink)}
+.dist-bar-bg{width:160px;height:6px;background:var(--parchment-dark);border-radius:3px;display:inline-block;vertical-align:middle;margin-right:.5rem}
+.dist-bar-fill{height:100%;border-radius:3px;background:var(--gold);display:block}
+.dist-bar-fill--steppe{background:var(--steppe)}
+.dist-bar-fill--stone{background:var(--stone)}
+.dist-val{font-family:'Inter',monospace;font-size:.78rem;color:var(--ink-light)}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:1.5rem 0}
+.table-heading{font-family:'Inter',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-light);margin-bottom:.6rem}
+.data-table{width:100%;border-collapse:collapse;font-size:.88rem}
+.data-table td{padding:.3rem .4rem;border-bottom:1px solid var(--parchment-dark);vertical-align:middle}
+.pct-cell{width:70%}
+.pct-bar{display:inline-block;height:6px;background:var(--gold);border-radius:3px;vertical-align:middle;margin-right:.4rem;opacity:.75}
+.pct-val{font-family:'Inter',sans-serif;font-size:.8rem;color:var(--ink-light)}
+
+.snp-table-wrap{margin:1.5rem 0;overflow-x:auto}
+.snp-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.snp-table th{font-family:'Inter',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-light);padding:.4rem .5rem;border-bottom:2px solid var(--parchment-dark);text-align:left}
+.snp-table td{padding:.35rem .5rem;border-bottom:1px solid var(--parchment-dark);vertical-align:top}
+.snp-rsid{font-family:'Inter',monospace;font-size:.78rem;color:var(--accent)}
+.snp-gene{font-family:'Inter',sans-serif;font-weight:600;font-size:.82rem}
+.snp-geno{font-family:'Inter',monospace;font-weight:700;font-size:.9rem}
+.snp-found{color:var(--steppe)}
+.snp-missing{color:var(--ink-light);font-weight:400;font-size:.78rem}
+.snp-desc{font-size:.82rem;color:var(--ink-light)}
+
+.disclaimer{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-light);background:var(--parchment-dark);padding:1rem 1.4rem;margin:0;line-height:1.6;border-top:1px solid var(--era-line)}
+
+/* ═══ GENETIC STRATIGRAPHY — CHRONOLOGICAL FIELD ═══ */
+.genetic-stratigraphy{margin:3.5rem 0 0;padding:1.5rem 0 0;background:transparent;border:none;border-radius:0}
+.strat-intro{max-width:720px;margin:0 auto 3rem;text-align:center}
+.strat-kicker{display:block;font-family:'Inter',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.35rem}
+.strat-intro h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin-bottom:.5rem}
+.strat-intro p{color:var(--ink-light);font-size:.95rem;line-height:1.6}
+.band-label{min-width:0}
+.band-label strong{display:block;font-size:.84rem;line-height:1.2;font-weight:600}
+.band-label span{display:block;margin-top:.12rem;font-size:.66rem;line-height:1.25;color:var(--ink-light)}
+.band-distance{flex-shrink:0;font-family:'Inter',sans-serif;font-size:.63rem;color:var(--ink-light);white-space:nowrap}
+.band-slavic{border-left-color:var(--cinnabar)}.band-thracian{border-left-color:var(--accent)}.band-modern{border-left-color:var(--gold)}
+.band-steppe{border-left-color:var(--steppe)}
+.band-farmer{border-left-color:var(--sea)}
+.band-whg{border-left-color:var(--stone)}
+.band-ehg{border-left-color:#5a7a5a}.band-chg{border-left-color:#7a6a4a}
+.band-deep{min-height:70px;background:rgba(28,22,16,.035);border:none;border-left:4px solid var(--ink);box-shadow:none}
+.deep-note{max-width:430px;margin-left:auto;font-size:.66rem;line-height:1.4;color:var(--ink-light);font-style:italic}
+@media (max-width:700px){
+.genetic-stratigraphy{padding:2rem 0 2.5rem}
+.band-label strong{font-size:.75rem}.band-label span{font-size:.60rem}.band-distance{font-size:.56rem}.deep-note{display:none}}
+ 
+.strata-zone{position:absolute;left:0;width:100%}
+.strata-zone--modern{background:var(--gold)}
+.strata-zone--slavic{background:var(--cinnabar)}.strata-zone--thracian{background:var(--accent)}
+.strata-zone--steppe{background:var(--steppe)}.strata-zone--farmer{background:var(--sea)}
+.strata-zone--whg{background:var(--stone)}.strata-zone--ehg{background:#5a7a5a}.strata-zone--chg{background:#7a6a4a}
+.strata-zone--deep{background:var(--ink)}
+
+/* ═══════════════════════════════════════════════════════════════
+   GENETIC STRATIGRAPHY — DUAL LINEAGE
+   ═══════════════════════════════════════════════════════════════ */
+.genetic-stratigraphy { margin: 3.5rem 0 0rem; padding: 2.5rem 0 0rem; background: transparent; border: none; --rail-w: 10px; --hg-w: 15px; --axis-w: 120px; }
+
+/* ── INTRO ── */
+.strat-intro { max-width: 720px; margin: 0 auto 2.5rem; text-align: center; }
+.strat-kicker { display: block; font-family: 'Inter', sans-serif; font-size: .68rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: .35rem; }
+.strat-intro h2 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); margin-bottom: .5rem; }
+.strat-intro p { color: var(--ink-light); font-size: .95rem; line-height: 1.6; }
+
+/* ── SHARED MAP CONTAINER ── */
+.dual-heads, .dual-field { --axis-half: 60px; max-width: 1100px; margin: 0 auto; position: relative; }
+
+/* ── COLUMN HEADERS ── */
+.dual-heads { display: grid; grid-template-columns: 1fr calc(var(--axis-half) * 2) 1fr; align-items: end; margin-bottom: 1rem; max-width: 920px; padding: 0 2rem; box-sizing: border-box; }
+.dual-head strong { display: block; font-size: .9rem; letter-spacing: .04em; }
+.dual-head span { display: block; font-size: 1rem; color: var(--ink-light); margin-top: .15rem; }
+.dual-head--paternal { text-align: right; padding-right: 1rem; }
+.dual-head--time { position: relative; top: auto; left: auto; margin-bottom: 1rem; text-align: center; font-family: Inter, sans-serif; font-size: 0.7rem; letter-spacing: 0.1em; color: var(--ink-light); }
+
+/* ── MAIN STRATIGRAPHY FIELD ── */
+.dual-field { position: relative; z-index: 5; width: 100%; height: 1900px; --rail-w: 10px; --hg-w: 15px; --axis-w: 120px; --card-inset: 28px; --line-width: 55%; --connector-w: 24px; }
+.summary-images-container { display: flex; flex-direction: column; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 2.35rem 1.5rem; position: absolute; top: 46%; left: -8.25rem; transform: translate(-50%, -50%); width: max-content; z-index: 5; }
+.summary-image { display: flex; flex-direction: column; align-items: center; width: 140px; flex-shrink: 0; }
+.summary-image img { width: 130px; height: 130px; object-fit: contain; object-position: center top; background: #f5f0e6; box-sizing: border-box; display: block; }
+.summary-image-text { margin-top: 0.55rem; color: var(--ink, #3c3226); font-weight: 600; text-align: center; font-size: 0.78rem; line-height: 1.25; letter-spacing: 0.02em; z-index: 5;background-color: var(--parchment); }
+.summary-image--portrait { width: 180px; margin: 1rem 0 0 0; }
+.summary-image--portrait img { width: 160px; height: 150px; object-fit: contain; object-position: center top; background: #f5f0e6; box-sizing: border-box; display: block; z-index: 5; }
+.summary-image--portrait .summary-image-text { margin-top: 0.55rem; }
+
+/* ── TIMELINE MARKERS ── */
+.dual-marker { position: absolute; inset: 0; z-index: auto; pointer-events: none; }
+.marker-left { position: absolute; right: calc(var(--rail-w) + var(--hg-w)); width: calc(var(--rail-w) + var(--line-width) + 50px); border-top: 1px dotted var(--era-line); z-index: 0; }
+.marker-bc { position: absolute; right: calc(var(--rail-w) + var(--hg-w) + -45px); width: 50px; border-top: 1px dotted var(--era-line); z-index: 0; }
+.dual-marker > span { position: absolute; left: auto; right: calc(var(--rail-w) + var(--hg-w) - 80px); width: var(--axis-w); transform: translateY(-50%); text-align: center; font-family: 'Inter', sans-serif; font-size: .65rem; font-weight: 600; letter-spacing: .05em; color: var(--ink-light); white-space: nowrap; z-index: 2; background: rgba(245, 239, 228, .95); padding: 0 .35rem; box-sizing: border-box; }
+
+/* ── LINEAGE COLUMNS ── */
+.dual-col { position: absolute; top: 0; bottom: 0; width: calc(50% - var(--axis-half)); z-index: 1; }
+.dual-col--p { right: 0; width: calc(50% - var(--axis-half)); }
+
+/* ── STRATIGRAPHIC RAILS ── */
+.dual-rail { position: absolute; top: 0; bottom: 0; width: var(--rail-w); min-height: 100%; z-index: 10; border-radius: 3px; overflow: hidden; background: transparent; display: block; }
+.dual-col--p .dual-rail { right: 0; background: transparent; }
+
+/* ── STRATIGRAPHIC BANDS ── */
+.strata-zone { position: absolute; left: 0; width: 100%; min-height: 1px; box-shadow: inset 0 1px 0 rgba(245, 239, 228, .75); }
+.strata-zone--modern { background: var(--gold); }
+.strata-zone--slavic { background: var(--cinnabar); }
+.strata-zone--byzantine { background: #6b3a5c; }
+.strata-zone--thracian { background: var(--accent); }
+.strata-zone--steppe { background: #7a5a8a; }
+.strata-zone--farmer { background: var(--sea); }
+.strata-zone--eastasia { background: #d08a5b; }
+.strata-zone--jomon { background: var(--east); }
+.strata-zone--hg { background-color: #b9c0c7; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.45) 0px, rgba(255,255,255,.45) 2px, transparent 2px, transparent 8px); }
+.strata-zone--whg { background: #8fa3ac; }
+.strata-zone--ehg { background: #4a7a52; }
+.strata-zone--chg { background: #7a6a4a; }
+.strata-zone--deep { background: var(--ink); }
+.strata-zone--deep2 { background-color: #4a3d31; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.45) 0px, rgba(255,255,255,.45) 2px, transparent 2px, transparent 8px); }
+.strata-zone--grey { background: grey; }
+.strata-tick { position: absolute; left: -4px; width: calc(var(--rail-w) + 8px); height: 2px; background: var(--ink-light); opacity: .9; z-index: 2; }
+.strat-map-wrap { position: relative; width: 100%; max-width: 920px; margin: 0 auto; padding: 0 2rem; box-sizing: border-box; }
+.annotation-lane { position: absolute; left: 2rem; top: 0; bottom: 0; width: 50px; z-index: 5; pointer-events: none; }
+
+/* ── HUNTER-GATHERER SUB-LANES ── */
+.dual-hg-block { position: absolute; top: 0; bottom: 0; z-index: 2; }
+.dual-col--p .dual-hg-block { right: var(--rail-w); }
+.dual-col--m .dual-hg-block { left: var(--rail-w); }
+.dual-hg-lane { position: absolute; top: 0; bottom: 0; width: 5px; border-radius: 2px; overflow: hidden; }
+.dual-hg-lane--0 { left: 0; }
+.dual-hg-lane--1 { left: 5px; }
+.dual-hg-lane--2 { left: 10px; }
+.dual-hg-lane--3 { left: -5px; }
+
+/* ── ANCESTRY CARDS ── */
+.dual-card { --bc: var(--ink-mid); --bw: 3px; --bs: solid; position: absolute; transform: translateY(-50%); width: calc(100% - var(--rail-w) - var(--hg-w) - 60px); min-height: 40px; padding: .45rem .7rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; background: rgba(245, 239, 228, .82); border: none; border-radius: 2px; z-index: 2; }
+.dual-col--p .dual-card { right: calc(var(--rail-w) + var(--hg-w) + var(--card-inset)); width: calc(100% - var(--rail-w) - var(--hg-w) - var(--card-inset) - 8px); border-right: var(--bw) var(--bs) var(--bc); }
+
+/* ── CARD CONTENT ── */
+.band-label { min-width: 0; }
+.band-label strong { display: block; font-size: 1rem; line-height: 1.2; font-weight: 600; }
+.band-label span { display: block; margin-top: .12rem; font-size: .8rem; line-height: 1.25; color: var(--ink-light); }
+.band-distance { flex-shrink: 0; font-family: 'Inter', sans-serif; font-size: .63rem; color: var(--ink-light); white-space: nowrap; }
+.deep-note { flex-basis: 100%; font-size: .66rem; line-height: 1.4; color: var(--ink-light); font-style: italic; }
+
+/* ── CARD TYPES ── */
+.band-slavic { --bc: var(--cinnabar); }
+.band-byzantine { --bc: #6b3a5c; }
+.band-thracian { --bc: var(--accent); }
+.band-modern { --bc: var(--gold); }
+.band-steppe { --bc: #7a5a8a; }
+.band-farmer { --bc: var(--sea); }
+.band-eastasia { --bc: #d08a5b; }
+.band-whg { --bc: #8fa3ac; }
+.band-jomon { --bc: var(--east); }
+.band-ehg { --bc: #4a7a52; }
+.band-chg { --bc: #7a6a4a; }
+.band-deep { --bc: var(--ink); --bw: 4px; background: rgba(28, 22, 16, .2); }
+.band-deep::before { content: ""; position: absolute; inset: 0; background: rgba(245, 239, 228, .82); z-index: -1; }
+.band-deep2 { --bc: #4a3d31; --bw: 4px; background: rgba(28, 22, 16, .2); }
+.band-deep2::before { content: ""; position: absolute; inset: 0; background: rgba(245, 239, 228, .82); z-index: -1; }
+
+/* ── SHARED / BOTH-LINEAGES BAND ── */
+.dual-shared { position: absolute; left: 0; right: 0; width: 85%; transform: translateY(-50%); z-index: 1; display: grid; grid-template-columns: 1fr calc(var(--axis-half) * 2 + 30px) 1fr; align-items: center; min-height: 70px; padding: .45rem .7rem; border-left: none; border-right: 4px solid var(--ink); border-radius: 2px; }
+.dual-field .band-deep { border-left: none; border-right: 4px solid var(--ink); }
+.dual-shared .deep-note { flex-basis: auto; }
+  
+/* ═══════════════════════════════════════════════════════════════
+   MOBILE OPTIMIZATION
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 700px) {
+  html, body { overflow-x: hidden; }
+  .main-content, .cover { width: 100%; margin-left: 0; box-sizing: border-box; }
+  .main-content { padding: 0; }
+  h1 { font-size: clamp(2rem, 9vw, 3rem); line-height: 1.05; }
+  h2 { font-size: 1.35rem; line-height: 1.2; }
+  h3 { font-size: 1.05rem; line-height: 1.25; }
+  p { font-size: 0.92rem; line-height: 1.65; }
+  .cover { padding: 4rem 1.2rem 3rem; text-align: center; }
+  .era-block { padding: 2rem 1.2rem; flex-direction: column; }
+  .era-marker { width: 100%; flex-direction: column; align-items: center; margin-bottom: 1.25rem; gap: 0.6rem; }
+  .era-marker::before { display: none; }
+  .era-content { padding-left: 0; }
+  .summary-image--portrait { width: 130px; margin: 0.4rem auto 0; }
+  .summary-image--portrait img { width: 120px; height: 160px; }
+  .summary-images-container { display: none !important; } /* omit circular images on mobile */
+  .genetic-stratigraphy { padding: 2rem 0.75rem 2.5rem; }
+  .strat-intro { padding: 0 0.5rem; margin-bottom: 1.5rem; }
+  .strat-intro h2 { font-size: 1.3rem; }
+  .strat-intro p { font-size: 0.82rem; line-height: 1.5; }
+  .dual-rail, .dual-hg-block, .annotation-lane { display: none !important; }
+  .dual-field { height: auto !important; position: static; }
+  .dual-card { position: static !important; right: auto !important; left: auto !important; top: auto !important; width: 100% !important; margin: 0 0 1rem 0; padding: 0.7rem 0.85rem; border-left: 3px solid var(--era-line); background: rgba(245,239,228,0.6); border-radius: 0 4px 4px 0; }
+  .dual-shared-gap, .dual-shared .deep-note, .deep-note { display: none; }
+  .dual-head--time { position: static; top: auto; left: auto; font-size: 0.7rem; margin: 0 0 1.2rem; text-align: center; }
+  .lang-bar { padding: 0.4rem 0.6rem; gap: 0.3rem; }
+  .lang-btn { padding: 0.3rem 0.5rem; font-size: 0.65rem; }
+ .genetic-stratigraphy { overflow: visible; padding: 2rem 0.75rem 2.5rem; }
+
+  /* Kill the fixed height and absolute layout */
+  .dual-field { height: auto !important; min-height: 0 !important; position: relative !important; }
+
+  /* Hide only the pure decorative / absolute pieces */
+  .dual-rail,
+  .dual-hg-block,
+  .annotation-lane,
+  .dual-marker,
+  .marker-left,
+  .marker-bc { display: none !important; }
+
+  /* Force cards into normal document flow */
+  .dual-col { position: static !important; width: 100% !important; height: auto !important; }
+  .dual-card,
+  .dual-shared { 
+    position: static !important; 
+    top: auto !important; 
+    right: auto !important; 
+    left: auto !important; 
+    transform: none !important; 
+    width: 100% !important; 
+    margin: 0 0 1rem 0 !important;
+    display: block !important;
+  }
+
+  .summary-images-container { display: none !important; }
+  .dual-head--time { position: static; text-align: center; margin-bottom: 1rem; }
+}
+  
+@media print{.nav-sidebar,.lang-bar{display:none}.main-content,.cover{margin-left:0}}
+@media(max-width:900px){.nav-sidebar{display:none}.main-content,.cover{margin-left:0}.era-block{padding:2rem 1.5rem;flex-direction:column}.era-marker{width:100%;flex-direction:row;padding-top:0}.era-marker::before{display:none}.era-content{padding-left:0}.two-col{grid-template-columns:1fr}}
+
+/* story panels: no fill; four frame lines in the layer colour that run past the corners */
+body{color:var(--ink)}
+.era-block{--ext:.5rem;--lw:1px}
+.era-content .story-panel{position:relative;background:none;color:var(--ink);padding:1.5rem 1.7rem 1.35rem;margin-top:.55rem}
+.era-content .story-panel::after{content:"";position:absolute;inset:-3px;background:color-mix(in srgb,var(--pc)5%,transparent);z-index:-1;pointer-events:none;}
+.era-content .story-panel::before{content:"";position:absolute;inset:calc(-1 * var(--ext));pointer-events:none;background:
+ linear-gradient(var(--pc),var(--pc)) left 0 top var(--ext)/100% var(--lw) no-repeat,
+ linear-gradient(var(--pc),var(--pc)) left 0 bottom var(--ext)/100% var(--lw) no-repeat,
+ linear-gradient(var(--pc),var(--pc)) left var(--ext) top 0/var(--lw) 100% no-repeat,
+ linear-gradient(var(--pc),var(--pc)) right var(--ext) top 0/var(--lw) 100% no-repeat}
+.era-content .story-panel h2{color:var(--ink);font-size:1.3rem;line-height:1.25;margin-bottom:.9rem}
+.era-content .story-panel p{color:var(--ink);font-size:1rem;line-height:1.85;margin-bottom:1rem}
+.era-content .story-panel a{color:var(--accent);text-underline-offset:3px}
+.era-content .story-panel .sure{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-mid);display:flex;align-items:center;gap:.65rem;margin:.2rem 0 0}
+.meter{display:inline-flex;gap:3px;flex:none}
+.story-panel .meter i{width:.95rem;height:.38rem;background:var(--ink);opacity:.2;border-radius:1px}
+.story-panel .m3 i,.story-panel .m2 i:nth-child(-n+2),.story-panel .m1 i:first-child{opacity:.85}
+.era-block>.era-marker>.era-dot{background:var(--pc);box-shadow:0 0 0 3px var(--pc)}
+.pn-s_summary{--pc:var(--sea)}
+.pn-s_surface{--pc:var(--stone)}
+.pn-s_modern{--pc:var(--gold)}
+.pn-s_medieval{--pc:var(--cinnabar)}
+.pn-s_bronze{--pc:var(--steppe)}
+.pn-s_neolithic{--pc:var(--sea)}
+.pn-s_mesolithic{--pc:var(--ink-light)}
+.pn-s_archaic{--pc:var(--accent)}
+.pn-s_surprises{--pc:var(--accent-light)}
+.pn-s_snps{--pc:var(--gold)}
+.pn-s_synthesis{--pc:var(--ink-mid)}
+.curious-label{display:flex;align-items:center;gap:.8rem;margin:2rem 0 1.3rem;font-family:'EB Garamond',Georgia, serif;font-style:italic;font-size:.82rem;font-weight:600;color:var(--accent)}
+.curious-label::after{content:"";flex:1;border-top:1px dotted var(--ink-light)}
+.disclaimer a{color:var(--accent)}
+@media(max-width:900px){.era-block{--ext:.9rem}.era-content .story-panel{margin-top:0}}
+.band-comparative{--bc:#9a8a6a;--bs:dashed}
+.pn-s_methods{--pc:var(--sea)}
+</style>
+</head>
+<body><div class="lang-bar"><a class="lang-btn" href="ancestry_deep_narrative_Ai.html">EN</a>
+<a class="lang-btn lang-btn--active" href="ancestry_deep_narrative_Ai_bg.html">БГ</a>
+<a class="lang-btn" href="ancestry_deep_narrative_Ai_ja.html">日本語</a>
+</div>
+<nav class="nav-sidebar">
+<h4>Разкопката</h4>
+<a class="nav-link" href="#s_summary">Резюме</a>
+<a class="nav-link" href="#s_surface">Пласт 0 — Повърхността</a>
+<a class="nav-link" href="#s_modern">Пласт 1 — Живи популации</a>
+<a class="nav-link" href="#s_historic">Пласт 2 — Историческа епоха</a>
+<a class="nav-link" href="#s_yayoi">Пласт 3 — Яйой</a>
+<a class="nav-link" href="#s_yellow">Пласт 4 — Жълта река</a>
+<a class="nav-link" href="#s_jomon">Пласт 5 — Джомон</a>
+<a class="nav-link" href="#s_archaic">Пласт 6 — Архаичен</a>
+<hr class="nav-divider"/>
+<a class="nav-link" href="#s_surprises">Забележителни находки</a>
+<a class="nav-link" href="#s_snps">Родови SNP маркери</a>
+<a class="nav-link" href="#s_synthesis">Пълната картина</a>
+<a class="nav-link" href="#s_methods">Приложение: Методи и данни</a>
+</nav>
+<div class="main-content">
+<div class="cover">
+<p class="cover-eyebrow">Доклад за дълбок родов произход</p>
+<h1>Ай Мацушита</h1>
+<p class="cover-sub">Археологически разкоп на един геном</p>
+<p class="cover-sub2">Източна Азия · Японският архипелаг · 50 000 години</p>
+<div class="cover-meta">
+<div class="cover-stat">
+<span class="cover-stat-val">Японци</span>
+<span class="cover-stat-label">Най-близко живо съвпадение</span>
+</div>
+<div class="cover-stat">
+<span class="cover-stat-val">Япония от епохата Кофун</span>
+<span class="cover-stat-label">Най-близко древно японско съвпадение</span>
+</div>
+<div class="cover-stat">
+<span class="cover-stat-val">7</span>
+<span class="cover-stat-label">Пласта на времето</span>
+</div>
+<div class="cover-stat">
+<span class="cover-stat-val">ноември 2026</span>
+<span class="cover-stat-label">Генериран</span>
+</div>
+</div>
+</div>
+<div class="disclaimer"><strong>Източници и методи:</strong> Резултатите за единични гени (пластът „Родови SNP маркери“) са прочетени директно от суровия ДНК файл на Ай от MyHeritage (човешки референтен геном build 37, права верига). Файлът не съдържа данни за Y-хромозомата и митохондриите. Сравненията на популации и древна ДНК използват мащабираните средни стойности на Global25 от Vahaduo, както и осем индивида от Късния неолит на Жълтата река, девет индивида от Нагабака на остров Мияко и публикувана съвременна рюкюанска средна стойност. Координатата на Ай във формат Global25 е симулирана от резултатите на калкулатори на GEDmatch (Eurogenes K15, K13, K36 и HarappaWorld), а не проектирана директно от суровия ѝ файл, така че всяко разстояние е приблизителна, основана на модел мярка с отклонение от няколко стотни, а някои находки са изследвани, а не доказани. В приложението са изброени данните, проверките и онова, което все още липсва. Основна литература: Cooke et al. 2021 и 2023, Ning et al. 2020, Liu et al. 2024, Gelabert et al. 2022. Сравненията с древна ДНК описват генетична сходство, а не буквално родословно потекло. Генерирано през ноември 2026 г.</div>
+<!-- ══ EXECUTIVE SUMMARY ══ -->
+<div class="era-block pn-s_summary" id="s_summary">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">Преди разкопката<br/>Резюме</span>
+<div class="summary-image summary-image--portrait">
+<img alt="Ай" height="210" src="images/ai_01.webp" width="160"/>
+<span class="summary-image-text">АЙ<br/>МАЦУШИТА</span>
+</div>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Поглед отгоре</h2>
+<div class="story"><p>Ай направи ДНК тест и резултатите се върнаха като кратък списък: 87,7% японски и 12,3% китайски. Под списъка лежи много по-стара разкопка — през хората, живели преди нея, пласт по пласт, чак до онези, които са живели преди петдесет хиляди години.</p><p>Картата по-долу показва цялата разкопка наведнъж: настоящето на повърхността, най-дълбокото минало най-долу. Минавайки през пластовете един по един, се разкриват числата, подробностите и колко сме сигурни във всяка находка. Някои пластове можаха да бъдат измерени добре, а други — само приблизително, и докладът казва кои.</p></div></div>
+<!-- ══ GENETIC STRATIGRAPHY ══ -->
+<section class="genetic-stratigraphy">
+<div class="strat-intro">
+<span class="strat-kicker">Хронологична карта</span>
+<h2>Генетична стратиграфия</h2>
+<p>Популации и древни референтни проби, използвани за тълкуване на този профил.</p>
+<p><strong>Горе = днес, долу = най-дълбокото минало.</strong> Оцветената колона следва разказния ред на този доклад, а не точни начални и крайни дати по календар. Датите и пластовете следват очакваното формиране на японското население: основа от Джомон, континентален пласт от Яйой и по-късни източноазиатски пристигания. Разстоянията идват от симулираната G25 координата на Ай и се показват само там, където са изчислени.</p>
+</div>
+<div class="strat-map-wrap">
+<div class="dual-field">
+<!-- images -->
+<div class="summary-images-container" style="row-gap:7rem;">
+<span class="era-dot era-dot--special"></span>
+<div class="summary-image">
+<img alt="Яйой" height="130" loading="lazy" src="images/yayoi_female_03.webp" width="130"/>
+<span class="summary-image-text">ЯЙОЙ<br/>ПРОИЗХОД</span>
+</div>
+<div class="summary-image">
+<img alt="Референция Жълта река" height="130" loading="lazy" src="images/henan_female.webp" width="130"/>
+<span class="summary-image-text">ЖЪЛТА РЕКА<br/>РЕФЕРЕНЦИЯ</span>
+</div>
+<div class="summary-image">
+<img alt="Джомон" height="130" loading="lazy" src="images/jomon_female.webp" width="130"/>
+<span class="summary-image-text">ДЖОМОН<br/>ПРОИЗХОД</span>
+</div>
+<div class="summary-image">
+<img alt="Неандерталци" height="130" loading="lazy" src="images/neanderthal_female.webp" width="130"/>
+<span class="summary-image-text">НЕАНДЕРТАЛСКИ<br/>ПРОИЗХОД</span>
+</div>
+<div class="summary-image">
+<img alt="Денисовци" height="130" loading="lazy" src="images/denisovan_female.webp" width="130"/>
+<span class="summary-image-text">ДЕНИСОВСКИ<br/>ПРОИЗХОД</span>
+</div>
+<span class="era-dot era-dot--special"></span>
+</div>
+<!-- images end -->
+<div class="dual-marker">
+<div class="marker-left" style="top:5.5%;"></div><span style="top:0%;">ВРЕМЕ<br/>↓</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:5.5%;"></div>
+<span style="top:5.5%;">ДНЕС</span>
+</div>
+<div class="dual-marker">
+<div class="marker-left" style="top:12.5%;"></div>
+<span style="top:12.5%;">~600–900 AD</span>
+<div class="marker-left" style="top:19.5%;"></div>
+<span style="top:15.25%;">~0–300 AD</span>
+</div>
+<div class="dual-marker">
+<span style="top:21.5%;">~800–100 BC</span>
+</div>
+<div class="dual-marker">
+<div class="marker-bc" style="top:27.75%;"></div>
+<div class="marker-bc" style="top:29.25%;"></div>
+<span style="top:28.5%;">~</span>
+</div>
+<div class="dual-marker">
+<div class="marker-left" style="top:31.5%;"></div><span style="top:31.5%;">~5 хил. г.<br/>назад</span></div>
+<div class="dual-marker"><span style="top:44%;">~7,5 хил. г.<br/>назад</span></div>
+<div class="dual-marker"><span style="top:50.5%;">~9 хил. г.<br/>назад</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:54.5%; width:44%;"></div><span style="top:58%;">~11,5 хил. г.<br/>назад</span></div>
+<div class="dual-marker"><span style="top:66.5%;">~14 хил. г.<br/>назад</span></div>
+<div class="dual-marker"><span style="top:78%;">~30 хил. г.<br/>назад</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:96.5%;"></div><span style="top:96.5%;">~60–70 хил. г.<br/>назад</span></div>
+<div class="dual-marker"><span style="top:88%;">~50–60 хил. г.<br/>назад</span></div>
+<div class="dual-shared band-deep" style="top:88.00%;">
+<div class="band-label"><strong>Неандерталска примес</strong>
+<span>~50 000–60 000 г. назад · Левант / Югозападна Азия · приблизително 1–2% от генома</span><span class="band-epoch">Прозорец на примеса: ~50 000–60 000 г. назад</span>
+</div>
+<div class="dual-shared-gap"></div>
+<div class="deep-note">Сигнал, споделен от почти всички с произход извън Африка, а не анализ, специфичен за този геном. Не е измерен при Ай.</div>
+</div>
+<div class="dual-col dual-col--p" style="--hg-w:15px;">
+<div class="dual-rail">
+<div class="strata-zone strata-zone--modern" style="top:0.00%;height:15.00%;" title="Източноазиатски съвременен континуум · Континуумът оформен: ~300 г. пр.н.е. – днес"></div>
+<div class="strata-zone strata-zone--eastasia" style="top:15.00%;height:5.00%;" title="Яйойски континентален пласт · Корея Чанхан · Период Яйой: ~300 г. пр.н.е. – 300 г."></div>
+<div class="strata-zone strata-zone--jomon" style="top:20.00%;height:7.75%;" title="Ловци-събирачи Джомон · Период Джомон: ~16 000–2300 г. назад"></div>
+<div class="strata-zone strata-zone--jomon" style="top:29.25%;height:40.25%;" title="Ловци-събирачи Джомон · Период Джомон: ~16 000–2300 г. назад"></div>
+<div class="strata-zone strata-zone--deep" style="top:69.50%;height:19.00%;" title="Неандерталска примес · ~50 000–60 000 г. назад"></div>
+<div class="strata-zone strata-zone--deep2" style="top:88.50%;height:9.00%;" title="Денисовански сигнал · дълбок произход, не е измерен"></div>
+</div>
+<div class="strata-tick" style="top:31.50%; left:auto; right:-4px; z-index:11;" title="China YR LN · само сравнителна референция"></div>
+<div class="dual-card band-modern" style="top:5.50%; right:100%; width:70%;">
+<div class="band-label"><strong>Японци · Съвременна котва</strong>
+<span>Най-близка съвременна популация · японци, после корейци · G25 = генетично разстояние</span><span class="band-epoch">Оформен: ~300 г. пр.н.е. – днес</span>
+</div>
+<div class="band-distance">G25: 0.025 / 0.028 (симулирано)</div>
+</div>
+<div class="dual-card band-modern" style="top:12.50%; right:100%; width:70%;">
+<div class="band-label"><strong>Хоншу, епоха Кофун</strong>
+<span>Ера на могилите · източноазиатски пристигания върху Джомон и Яйой</span><span class="band-epoch">Кофун: ~250–538 г.</span>
+</div>
+<div class="band-distance">G25: 0.022 Kofun.SG (симулирано)</div>
+</div>
+<div class="dual-card band-eastasia" style="top:19.50%; right:120%; width:70%;">
+<div class="band-label"><strong>Яйойски пласт · СЗ Кюшу</strong>
+<span>~2300 г. назад · континентални оризопроизводители · измерени чрез двама индивиди от СЗ Кюшу, с Чанхан като заместител</span><span class="band-epoch">Яйой: ~300 г. пр.н.е. – 300 г.</span>
+</div>
+<div class="band-distance">G25: 0.063 Shomura / 0.090 Neshiko11 (симулирано)</div>
+</div>
+<div class="dual-card band-comparative" style="top:31.50%; right:100%; width:70%;">
+<div class="band-label"><strong>Китай · Късен неолит, Жълта река</strong>
+<span>Ориентир на източноазиатската карта · осем индивида от Луншан · не е родов източник</span><span class="band-epoch">Късен неолит: ~4500 г. назад</span>
+</div>
+<div class="band-distance">G25: 0.055 China_YR_LN (симулирано)</div>
+</div>
+<div class="dual-card band-jomon" style="top:54.50%; right:120%; width:70%;">
+<div class="band-label"><strong>Ловци-събирачи Джомон</strong>
+<span>Най-ранната известна популация на архипелага · дълбокият субстрат на японския произход</span><span class="band-epoch">Джомон: ~16 000–2300 г. назад</span>
+</div>
+<div class="band-distance">G25: 0.167–0.173, седем проби от периода Джомон (симулирано)</div>
+</div>
+<div class="dual-card band-deep2" style="top:96.50%; right:100%; width:70%;">
+<div class="band-label"><strong>Денисовански сигнал</strong>
+<span>Следа, доста под 1% от генома, открита в източноазиатските популации · дълбок произход, тук не е датиран</span><span class="band-epoch">Дълбок произход · не е измерен при Ай</span>
+</div>
+<div class="band-distance">Не е измерен</div>
+<div class="deep-note">Очаква се като малка споделена следа в източноазиатските популации. Нищо в резултатите на Ай не я измерва и не я изключва.</div>
+</div>
+</div> <!-- end dual-col -->
+</div> <!-- end dual-field -->
+</div> <!-- end strat-map-wrap -->
+</section>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Какво показва цялата разкопка</h3>
+<p class="descent-note">Следват седем пласта, всеки по-дълбок от предишния. Първо — цялата разкопка наведнъж.</p>
+<p>Поставена до хората, живеещи днес, ДНК-то на Ай е най-близо до <strong>японците (0,025)</strong>, а <strong>корейците (0,028)</strong> следват веднага след тях. После идват манджурските групи (0,040), а трите групи хан китайци са по-далеч (0,043–0,044). Пет различни калкулатора посочват японска референция на първо място. Разликата между японци и корейци е малка, затова безопасното четене е „японци на първо място, корейци — близък втори“. Етикетите на MyHeritage (японски 87,7%, китайски 12,3%) са един прозорец към същото съседство, а не отделни предци.</p>
+<p>Сред древните проби най-близки са трио отпреди около 1700 години: <strong>Кимхе от Корея в епохата Кая (0,018)</strong>, <strong>Хоншу от епохата Кофун (0,022)</strong> и втора проба от Кимхе (0,023). Те стоят почти една върху друга, което съответства на онова, което описват публикуваните изследвания: период, в който Япония поема голяма нова вълна източноазиатски произход, а двата бряга на Корейския проток са в тесен контакт. Отделен набор от девет индивида от остров Мияко, в южните Рюкю, добавя още един близък съсед: трима души, живели там около 1800 г., са на 0,017–0,037 от Ай, в друга координатна система, и сами изглеждат близки до континентална Япония, така че това е следа, а не южен произход.</p>
+<p>Под пласта Кофун историята на архипелага дава структурата. Яйойските оризопроизводители от първите векове около 300 г. пр.н.е. са по-далеч (0,063, 0,090). Ловците-събирачи Джомон, живели в Япония хиляди години преди тях, са най-далеч (0,167–0,173), както са за почти всеки японец. Този път бяха проследени две нови нишки. Земеделците от <strong>Жълтата река</strong> отпреди 4000 години са най-близките от континенталните проби, но са еднакво близо до всяка източноазиатска група, в същия ред, така че служат за ориентир, а не за предшественик. <strong>Окинавската</strong> референция е твърде необичайна за сравнение, така че южният въпрос остава открит. Координатата зад всичко това е симулирана, затова всеки резултат беше повторен без най-ненадеждното ѝ измерение. Съседството и моделът японци–корейци устояха, а лекият наклон към Китай, редът при Жълтата река и рюкюанските числа — не.</p>
+<table class="dist-table">
+<tr><th></th><th>Най-близко съвпадение</th><th>Разстояние</th></tr>
+<tr><td>Жива популация</td><td>Японци (корейците са следващи, с 0,028)</td><td class="dist-val">0,025</td></tr>
+<tr><td>Древни, преди 1700 години</td><td>Кимхе (Корея) · Хоншу, Кофун · Кимхе</td><td class="dist-val">0,018 / 0,022 / 0,023</td></tr>
+<tr><td>Историческо Мияко (отделен координатен набор)</td><td>NAG039 · NAG035 · NAG036</td><td class="dist-val">0,017 / 0,027 / 0,037</td></tr>
+<tr><td>Яйойски земеделци (северозападен Кюшу)</td><td>Shomura / Neshiko11</td><td class="dist-val">0,063 / 0,090</td></tr>
+<tr><td>Късен неолит на Жълтата река (ориентир)</td><td>PLTM310 / WD-WT1H16</td><td class="dist-val">0,048 / 0,049</td></tr>
+<tr><td>Ловци-събирачи Джомон</td><td>Седем проби</td><td class="dist-val">0,167–0,173</td></tr>
+</table>
+<div class="insight-box">
+<span class="insight-label">Как да се чете този доклад</span><strong>По-малко G25 разстояние = генетично по-близо.</strong> Като груба ориентировъчна мярка, разстояния под около 0,03 са много близки съвпадения, а над около 0,1 популациите са ясно различни. Тези стойности измерват сходство с референтни популации, а не „процент от вашите предци“. Разстоянието не може да покаже произход, миграционен маршрут или време на контакт, а сходни координати могат да произлизат от различни смеси. Съвременните етикети (японци, корейци, хан) са имена на днешни сравнителни групи, а древните етикети (Кофун, Кимхе, Яйой, Джомон) са археологически референтни проби, а не предци. Четете отгоре надолу: всеки пласт е по-стар от онзи над него.</div>
+<p style="margin-top:1.5rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Японски геном, който стои в същото съседство като Япония от епохата Кофун и Корея от епохата Кая, изграден върху пластовете на собствената история на Япония. Въпросите за Жълтата река и за Окинава остават открити. Всичко, което следва, са доказателствата зад това изречение.</span></p>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 0 ══ -->
+<div class="era-block pn-s_surface" id="s_surface">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 0<br/>Повърхността</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Етикетът на кутията е най-неинтересната част</h2>
+<div class="story"><p>Тестът показва: японски 87,7%, китайски 12,3%. Това не означава, че Ай има китайска баба или дядо. Тестът сравнява ДНК-то ѝ с това на хората, живеещи днес, и отчита на кого прилича. „Китайски“ тук означава, че част от профила ѝ прилича повече на континенталната референтна група, отколкото на японската, което е често срещано при хора от Япония, защото японският произход сам по себе си включва континентални земеделци, пристигнали през последните 2500 години.</p><p>Пуснато през друг тест, същото ДНК дава други етикети. ДНК-то не се променя. Затова етикетите се оставят настрана и разкопката започва.</p><p class="sure"><span class="meter m3"><i></i><i></i><i></i></span>Сигурно</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Какво ни казват етикетите — и какво не</h3>
+<p>Всяка разкопка започва от повърхността. Тук повърхността е оценката на етническия произход, която връща стандартен ДНК тест, и тя е най-ненадеждната част от целия доклад. Оценката на MyHeritage за този комплект:</p>
+<table class="dist-table">
+<tbody>
+<tr><td>Японски (Япония, Окинава)</td><td class="dist-val">87,7%</td></tr>
+<tr><td>Китайски</td><td class="dist-val">12,3%</td></tr>
+</tbody>
+</table>
+<p>MyHeritage изброява и четири допълнителни генетични групи с по-ниска достоверност: две югоизточноазиатски групи, Германия (Фрайбург) и група, обединяваща Индонезия, Сингапур и Турция. Това са имената, които алгоритъмът закача на много малки сигнали. Те не са доказателство за произход от тези места и нищо в този доклад не ги третира по този начин.</p>
+<p><strong>„Японски (Япония, Окинава)“</strong> е името на референтната група, с която ДНК-то на Ай съвпада най-добре. То описва панела, който компанията е изградила, а не семеен произход, и само по себе си не сочи към островите Рюкю. По-късните пластове проверяват въпроса за Окинава както трябва. <strong>„Китайски (12,3%)“</strong> означава, че част от профила ѝ прилича на референтния панел на компанията за Китай. Това е в съответствие с континенталния произход, който съвременните японски популации обикновено носят, но не е броене на китайски предци и е измерено спрямо различен референтен панел от резултатите на Global25 по-нататък в този доклад.</p>
+<div class="plain-box">
+<span class="plain-label">Същината</span>Прочетен правилно, резултатът на MyHeritage казва едно: ДНК-то ѝ прилича на японските референтни проби много повече, отколкото на коя да е друга група, с по-малък дял, клонящ към континента. Точните проценти принадлежат на панела на MyHeritage и биха се променили при друг инструмент.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Етикетът не е находката. Имената на държави са съвременни референтни етикети, а не родословно дърво.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 1 ══ -->
+<div class="era-block pn-s_modern" id="s_modern">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 1<br/>Живи<br/>популации</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Като у дома в Япония, с Корея до нея</h2>
+<div class="story"><p>Ако ДНК-то на Ай се постави до хората, живеещи днес, най-близка е японската референция, а корейците следват плътно. После идват манджурските групи, а трите групи хан китайци са ясно по-далеч. Пет различни теста, изградени от различни хора, всички посочват японска референция на първо място.</p><p>Прилича на определяне на местоположение на телефон от няколко кули: нито една кула сама не дава адрес, но когато пет от тях сочат към един и същ район, му се доверявате. Разликата между японци и корейци е малка, затова безопасното четене е „японци на първо място, корейци — близък втори“ и нищо по-фино.</p><p>А Окинава? Този път към сравнението беше добавена публикувана рюкюанска референция. Тя не може да каже онова, което бихме се надявали — по причина, която сама по себе си е история и е разказана по-долу.</p><p class="sure"><span class="meter m3"><i></i><i></i><i></i></span>Сигурно, че японците са първи; корейците — близък втори; сравнението с Окинава е неубедително</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Картата на живите популации: къде се намира геномът днес</h3>
+<p>Координатите на Ай бяха сравнени със съвременни популационни средни стойности в рамката на Global25. Най-близки са японците с <strong>0,025</strong>, после корейците с 0,028 и корейците (Анту) с 0,029. Манджурските групи следват с 0,040, а трите референции хан (Шанси, Хенан и Шандун) образуват група при 0,043–0,044. При няколко различни начина за претегляне на четирите калкулатора, от които е изградена координатата ѝ, японците останаха първи, а разликата между японци и корейци остана между 0,002 и 0,006 — твърде малка, за да се подредят двете с увереност.</p>
+<table class="dist-table">
+<thead><tr><th>Съвременна популация</th><th>G25 разстояние</th><th></th></tr></thead>
+<tbody>
+<tr><td>Японци</td><td class="dist-val">0,025</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:25%"></div></div></td></tr>
+<tr><td>Корейци</td><td class="dist-val">0,028</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:28%"></div></div></td></tr>
+<tr><td>Корейци (Анту)</td><td class="dist-val">0,029</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:29%"></div></div></td></tr>
+<tr><td>Манджури</td><td class="dist-val">0,040</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:40%"></div></div></td></tr>
+<tr><td>Хан (Шанси)</td><td class="dist-val">0,043</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:43%"></div></div></td></tr>
+<tr><td>Хан (Хенан)</td><td class="dist-val">0,044</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:44%"></div></div></td></tr>
+<tr><td>Хан (Шандун)</td><td class="dist-val">0,044</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:44%"></div></div></td></tr>
+<tr><td>Рюкюанска (окинавска) референция</td><td class="dist-val">0,048</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:48%"></div></div></td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">Какво казват петте калкулатора</h3>
+<p>Бяха пуснати и пет калкулатора на GEDmatch. Всеки от тях посочва японска референция като най-близка единична популация. Числата са специфични за всеки инструмент и не могат да се сравняват между редовете, но моделът може: Eurogenes K13 и Dodecad V3 поставят японската референция много пред съседите ѝ, докато MDLP K16 и HarappaWorld едва я отделят от следващата група.</p>
+<table class="dist-table">
+<thead><tr><th>Калкулатор</th><th>Най-близка единична популация</th><th>Разстояние</th><th>Следваща най-близка неяпонска референция</th></tr></thead>
+<tbody>
+<tr><td>World9</td><td>Japanese_Dodecad</td><td class="dist-val">1,98</td><td>не е в разгледаните резултати</td></tr>
+<tr><td>Eurogenes K13</td><td>Японци</td><td class="dist-val">2,13</td><td>Tu (5,66)</td></tr>
+<tr><td>MDLP K16</td><td>Japanese_Japan</td><td class="dist-val">3,00</td><td>Korean_Korea (3,08)</td></tr>
+<tr><td>Dodecad V3</td><td>Japanese_Dodecad</td><td class="dist-val">3,71</td><td>Korean_Dodecad (6,85)</td></tr>
+<tr><td>HarappaWorld</td><td>Japanese_HGDP</td><td class="dist-val">8,15</td><td>Naxi_HGDP (8,91)</td></tr>
+</tbody>
+</table>
+<p>Един и същ геном получава много различни имена на компоненти в зависимост от инструмента. World9 отчита източноазиатски 72,99% и сибирски 24,78%. Dodecad V3 отчита югоизточноазиатски 68,77% и североизточноазиатски 24,94%. MDLP K16 отчита югоизточноазиатски 67,56%, сибирски 28,07% и арктичен 2,59%. Eurogenes K13 отчита източноазиатски 64,73%, сибирски 32,20% и океански 1,71%. HarappaWorld отчита североизточноазиатски 67,29%, сибирски 13,71% и югоизточноазиатски 13,46%. „Югоизточноазиатски“ варира от около 13% до 69% в зависимост от калкулатора. Тези имена са етикети, които всеки инструмент измисля за собствените си клъстери, а не скорошен произход от Сибир или Югоизточна Азия.</p>
+<h3 class="sub-heading">Въпросът за Окинава</h3>
+<p>Рюкюанците, коренните жители на Окинава и островите на юг от нея, са известни с това, че носят повече произход от древните ловци-събирачи Джомон от континентните японци. Голямо проучване на 3256 пълни генома, водено от РИКЕН (Liu et al. 2024), открива, че произходът, свързан с Джомон, е най-висок в Окинава — около 28,5%, срещу около 19% в Тохоку и около 13% в Кансай. Тъй като в етикета на референтната ѝ група в MyHeritage има „Окинава“, естествено е да се запитаме дали ДНК-то на Ай сочи на юг.</p>
+<p>Съвременна рюкюанска средна стойност беше публикувана в координати Global25 от ExploreYourDNA през октомври 2026 г. и беше сравнена с Ай. Суровото разстояние е <strong>0,048</strong> — малко отвъд референциите хан (0,043–0,044) и много отвъд японците (0,025). Но самата референция трябва да се разгледа, преди числото да означава нещо. Тази средна стойност стои на <strong>0,057 от стандартната японска средна</strong> — повече от два пъти собствените 0,025 на Ай — и най-близките ѝ съседи в референтната таблица са популации хан и корейци, а не японски. Това е обратното на онова, което би трябвало да изглежда популация, носеща <em>повече</em> произход от Джомон от континента. Собственото описание на ExploreYourDNA нарича единичната рюкюанска средна стойност слабо доказателство и предпочита стойността 28,5% от голямото проучване на геноми. Едно измерение е особено странно: последното от 25-те числа обяснява около 40% от разликата между тази референция и японската средна и се отличава от японската средна приблизително 4,7 пъти спрямо разсейването между източноазиатските популации. Референцията е означена като „ниска резолюция“ и това пасва, макар файловете да не казват защо.</p>
+<p>Така 0,048 не може да се чете като окинавско сходство — нито като липса на такова. При всяка версия на теста, включително онези, които пропускат най-странното измерение, Ай е по-близо до континенталната японска средна (0,025, или 0,018 без последното измерение), отколкото до рюкюанската референция (0,048, или 0,044). Представете си, че мерите стая с линийка, за която подозирате, че е леко крива. Все пак можете да кажете коя стена е по-близо, но не на колко сантиметра. Истинският тест изисква по-добра рюкюанска референция и, в идеалния случай, собствена координата на Ай, изчислена по същия начин като референциите.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Всички тестове са съгласни по основното: ДНК-то на Ай е японско, с корейци като близки съседи. Не са съгласни доколко се накланя към Китай, а единствената налична окинавска референция е твърде необичайна, за да каже нещо за южна връзка. Следващите пластове разглеждат какво добавя историята.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Най-близо до японците при всеки тест, корейците — близък втори. Сравнението с Окинава е неубедително, защото рюкюанската референция не се държи като обикновена популационна средна.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 2 ══ -->
+<div class="era-block pn-s_medieval" id="s_historic">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 2<br/>Историческа епоха<br/>~250–1850 г.</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Два бряга на един проток и остров на юг</h2>
+<div class="story"><p>Между III и VII век нова вълна хора от азиатския континент достига Япония — епохата на огромните гробни могили във формата на ключалка и на първата централизирана държава на Япония. Изследване на древни геноми от 2021 г. открива, че погребаните в този период вече изглеждат почти точно като съвременните японци. ДНК-то на Ай се съгласува с това и добавя обрат. Сред древните проби в референтната таблица три стоят почти наравно с нея: индивид от епохата Кофун от Хоншу и двама души от Кимхе, в Южна Корея, погребани през същите векове. Измерванията не могат да кажат кой е най-близо. Казват само, че ДНК-то ѝ попада там, където Япония и Южна Корея се припокриват преди 1700 години.</p><p>Далеч на юг отделен набор от координати добавя една очарователна подробност. Трима души, живели на остров Мияко, в южните Рюкю, около 1800 г., са сред най-близките съвпадения на Ай от всички тествани древни или исторически проби, най-близкият от всички — с 0,017. Те също носят същото съседство, подобно на континента, така че засега това е следа за проследяване, а не южен произход.</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>Доста сигурно за съседството; редът в него и връзката с Мияко са открити</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Пластът Кофун: архипелагът се уталожва</h3>
+<p>Периодът Кофун, от около III до VII век, носи името си от огромните земни гробни могили, издигнати из цяла Япония — над 160 000 на брой. Това е времето, когато се оформя централизирана държава, а идеи, технологии и хора се движат свободно между Япония, Корея и Китай. Големият генетичен въпрос е дали са пристигнали и нови хора. Отговорът, от Cooke et al. (2021), е да. Те секвенират дванадесет древни японски генома, девет от Джомон и три от периода Кофун, и откриват, че по-старата картина с два родови потока (Джомон и земеделци Яйой) не е достатъчна. Трети поток — източноазиатски произход, наподобяващ съвременните хан китайци — пристига през периода Кофун. По тяхна оценка той става най-големият дял от генофонда на континентална Япония (в медиите се цитират около 71%), а индивидите от периода Кофун вече изглеждат много като съвременните японци, което подсказва, че генетичният състав на континента е бил в общи линии стабилен около 1400 години.</p>
+<p>Ай стои точно там. На нейната координата проба от периода Кофун от Хоншу (<strong>Japan_Honshu_Kofun.SG, 0,022</strong>) е най-близката от всички японски проби, древни или съвременни, по-близка дори от съвременната японска средна (0,025).</p>
+<h3 class="sub-heading">Съсед отвъд протока</h3>
+<p>По-широката древна таблица добавя съсед. Две проби от Кимхе, в района на Кая в Южна Корея, са също толкова близки или по-близки: <strong>SouthKorea_Gimhae_DaeseongDong (0,018)</strong> и Gimhae_YuhaRi (0,023). Те идват от изследване от 2022 г. (Gelabert et al.) на осем генома от Конфедерацията Кая, датирани приблизително от 300 до 500 г., което ги прави съвременници на японците от периода Кофун. Това изследване открива две генетични групи в Кимхе, едната от които носи произход, свързан с Джомон — намек, че хората от двата бряга на Корейския проток са били тясно свързани. Трите най-близки проби обхващат само 0,005, в рамките на отклонението на една симулирана координата, а пробите Кофун и Деасонг-донг са само на 0,016 една от друга. Така ДНК-то на Ай не може да се постави на японската, а не на корейската страна на протока. Може да се каже само, че тя стои в генетичното съседство, което двете страни са споделяли през IV и V век.</p>
+<table class="dist-table">
+<thead><tr><th>Древна проба (стандартна таблица)</th><th>Период</th><th>Разстояние</th></tr></thead>
+<tbody>
+<tr><td>Кимхе, Корея (Деасонг-донг)</td><td>Три кралства, Кая, ~300–500 г.</td><td class="dist-val">0,018</td></tr>
+<tr><td>Япония, Хоншу, Кофун</td><td>Период Кофун, Хоншу</td><td class="dist-val">0,022</td></tr>
+<tr><td>Кимхе, Корея (Юха-ри)</td><td>Три кралства, Кая, ~300–500 г.</td><td class="dist-val">0,023</td></tr>
+<tr><td>Япония, Нагабака, исторически (групов ред)</td><td>Остров Мияко, около 1800 г.</td><td class="dist-val">0,040</td></tr>
+</tbody>
+</table>
+<p>Между периода Кофун и 1800 г. има дълго мълчание: в таблицата няма геноми от епохите Хейан, Средновековие или Едо от континентална Япония, така че историята от VII век до съвременността трябва да се извежда. Публикуваният резултат, че генетиката на континентална Япония се променя малко след периода Кофун, е най-добрият ориентир.</p>
+<h3 class="sub-heading">Южните острови: Мияко около 1800 г.</h3>
+<p>Островите Рюкю се простират на хиляда километра между Кюшу и Тайван и историята им се различава от тази на континента. Четирима души, погребани на обекта Нагабака на остров Мияко в южните Рюкю, живели преди около 150 години, са секвенирани от Robbeets et al. (2021). После Cooke et al. (2023) се питат дали същата история с трите потока важи и там. Важи, но с различни пропорции: около 26,7% Джомон, 30,5% североизточноазиатски и 42,8% източноазиатски произход за групата, с големи граници на грешка, в сравнение с около 13% Джомон при индивидите от периода Кофун и 15% при съвременните континентални японци. Островитяните не са преки потомци на Джомон, тъй като моделите с два потока не са им подхождали. Авторите предполагат, че потоците са достигнали южните Рюкю заедно, при по-късно движение на хора, които вече са носели и трите, и които после са се смесили с по-ранните, праисторически жители на островите — за разлика от континента, където всеки поток е пристигал отделно. Това са оценки на ниво група, получени с формален метод, и засега не казват нищо за Ай.</p>
+<p>Отделен файл с девет индивида от Нагабака (координати на DNAGENICS) позволява Ай да бъде поставена сред тях. Те се разделят на две ясни групи:</p>
+<table class="dist-table">
+<thead><tr><th>Индивид от Нагабака</th><th>Период</th><th>Разстояние до Ай</th></tr></thead>
+<tbody>
+<tr><td>NAG039</td><td>Исторически (~1800 г.); най-добро покритие</td><td class="dist-val">0,017</td></tr>
+<tr><td>NAG035</td><td>Исторически; по-ниско покритие</td><td class="dist-val">0,027</td></tr>
+<tr><td>NAG036</td><td>Исторически; по-ниско покритие</td><td class="dist-val">0,037</td></tr>
+<tr><td>NAG007</td><td>Исторически</td><td class="dist-val">0,073</td></tr>
+<tr><td>NAG038, NAG019, NAG012, NAG037</td><td>По-ранен, праисторически период</td><td class="dist-val">0,121–0,143</td></tr>
+<tr><td>NAG016</td><td>По-ранен, праисторически период</td><td class="dist-val">0,253</td></tr>
+</tbody>
+</table>
+<p>Трите най-близки са историческите индивиди, а най-близкият от всички, NAG039, е една от най-близките проби до Ай в целия този доклад. По-ранните индивиди са много по-далеч, което съответства на очакването, че хората от последните няколко века приличат на съвременните повече от хората от една древна купчина от черупки. Историческата група обаче не е еднородна: четиримата ѝ членове са на 0,017 до 0,073 от Ай, затова единичният групов ред в стандартната таблица (0,040) попада между най-близкия и най-далечния. Трите най-близки са близки и помежду си (0,016–0,028), така че близостта на Ай до тях не е каприз на една шумна координата. Тези разстояния почти не се променят, когато най-финото измерение на координатата се пропусне (NAG039 0,017 до 0,017, NAG035 0,027, NAG036 0,037 до 0,033).</p>
+<p><strong>Сочи ли това към Рюкю?</strong> Това е интригуваща следа, но още не е находка, по три причини. Първо, координатите от Нагабака идват от различен доставчик от останалата част на този доклад, а доставчиците могат съществено да се разминават (по-ранно сравнение на един индивид при двама доставчици установи, че двете версии са на 0,167 една от друга), затова тези разстояния се държат в рамките на собствения им файл и не се подреждат спрямо числата за Кофун и Кимхе по-горе. Второ, NAG039 е един човек. Трето, само като груба диагностика, когато трите най-близки индивиди от Нагабака се поставят спрямо стандартната таблица, най-близките им съседи са пробите от Кимхе и Кофун (NAG039: Кимхе 0,026 и 0,028, Кофун 0,035). Това е точно онова, което се очаква от островитяни, които носят голям континентален източноазиатски дял. То означава, че близостта на Ай до NAG039 може просто да е същото съседство, което тя споделя с Япония от епохата Кофун и Корея от епохата Кая, видяно през друг човек. С наличните данни двете четения не могат да се разграничат.</p>
+<p>Още една странност налага предпазливост. Петте по-ранни координати не съвпадат със собствената проба на таблицата от Нагабака, подобна на Джомон, отпреди 2800 години, която стои на 0,16–0,22 от всеки индивид във файла с деветте души. Каквато и да е причината (различни индивиди, покритие или обработка), разстоянията им могат да се четат само като „далеч“.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Най-близките до Ай древни хора са живели преди около 1700 години — в японската епоха Кофун и в района на Кая в Корея отвъд протока. Те са твърде близки един до друг, за да избере този тест победител, и това съответства на онова, което откриват публикуваните изследвания: двата бряга са били тясно свързани, а японският генофонд се е променил малко след това. Отделен набор от хора от остров Мияко от около 1800 г. също стои много близо до нея, като най-близкият от всички е един индивид. Тези островитяни сами са смес от същите три потока, оформили континентална Япония, така че близостта до един от тях може да означава, че Ай и той споделят континентален произход, а не че семейството ѝ е от островите. Заслужава си да се провери както трябва. Все още не е заключение.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Япония от епохата Кофун, Корея от епохата Кая (0,018–0,023) и историческите индивиди от Мияко (0,017–0,037, отделен координатен набор) всички стоят в съседството на Ай. Връзката с Мияко е следа, а не заключение.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 3 ══ -->
+<div class="era-block pn-s_bronze" id="s_yayoi">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 3<br/>Яйой<br/>~300 г. пр.н.е.–300 г.</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Оризопроизводители на предната линия</h2>
+<div class="story"><p>Преди около 2300 години земеделци от континента достигат Северен Кюшу по Корейския полуостров, носейки мокро оризопроизводство и бронз, и се заселват сред ловците-събирачи Джомон, които вече живеят там. Те не помитат Джомон. Няколко века на същите малки острови има хора, носещи континентален произход, хора, които не носят такъв изобщо, и семейства, смесващи се между двете.</p><p>В сравнението са включени четирима индивиди от периода Яйой от островите край северозападен Кюшу. Двама от тях са на 0,063 и 0,090 от Ай, по-далеч от пробите от Кофун, а двама са толкова далеч от нея, колкото и самите Джомон (около 0,165). Това е точно онова, което предвижда историята: ДНК-то на Ай е доминирано от по-късния пласт от епохата Кофун, а не от първите земеделци.</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>Доста сигурно за историята; не може да се даде процент</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Пластът Яйой: оризопроизводители от континента</h3>
+<p>Оризопроизводството достига архипелага от континента, през Корейския полуостров, и с него идват хора. Периодът традиционно се датира от около 300 г. пр.н.е., макар радиовъглеродните дати да поставят началото на континенталния генен поток по-рано, преди около 2500 години. Cooke et al. (2021) свързват потока Яйой с североизточноазиатски произход, наподобяващ древни популации от района на Западна Ляохъ и басейна на Амур. В техния модел североизточноазиатският поток доминира континенталния произход през периода Яйой, а източноазиатският поток поема през периода Кофун.</p>
+<p>Пробите Яйой в сравнението идват от северозападен Кюшу, точно там, където първите мигранти са стъпили: <strong>Shomura</strong>, на остров Ики (0,063), и индивиди от обекта Neshiko на остров Хирадо. Изследване от 2026 г. на четири генома от тези острови (Kim et al., по резюме на ExploreYourDNA) открива поразителна картина: двама индивиди от Хирадо, Neshiko 13 и Neshiko 16, са почти несмесени Джомон, макар да живеят в земеделската епоха, докато Neshiko 11, век по-късно, и мъжът от Shomura носят значителен континентален произход. Отделни семейства са се смесвали в двете посоки. На координатата на Ай Neshiko11 е на <strong>0,090</strong>, а двамата подобни на Джомон индивиди от Neshiko — на около 0,165, на нивото на пробите Джомон.</p>
+<table class="dist-table">
+<thead><tr><th>Референция</th><th>Бележка</th><th>Разстояние</th><th></th></tr></thead>
+<tbody>
+<tr><td>Япония, Хоншу, Кофун</td><td>Период Кофун (пласт 2)</td><td class="dist-val">0,022</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:13%"></div></div></td></tr>
+<tr><td>Япония, СЗ Кюшу, Яйой (Shomura)</td><td>Период Яйой, остров Ики</td><td class="dist-val">0,063</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:37%"></div></div></td></tr>
+<tr><td>Япония, СЗ Кюшу, Яйой (Neshiko11)</td><td>Период Яйой, остров Хирадо</td><td class="dist-val">0,090</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:52%"></div></div></td></tr>
+<tr><td>Корея Чанхан</td><td>По-стара проба от Корейския полуостров</td><td class="dist-val">0,100</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:58%"></div></div></td></tr>
+<tr><td>Neshiko 13 и 16 (подобни на Джомон)</td><td>Период Яйой, остров Хирадо</td><td class="dist-val">~0,165</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:95%"></div></div></td></tr>
+</tbody>
+</table>
+<p>Защо яйойските индивиди са по-далеч от Ай, отколкото пробите от Кофун? Защото са били предният ръб на продължаващ процес. Двамата яйойски индивиди, които вече носят континентален произход, са смесени с много произход от Джомон, а по-късно пристигналите през епохата Кофун донасят различен, по-подобен на хан поток, който доминира съвременния профил. Човек от периода Кофун е по-добър заместител на Ай, отколкото ранен яйоец, което е точно онова, което предвижда публикуваният модел. От всичко това не следва яйойски процент за Ай; със симулирана координата и само четирима яйойски индивиди от един ъгъл на Кюшу това би била фалшива прецизност.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Първите оризопроизводители са част от историята на Ай, но не са най-силният ѝ глас. Най-важните за ДНК-то ѝ хора пристигат по-късно, в епохата Кофун, и се смесват в население, което вече съдържа Яйой и Джомон. Измерените тук яйойски индивиди са по-далеч от нея, отколкото хората от епохата Кофун.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Индивидите от периода Яйой (0,063, 0,090) са по-далеч от Ай, отколкото пробите от епохата Кофун, както предвижда историята с трите потока. Не може да се даде яйойски процент.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 4 ══ -->
+<div class="era-block pn-s_bronze" id="s_yellow">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 4<br/>Жълта река<br/>~2300–1800 г. пр.н.е.</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Земеделци на просо от Централната равнина: следа, която се оказа карта</h2>
+<div class="story"><p>Преди четири хиляди години по средното течение на Жълтата река в Китай земеделци от културата Луншан отглеждат просо и живеят в укрепени градове — в района, който по-късно става сърцето на китайската цивилизация. ДНК-то на осем от тях, от три обекта, е прочетено и поставено на същата карта като Ай.</p><p>Ай е най-близо до двама от тях, PLTM310 и WD-WT1H16, а редът на осмината е устойчив от тест на тест. Това е изкушаващо. Но когато същите осем се измерят спрямо корейци, спрямо хан китайци и спрямо японец от епохата Кофун, редът е същият. Тези двама индивиди са просто най-близо до средата на Източна Азия, а Ай е на тази карта като всички останали в региона. Засега хората от Жълтата река се четат като ориентир, а не като нишка, водеща до Ай.</p><p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>Интересно, но не е специфично за Ай</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Пластът на Жълтата река: кои са осемте?</h3>
+<p>Пробите идват от Ning et al. (2020), които анализират 55 древни генома от Северен Китай, обхващащи последните 7500 години. Групата от Късния неолит на региона на Жълтата река (култура Луншан, приблизително 2300–1800 г. пр.н.е.) има осем индивида от три обекта: двама от Хаоцзятай, четирима от Пинлянтай и двама от Вадян, което съответства на осемте координатни записа, използвани тук. Те не са случайна извадка от хората в региона, а само индивидите, които случайно са били открити и секвенирани. Оригиналната статия открива, че популацията на Жълтата река е била в общи линии стабилна във времето, с известен принос от групи, свързани с Южен Китай, от Средния неолит насам. Изследване от 2023 г. за южните Рюкю не използва тази група като източник на японски произход; използва древни индивиди, свързани с Амур, и съвременни хан китайци. По-ранна версия на този доклад посочваше групата от Късния неолит на Жълтата река като най-близка континентална референция. С осемте налични индивида тя може да се разгледа както трябва, а отговорът е по-нюансиран.</p>
+<table class="dist-table">
+<thead><tr><th>Индивид</th><th>Обект</th><th>Клас по каталога</th><th>Разстояние до Ай</th></tr></thead>
+<tbody>
+<tr><td>PLTM310</td><td>Пинлянтай</td><td>Типичен</td><td class="dist-val">0,048</td></tr>
+<tr><td>WD-WT1H16</td><td>Вадян</td><td>Типичен</td><td class="dist-val">0,049</td></tr>
+<tr><td>PLTM313</td><td>Пинлянтай</td><td>Типичен</td><td class="dist-val">0,052</td></tr>
+<tr><td>PLTM311</td><td>Пинлянтай</td><td>Типичен</td><td class="dist-val">0,052</td></tr>
+<tr><td>PLTM312</td><td>Пинлянтай</td><td>Отклонение</td><td class="dist-val">0,059</td></tr>
+<tr><td>HJTM107</td><td>Хаоцзятай</td><td>Типичен</td><td class="dist-val">0,063</td></tr>
+<tr><td>HJTM109</td><td>Хаоцзятай</td><td>Отклонение</td><td class="dist-val">0,070</td></tr>
+<tr><td>WD-WT5M2</td><td>Вадян</td><td>Отклонение</td><td class="dist-val">0,071</td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">Моделът и какво представлява</h3>
+<p>Две особености се открояват. Първо, редът е забележително устойчив. При четири по-ранни пускания на координатата на Ай (получени от четири различни калкулатора) PLTM310 и WD-WT1H16 винаги са двамата най-близки, PLTM311 и PLTM313 винаги идват след тях, PLTM312 винаги е пети, а HJTM107 — винаги шести. Второ, „типичните“ (inliers) в каталога — индивидите, които стоят в ядрото на групата — са средно по-близо до Ай от „отклоненията“ (outliers) — индивидите, отбелязани като нетипични (средно 0,053 срещу 0,066 тук). Моделът не е съвсем подреден: отклонението PLTM312 е пето, пред типичния HJTM107. Четирите пускания на калкулаторите са четири начина за четене на един и същ геном, така че съгласието им показва, че резултатът е устойчив в рамките на този подход, а не че е независимо възпроизведен.</p>
+<p>Отклоненията са по-далеч по проста причина. „Отклонение“ означава, че индивидът стои встрани от ядрото на групата върху генетичната карта, а тук отклоненията са на 0,032–0,040 от центъра на групата, срещу 0,014–0,021 за типичните. Те са далеч от всички, така че това, че са далеч от Ай, говори нещо за тях, а не за нея. Подобни индивиди често отразяват смес от произходи, различна от тази на мнозинството в групата, което съответства на картината в оригиналната статия за регион в контакт със съседи на север и на юг, макар един човек да не може да го потвърди. Етикетите в каталога никога не са били предназначени да подреждат сходство с Ай.</p>
+<h3 class="sub-heading">Защо това не е нишка към Жълтата река</h3>
+<p>Ключовият тест е прост: появява ли се същият ред при други групи? Появява се — почти точно. Подреждането на осемте индивида по разстояние от съвременни корейци, от проба от японец от периода Кофун, от пробата от Кимхе или от хан китайци от Хенан дава същия ред като при Ай (рангова корелация 1,00 за корейци, Кофун и Кимхе, 0,98 за хан от Хенан, 0,95 за стандартната японска средна). PLTM310 и WD-WT1H16 са просто най-централните индивиди от осмината, най-близо до средата на източноазиатската карта за почти всички. Таблицата показва колко далеч са няколко групи от двамата:</p>
+<table class="dist-table">
+<thead><tr><th>Група</th><th>Разстояние до PLTM310</th><th>Разстояние до WD-WT1H16</th></tr></thead>
+<tbody>
+<tr><td>Хан (Хенан)</td><td class="dist-val">0,023</td><td class="dist-val">0,025</td></tr>
+<tr><td>Корейци</td><td class="dist-val">0,033</td><td class="dist-val">0,034</td></tr>
+<tr><td><strong>Ай</strong></td><td class="dist-val">0,048</td><td class="dist-val">0,049</td></tr>
+<tr><td>Кофун, Хоншу</td><td class="dist-val">0,052</td><td class="dist-val">0,053</td></tr>
+<tr><td>Японци (стандартна средна)</td><td class="dist-val">0,056</td><td class="dist-val">0,056</td></tr>
+<tr><td>Рюкюанска референция</td><td class="dist-val">0,062</td><td class="dist-val">0,058</td></tr>
+</tbody>
+</table>
+<p>Стълбата е такава, каквато я предвижда географията. Колкото по-близо е една група до китайския континент, толкова по-близо е до хората от Жълтата река: най-близо хан китайците, после корейците, после Ай, после японците. Ай стои между корейците и континенталната японска средна, на същото място, което заема в пласт 1. Позицията ѝ — 0,048 срещу 0,056 на японската средна — би означавала, че тя се накланя леко към континента, но този наклон е крехък. Когато най-финото измерение на симулираната ѝ координата се пропусне, предимството изчезва (0,048 за Ай срещу 0,046 за японската средна, осреднено за осмината), редът на осемте индивида се разбърква, а разликата между типичните и отклоненията се свива. При използване само на най-грубите измерения разликата изчезва и едно отклонение, WD-WT5M2, става най-близкото. Моделът живее в частта от координатата, която симулацията на базата на калкулатори може най-трудно да определи, така че не може да носи историческо твърдение.</p>
+<h3 class="sub-heading">Какво може да се каже</h3>
+<p>Доста, стига да остане скромно. Земеделците от Жълтата река отпреди 4000 години са моментна снимка на северната част от източноазиатския генофонд, от който произлизат по-късните популации хан китайци. Cooke et al. (2021) откриват, че пристигналите в Япония през епохата Кофун приличат на съвременните хан китайци, така че континентален елемент, подобен на хан, отдавна е част от японския генофонд. Близостта на Ай до тези индивиди е съвместима с това. Тя не казва, че някой от тези хора е бил неин предшественик, че популация от Жълтата река се е преместила в Япония, или че тя има повече произход от Жълтата река от други японци. От нея не може да се прочете миграционен маршрут. Увереността в „Ай стои в източноазиатския диапазон, близо до групата от Жълтата река като всяка друга източноазиатска популация“ е висока; увереността в нещо, специфично за Жълтата река, е ниска.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Представете си осем селяни, застанали на полето, и девети човек, който идва от морето. Двама от селяните стоят най-близо до средата на полето, така че почти всеки, дошъл от която и да е посока, се оказва най-близо до тези двамата. Това показва сравнението с Жълтата река. То казва, че Ай е на източноазиатската карта, близо до средата ѝ, а не че е дошла от определено село.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Ай е най-близо до PLTM310 и WD-WT1H16 (0,048–0,049), но такава е и всяка източноазиатска група, в същия ред, а моделът избледнява, когато се премахне най-фината част от координатата ѝ. Жълтата река е полезен ориентир, а не родов източник.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 5 ══ -->
+<div class="era-block pn-s_neolithic" id="s_jomon">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 5<br/>Джомон<br/>~14 000–300 г. пр.н.е.</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Хората, които вече са били тук</h2>
+<div class="story"><p>Преди оризопроизводството Япония е принадлежала на Джомон — ловци-събирачи и рибари, които са живели на архипелага хиляди години, правили са някои от най-старата керамика в света и са останали забележително изолирани. Всяка тествана проба Джомон стои приблизително еднакво далеч от Ай — толкова далеч, колкото стои почти всеки японец, защото Джомон са били много характерна популация.</p><p>Това разстояние не означава, че тя няма произход от Джомон. Публикуваните оценки поставят дела на Джомон на около 13–19% за континентални японци и по-висок в Окинава, но простото сравнение със симулирана координата не може да го измери за един човек, затова тук не се претендира за процент Джомон.</p><p>Островите Рюкю разказват най-поразителната история на Джомон: на остров Мияко хората, живели там преди 2800 години, са били почти чисти подобни на Джомон, докато хората, живели там около 1800 г., са били смес от три потока.</p><p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>Присъства в японския произход като цяло; не може да се измери за Ай с тези данни</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Пластът Джомон: петнадесет хиляди години сами</h3>
+<p>Джомон са ловци-събирачи и рибари, живели на архипелага от около 16 000 години насам, а керамика правят от около 16 500 години — една от най-старите в света. Предците им се отделят от другите източноазиатци преди повече от 15 000 години и остават малки и изолирани много хиляди години, затова индивиди от Джомон, живели на хиляди години разстояние, в противоположните краища на архипелага, изглеждат толкова сходни генетично. Cooke et al. (2021) оценяват около 13,1% произход от Джомон при индивидите от периода Кофун и 15,0% при съвременните континентални японци. Изследването на РИКЕН (Liu et al. 2024) открива, че делът варира по региони — от около 13% в Кансай през около 19% в Тохоку до около 28,5% в Окинава. Това са оценки на ниво група, получени с формални методи, и не се прилагат към Ай.</p>
+<p>Седем проби от периода Джомон бяха сравнени с Ай. Всички стоят на 0,167–0,173 — същия диапазон, на който стандартната японска средна стои от Джомон (0,165). Джомон са били толкова характерни, че почти всеки съвременен японец е на приблизително такова разстояние.</p>
+<table class="dist-table">
+<thead><tr><th>Проба от периода Джомон</th><th>Период</th><th>Разстояние</th></tr></thead>
+<tbody>
+<tr><td>Япония, ловци-събирачи Джомон</td><td>Референция за ловци-събирачи Джомон</td><td class="dist-val">0,167</td></tr>
+<tr><td>Япония, Хоншу, ранен Джомон</td><td>Ранен Джомон, Хоншу</td><td class="dist-val">0,169</td></tr>
+<tr><td>Япония, Хоншу, среден–късен Джомон</td><td>Среден–късен Джомон, Хоншу</td><td class="dist-val">0,171</td></tr>
+<tr><td>Япония, Джомон</td><td>Джомон</td><td class="dist-val">0,172</td></tr>
+<tr><td>Япония, Шикоку, късен Джомон</td><td>Късен Джомон, Шикоку</td><td class="dist-val">0,172</td></tr>
+<tr><td>Япония, Шикоку, начален Джомон</td><td>Начален Джомон, Шикоку</td><td class="dist-val">0,173</td></tr>
+<tr><td>Япония, Нагабака 2800BP</td><td>Остров Мияко, ~2800 г. назад</td><td class="dist-val">0,173</td></tr>
+</tbody>
+</table>
+<p>Ранният и късният Джомон тук не се различават. Разликата между всичките седем е само 0,007 — по-малка от ефекта на преначисляването на калкулаторите, така че няма последователна разлика между по-ранния и по-късния Джомон в резултатите на Ай. За да се разграничат, ще е нужна истинска координата Global25 за нея.</p>
+<h3 class="sub-heading">Южните Рюкю през 2800 години</h3>
+<p>Остров Мияко дава рядък времеви ред от едно място. Най-ранната проба от Нагабака, отпреди около 2800 години, е почти чиста, подобна на Джомон: независим, но непрегледан от рецензенти модел Global25 на ExploreYourDNA поставя двама души, погребани там между около 800 и 680 г. пр.н.е., на около 99% Джомон — толкова несмесени, колкото континенталните Джомон от две хиляди години по-рано. До около 1800 г. картината се е променила: Cooke et al. (2023) оценяват около 27% Джомон, като останалото е континентален произход, и заключават, че по-късно пристигналите са хора, които вече са носели континенталните потоци. Оценката за съвременна Окинава от изследването на РИКЕН (около 28,5%) е сходна по размер със стойността за 1800 г., макар да се отнася за друг остров и да е направена с друг метод.</p>
+<p>Стандартната таблица се съгласува с тази картина в общи линии. Старата проба от Мияко е на 0,137 от историческата група от Мияко и на 0,171 от стандартната японска средна; историческата група е на 0,042 от японците и на 0,040 от Хоншу от периода Кофун, а рюкюанската средна е на 0,055 от историческата група и на 0,167 от старата проба. С думи: южните острови се променят от популация, подобна на Джомон, към такава, подобна на континента, а съвременната рюкюанска референция стои много по-близо до състоянието около 1800 г., отколкото до това отпреди 2800 години. Както и другаде, самата рюкюанска средна се държи странно, така че това е груб ориентир за приемственост, а не нейно измерване.</p>
+<p>Къде попада Ай? На 0,173 от старата проба от Мияко и на 0,040 от историческата група, тя стои при съвременния, смесен край на тази редица, като нищо не подсказва профил, необичайно близък до старите островитяни, подобни на Джомон.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Джомон са най-старите хора в тази история, които все още могат да бъдат измерени, а ДНК-то на Ай е приблизително толкова далеч от всички тях, колкото е ДНК-то на почти всеки в Япония. Дали носи повече или по-малко произход от Джомон от другите в Япония, е въпрос за истински тест, а не за този. На остров Мияко Джомон траят най-дълго и после се променят бързо, а Ай стои при по-късното, смесено състояние.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Всяка проба Джомон е приблизително еднакво далеч (0,167–0,173), така че не се претендира за процент Джомон. Мияко преминава от подобно на Джомон към смесено, а Ай стои при смесения край.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 6 ══ -->
+<div class="era-block pn-s_archaic" id="s_archaic">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">Пласт 6<br/>Архаичен<br/>50 000+ г. назад</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Какво споделят всички извън Африка</h2>
+<div class="story"><p>Под всичко стои малко парче неандерталска ДНК — приблизително 1 до 2%, носено от почти всеки с произход извън Африка. Ай почти сигурно също го носи, макар този анализ да не го е картографирал. Източноазиатските популации носят и слаба следа от денисовска ДНК, доста под 1%.</p><p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>Очаква се, не е измерено</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Архаичната утайка: какво споделят всички извън Африка</h3>
+<p>Преди около 50 000–60 000 години предците на хората извън Африка се смесват с неандерталци и почти всеки извън Африка все още носи малък дял от тази ДНК — приблизително 1–2% от генома. Средно източноазиатските геноми носят малко повече от нея от европейските. Втора архаична нишка, от денисовци, присъства в източноазиатските популации на много по-ниско ниво, доста под 1%, и далеч под онова, което се наблюдава в океанските популации. Нито едната не е измерена в резултатите на Ай и нищо в тях не подсказва по-голям дял от типичния.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Този пласт е еднакъв за почти всеки извън Африка, така че казва малко за това къде в Япония или Азия са живели предците на даден човек. Той е на картата заради пълнотата.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Малък споделен неандерталски фон и по-слаба денисовска следа се очакват, но не са измерени.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ NOTABLE FINDINGS ══ -->
+<div class="era-block pn-s_surprises" id="s_surprises">
+<div class="era-marker">
+<span class="era-dot era-dot--mid"></span>
+<span class="era-label">Забележителни<br/>находки</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Три неща, които заслужават втори поглед</h2>
+<div class="story"><p>Първото е съседство. Япония от епохата Кофун, Корея от епохата Кая и историческият остров Мияко са всички в рамките на няколко стотни от координатата на Ай. Това е истински модел и е частта от този доклад, която устоява на всеки тест, но е съседство, а не адрес.</p><p>Второто са две следи, които се стопиха при проверка. Хората от Жълтата река и рюкюанската референция и двете изглеждаха на пръв поглед като връзки. При по-внимателен поглед първото е ориентир, до който е близо всяка източноазиатска група, а второто е референция, която не се държи като обикновена популационна средна.</p><p>Третото е наклон. В пълната координата Ай стои малко към края на хан на картата, но по-голямата част от този наклон идва от едно фино измерение и избледнява, когато то се премахне. Може да е реален, обикновена вариация или артефакт. Не е решено.</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>Един устойчив модел; две следи и един наклон остават открити</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Съседството, което устоява</h3>
+<p>Резултатите на Ай бяха повторени по няколко начина: с всички 25 измерения на координатата ѝ, с премахнато последното (най-финото) и само с първите десет (най-грубите). Някои находки оцеляват във всяка версия. Японците остават най-близката съвременна популация, а пробите от Кимхе и Кофун остават най-близките древни (0,016 и 0,019 без последното измерение, 0,011 и 0,014 само с първите десет). Трите най-близки исторически индивиди от Мияко почти не се движат (NAG039 0,017, 0,017 и 0,015 през трите версии). Каквото и друго да е несигурно за тази координата, съседството не е.</p>
+<p><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Съседство Кофун–Кая–Мияко, което оцелява във всяка версия на теста.</span></p>
+<h3 class="sub-heading">Две следи, които се стопиха</h3>
+<p><strong>Жълтата река.</strong> Близостта на Ай до двама индивиди от Жълтата река прилича на модел, а устойчивият ред при четирите пускания на калкулатори го кара да изглежда като резултат. Но същият ред се появява за корейци, хан и японци от епохата Кофун, така че описва индивидите, а не Ай, и се разбърква, когато най-финото измерение се премахне (пласт 4).</p>
+<p><strong>Рюкюанската средна.</strong> Референцията стои на 0,057 от японската средна, по-близо до популации хан и корейци, отколкото до японски, макар рюкюанците да носят повече произход от Джомон от континента. Само последното ѝ измерение обяснява около 40% от тази разлика. Разстоянието 0,048 на Ай до нея не казва нищо за южна връзка (пласт 1).</p>
+<p><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> И двете заслужават да се разгледат отново с по-добри референции, а нито една не е находка.</span></p>
+<h3 class="sub-heading">Наклон, който идва и си отива</h3>
+<p>По-ранни версии на този доклад отбелязваха умерен континентален наклон: смес от японската средна и хан китайци пасва на Ай по-добре от японската средна сама. Размерът на този наклон зависи от това колко от координатата се използва. Тежестите по-долу описват как пасва геометрията и не са дялове от произход.</p>
+<table class="dist-table">
+<thead><tr><th>Използвани измерения</th><th>Само японци</th><th>Японци + хан (Шанси), пасване</th><th>Тежест на хан</th></tr></thead>
+<tbody>
+<tr><td>Всички 25</td><td class="dist-val">0,025</td><td class="dist-val">0,016</td><td class="dist-val">31%</td></tr>
+<tr><td>Без последното</td><td class="dist-val">0,018</td><td class="dist-val">0,016</td><td class="dist-val">23%</td></tr>
+<tr><td>Само първите десет</td><td class="dist-val">0,011</td><td class="dist-val">0,011</td><td class="dist-val">6%</td></tr>
+</tbody>
+</table>
+<p>При най-грубите измерения Ай стои точно върху японската средна и добавянето на хан не помага с нищо. Наклонът расте, когато се включи най-финото измерение, а само то обяснява 46% от квадрата на разликата между Ай и японската средна. Правдоподобна причина е, че най-фините измерения са тези, които симулацията на базата на калкулатори най-трудно може да определи, макар файловете да не могат да го потвърдят. 12,3% китайски на MyHeritage сочат в същата посока, но това е етикет на друга компания и не може да реши въпроса. Честното обобщение е, че всеки континентален наклон над японската средна е малък, несигурен и не е установен от тази координата.</p>
+<p><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Малък континентален наклон в пълната координата, който се свива, когато най-ненадеждното ѝ измерение се премахне. Оставен открит.</span></p>
+</div></div>
+</div>
+</div>
+<!-- ══ SNPs ══ -->
+<div class="era-block pn-s_snps" id="s_snps">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">Родови<br/>SNP маркери</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Следи, написани с единични букви</h2>
+<div class="story"><p>Някои следи са единични букви в ДНК-то, прочетени директно от суровия файл на Ай. Тя носи две копия на източноазиатския вариант на EDAR — свързания с по-дебела коса и повече потни жлези. При гените, където би се проявил европейски произход (кожа, очи, смилане на мляко), винаги носи предковите версии.</p><p>Това са директни четения, а не оценки. Но един ген е намек за една черта, никога процент от произход, и никой от тях не може да разграничи произхода от Джомон, Яйой и Кофун.</p><p class="sure"><span class="meter m3"><i></i><i></i><i></i></span>Сигурно, прочетено директно от ДНК-то</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Основни родово информативни генотипове</h3>
+<p class="descent-note">Директни четения от суровия файл на MyHeritage (build 37, права верига). Всеки генотип е двойката букви, действително прочетена от файла, а не оценка. Файлът идва от секвениране на целия геном с ниско покритие, така че някои четения са статистически извеждани.</p>
+<div class="snp-table-wrap">
+<table class="snp-table">
+<thead><tr><th>rsID</th><th>Ген</th><th>Генотип</th><th>Значение</th></tr></thead>
+<tbody>
+<tr><td class="snp-rsid">rs3827760</td><td class="snp-gene">EDAR</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">Източноазиатският вариант (EDAR 370A, свързан с по-дебела коса, повече потни жлези и лопатовидни резци) се чете като G на тази верига и Ай носи две копия. Среща се почти при всички източноазиатци и почти при никой европеец или африканец, така че пасва на произхода ѝ, но не може да каже колко е от Джомон, Яйой или Кофун.</td></tr>
+<tr><td class="snp-rsid">rs17822931</td><td class="snp-gene">ABCC11</td><td class="snp-geno snp-found">TC</td><td class="snp-desc">Ген за ушна кал: едно копие за суха ушна кал (T) и едно за влажна (C). Сухият вариант е често срещан в Източна Азия, така че едно копие е обичайно.</td></tr>
+<tr><td class="snp-rsid">rs671</td><td class="snp-gene">ALDH2</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">Обичайната версия. Алелът A (източноазиатският вариант за зачервяване от алкохол) се носи от значително малцинство в Източна Азия, а Ай няма такъв, което не е нещо забележително.</td></tr>
+<tr><td class="snp-rsid">rs1800414</td><td class="snp-gene">OCA2</td><td class="snp-geno snp-found">TT</td><td class="snp-desc">Специфичният за Източна Азия вариант за изсветляване на кожата (алел C) не се носи. Той е често срещан, но не универсален при източноазиатците, така че сам по себе си не е информативен.</td></tr>
+<tr><td class="snp-rsid">rs1426654</td><td class="snp-gene">SLC24A5</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">Основният европейски локус за изсветляване на кожата: предковата версия, както се очаква при източноазиатски произход.</td></tr>
+<tr><td class="snp-rsid">rs16891982</td><td class="snp-gene">SLC45A2</td><td class="snp-geno snp-found">CC</td><td class="snp-desc">Втори европейски локус за изсветляване на кожата: също предковата версия.</td></tr>
+<tr><td class="snp-rsid">rs1042602</td><td class="snp-gene">TYR</td><td class="snp-geno snp-found">CC</td><td class="snp-desc">Тирозиназа: предкова. Производният алел (A) е често срещан при европейците и липсва при източноазиатците.</td></tr>
+<tr><td class="snp-rsid">rs12913832</td><td class="snp-gene">HERC2</td><td class="snp-geno snp-found">AA</td><td class="snp-desc">Превключвателят за сини очи: AA е предковият генотип за кафяви очи, обичайният в Източна Азия.</td></tr>
+<tr><td class="snp-rsid">rs4988235</td><td class="snp-gene">LCT/MCM6</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">Европейският вариант за устойчивост на лактазата (алел A) не присъства. Това е обичайното състояние в Източна Азия.</td></tr>
+<tr><td class="snp-rsid">rs2814778</td><td class="snp-gene">DARC</td><td class="snp-geno snp-found">TT</td><td class="snp-desc">Обичайната неафриканска версия. Алелът C (Duffy-отрицателен) е почти универсален в Западна и Централна Африка и тук липсва.</td></tr>
+<tr><td class="snp-rsid">rs1805007</td><td class="snp-gene">MC1R</td><td class="snp-geno snp-missing">НЕ Е ВЪВ ФАЙЛА</td><td class="snp-desc">Вариант за червена коса. Тази позиция не е в масива на MyHeritage.</td></tr>
+</tbody>
+</table>
+</div>
+<p>Файлът съдържа около 585 000 позиции в 22-те номерирани хромозоми и X хромозомата, без данни за Y-хромозомата и митохондриите. Бащините и майчините хаплогрупи не могат да се прочетат от него и биха изисквали отделен Y-ДНК или mtДНК тест.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи</span>Проверени са единадесет позиции и всички съответстват на източноазиатски произход, без изненади. Най-информативен е EDAR: Ай носи източноазиатската версия и в двете хромозоми. Въпреки това един ген не казва нищо за това колко произход от Джомон, Яйой или Кофун носи тя и никой от тези не разграничава трите.<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Следите от единични гени съответстват на източноазиатски произход. Те са намеци, а не измерен процент произход.</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ SYNTHESIS ══ -->
+<div class="era-block pn-s_synthesis" id="s_synthesis">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">Пълната<br/>картина</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Японски геном в съседство, което обхваща един проток</h2>
+<div class="story"><p>Ловци-събирачи, които са били тук първи, оризопроизводители, пристигнали от континента, и по-късна вълна източноазиатски новодошли в епохата на гробните могили — наслоени и смесени. ДНК-то на Ай не е един народ. То е мястото на срещата на няколко, а така е направена и самата Япония.</p><p>Най-близки до нея са японците, после корейците отсреща, а сред древните хора — група отпреди около 1700 години от двете страни на Корейския проток. Жълтата река и Рюкю са интересни странични пътища, които тези данни още не могат да проследят.</p><p>Под всичко това, както при почти всеки с произход извън Африка, лежи малко парче неандерталска ДНК, около 1 до 2%.</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>Доста сигурно като цяло</p></div></div>
+<div class="curious"><p class="curious-label">Разкопката</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Пълната разкопка: какво казват заедно всичките седем пласта</h3>
+<p>На повърхността MyHeritage описва Ай като японка с по-малък китайски дял — етикети, които казват повече за референтния панел на компанията, отколкото за родословното ѝ дърво. Разстоянията на Global25 са по-точни: японци на 0,025, корейци плътно след тях на 0,028, манджури и хан по-навън. Петте калкулатора са съгласни за японците на първо място и редът устоя при всяка версия на теста. Окинавската референция, добавена в това издание, е твърде необичайна, за да каже нещо за южна връзка.</p>
+<p>Под съвременния пласт публикуваната история на архипелага дава структурата: ловци-събирачи Джомон, земеделци Яйой от Североизточна Азия и приток от източноазиатски произход в епохата Кофун, наподобяващ съвременните хан китайци. Древните проби се вписват в този ред. Най-близко е трио отпреди около 1700 години: Кимхе в Корея от епохата Кая (0,018), Хоншу от периода Кофун (0,022) и втора проба от Кимхе (0,023), а близостта им една до друга пасва на картината на два бряга в тесен контакт. Исторически индивиди от остров Мияко в южните Рюкю също стоят близо (0,017–0,037, отделен координатен набор), смесени по произход и с повече Джомон от континента, което ги прави следа за бъдещи тестове, а не южен произход. Следват пробите Яйой (0,063, 0,090), земеделците от Жълтата река отпреди 4000 години (0,048–0,071) са ориентир, до който е близо всяка източноазиатска група, в същия ред, а Джомон са най-далеч (0,167–0,173), както за почти всеки в Япония. Единадесетте директни генотипа всички съответстват на източноазиатски произход.</p>
+<p>Измерванията още не могат да дадат числа на пластовете: яйойските индивиди идват от един ъгъл на Кюшу, координатата зад разстоянията е симулирана, а най-финото ѝ измерение е най-ненадеждното. Онова, което оцелява при всяка версия на теста, е съседството.</p>
+<div class="plain-box">
+<span class="plain-label">С прости думи: цялата разкопка, от началото до края</span>
+<p>Прочетете историята отгоре надолу и тя прилича на обелване на боя от стара къща. Всеки слой е по-нов от този под него и никой не е изтрил другите. На повърхността е жена, чиито най-близки живи роднини са японци, а корейците следват плътно. Обелете малко и ще видите годините на Кофун, когато се издигат гробните могили и от континента пристигат нови хора, а отвъд протока — хората на Кая в Корея, които в този тест изглеждат почти същите. Обелете още и ще видите яйойските оризопроизводители, дошли преди това и смесили се с хората, които вече са били там.</p>
+<p style="margin-top:.8rem">Под тях са Джомон, които са живели на островите хиляди години в почти пълна изолация и чиито последни несмесени потомци може да са били на острови като Мияко, докато и до тях не са стигнали новодошли. Под дори това, както при почти всеки извън Африка, е слаба следа от неандерталски произход. Всеки пласт е истинска история, а ДНК-то на Ай я поставя в японското население, в съседството, което тези пластове са изградили.</p>
+<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>Извод:</strong> Една непрекъсната история: Джомон → земеделци Яйой → новодошли от епохата Кофун → съвременното японско население, с Корея и южните острови като близки съседи. Връзките с Жълтата река и Рюкю са открити въпроси, а не находки.</span></p>
+</div>
+<div class="insight-box insight-box--final">
+<span class="insight-label insight-label--white">Родовото уравнение на Ай</span>
+<div class="equation">Ловци-събирачи Джомон — първите уседнали хора на архипелага<br/>
+        + Земеделци Яйой — оризопроизводство от континента, ~300 г. пр.н.е.<br/>
+        + Източноазиатски новодошли от епохата Кофун — ~III–VII век<br/>
+        = <strong>Населението на японския архипелаг</strong><br/><br/>
+<strong>Най-близко съвременно: японци 0,025 · корейци 0,028</strong><br/>
+<strong>Най-близко древно: Кимхе, Корея 0,018 · Хоншу, Кофун 0,022</strong><br/>
+<strong>Следа към южните Рюкю: Мияко NAG039 0,017 (отделен координатен набор)</strong><br/>
+<strong>Ориентир Жълта река: 0,048–0,071 · Проби Джомон: 0,167–0,173</strong><br/>
+<strong>Всички разстояния от симулирана G25 координата</strong></div>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ METHODS AND DATA ══ -->
+<div class="era-block pn-s_methods" id="s_methods" style="border-bottom:none">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">Приложение<br/>Методи<br/>и данни</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>Как бяха направени измерванията</h2>
+<div class="story"><p>Всичко в горните пластове се основава на шепа файлове с данни и няколко прости проверки. Това приложение ги изброява, казва какво е тествано и назовава онова, което още липсва.</p></div></div>
+<div class="curious"><p class="curious-label">Приложение</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">Набори от данни и техният произход</h3>
+<table class="dist-table">
+<thead><tr><th>Данни</th><th>Какво представляват</th><th>Доколко да се вярва</th></tr></thead>
+<tbody>
+<tr><td>Суров ДНК файл</td><td>Файл на MyHeritage от секвениране на целия геном с ниско покритие, build 37, около 585 000 позиции (хромозоми 1–22 и X)</td><td>Директни четения. Използван само за таблицата с единични гени.</td></tr>
+<tr><td>Координатата на Ай</td><td>Ai_Consensus_G25_v1_sim_scaled — претеглена средна на координати, симулирани от изходите на четири калкулатора (Eurogenes K15, K13, K36 и HarappaWorld). Не е проектирана от суровия ѝ файл.</td><td>Приблизителна. Водещите измерения са добре ограничени; най-фините — не (вж. по-долу). Разлики от около 0,01 или по-малко не бива да се четат прекалено.</td></tr>
+<tr><td>Стандартна таблица</td><td>Мащабирани средни стойности на Global25 от Vahaduo (съвременни и древни), включително редове за японци, корейци, хан, Кофун, Кимхе, Джомон, China_YR_LN и Нагабака</td><td>Основната референтна рамка за пластове 1–3 и 5.</td></tr>
+<tr><td>Редове за Яйой</td><td>Shomura и трима индивиди от Neshiko, добавени в таблицата на ръка</td><td>Доставчикът не е записан в предоставените файлове.</td></tr>
+<tr><td>Индивиди от Жълтата река</td><td>Осем индивида от Късния неолит (каталог Genoplot; Ning et al. 2020): Хаоцзятай (2), Пинлянтай (4), Вадян (2)</td><td>Обектите и броят съвпадат с обобщаващата таблица на статията. Полът, покритието и етикетите за отклонения не са сверени с допълнителните таблици.</td></tr>
+<tr><td>Координати от Нагабака</td><td>Девет индивида от остров Мияко, DNAGENICS (файл Nagabaka9)</td><td>Различен доставчик. Държан в рамките на собствения си файл. Датирането на петимата от по-ранния период идва от предоставения списък с проби.</td></tr>
+<tr><td>Рюкюанска референция</td><td>Средна „Ryukyuan (ниска резолюция)“, публикувана от ExploreYourDNA през октомври 2026 г.; броят проби и съставът по острови са неизвестни</td><td>Държи се необичайно (вж. по-долу). Третирана като неубедителна.</td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">Какво беше проверено, преди да се вярва на разстоянията</h3>
+<p>Global25 описва всеки геном с 25 числа, подредени от най-широките разлики между популациите до най-фините. Споделянето на 25 числа не прави два координатни набора съвместими. Направени са три проверки. Осемте индивида от Жълтата река се усредняват до точка само на 0,005 от собствения ред China_YR_LN на таблицата, така че този файл стои в същото пространство като таблицата. Рюкюанската средна не е така: тя е на 0,057 от японската средна, по-близо до хан от Шанси и югури, отколкото до която и да е японска популация, а последното ѝ измерение е на около 4,7 разсейвания от японската средна. Историческият ред от Нагабака в таблицата е на 0,037–0,054 от трите най-близки индивида на DNAGENICS, но редът на таблицата за Нагабака отпреди 2800 години е на 0,16–0,22 от всичките девет, така че координатите на DNAGENICS от по-ранния период не съвпадат с него.</p>
+<p>Собствената координата на Ай е най-голямата неизвестна. В нея само последното измерение съставлява 46% от квадрата на разликата до японската средна, затова всеки резултат беше повторен с всички 25 измерения, без последното и само с първите десет:</p>
+<table class="dist-table">
+<thead><tr><th>Резултат</th><th>Всички 25</th><th>Без последното</th><th>Първите 10</th><th>Оценка</th></tr></thead>
+<tbody>
+<tr><td>Най-близка съвременна популация</td><td>Японци 0,025</td><td>Японци 0,018</td><td>Японци 0,011 (групи от Тибетския регион — почти наравно)</td><td>Устоява</td></tr>
+<tr><td>Най-близки древни (Кимхе, Кофун)</td><td>0,018, 0,022</td><td>0,016, 0,019</td><td>0,011, 0,014</td><td>Устоява</td></tr>
+<tr><td>Най-близки от Нагабака (NAG039, 035, 036)</td><td>0,017, 0,027, 0,037</td><td>0,017, 0,027, 0,033</td><td>0,015, 0,026, 0,029</td><td>Устоява</td></tr>
+<tr><td>Ай е по-близо до японци, отколкото до рюкюанската референция</td><td>0,025 срещу 0,048</td><td>0,018 срещу 0,044</td><td>0,011 срещу 0,031</td><td>Устоява</td></tr>
+<tr><td>Тежест на хан при пасването японци + хан</td><td>31%</td><td>23%</td><td>6%</td><td>Неустойчиво</td></tr>
+<tr><td>Ред при Жълтата река (най-близък индивид)</td><td>PLTM310</td><td>PLTM311</td><td>WD-WT5M2</td><td>Неустойчиво</td></tr>
+<tr><td>Средно разстояние, типични срещу отклонения</td><td>0,053 срещу 0,066</td><td>0,044 срещу 0,054</td><td>0,034 срещу 0,034</td><td>Неустойчиво</td></tr>
+<tr><td>Ай е по-близо до групата от Жълтата река, отколкото е японската средна</td><td>0,058 срещу 0,067</td><td>0,048 срещу 0,046</td><td>0,034 срещу 0,028</td><td>Неустойчиво</td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">Жълтата река: четирите пускания на калкулатори</h3>
+<p>Таблиците по калкулатори, предоставени със заявката (HarappaWorld, K13, K15, K36), са използвани както са дадени; четирите координатни файла зад тях не бяха налични, така че тези числа не са преизчислени тук. Средните рангове са PLTM310 1,25, WD-WT1H16 1,75, PLTM311 и PLTM313 3,50, PLTM312 5,00, HJTM107 6,00, HJTM109 и WD-WT5M2 7,50, а средното разстояние на типичните е по-малко от средното разстояние на отклоненията при всичките четири (0,050–0,061 срещу 0,064–0,074). Четирите са трансформации на едни и същи данни и не са независими тестове. Консенсусните стойности в пласт 4 са преизчислени от предоставените файлове и съответстват на този ред.</p>
+<h3 class="sub-heading">Файлове, които още липсват</h3>
+<p>Четири референтни файла, посочени в заявката, не бяха предоставени като координатни файлове: <strong>Japanese_modern_n476</strong>, <strong>Kofun_Honshu_AD571_625_average</strong>, <strong>Okinawa_Nagabaka_BC800_average</strong> и <strong>Okinawa_Nagabaka_historic_AD1800_average</strong>. На тяхно място бяха използвани редовете на стандартната таблица за японци, Кофун и Нагабака, и няма гаранция, че съвпадат с тези средни. Четирите координатни файла на калкулаторите на Ай (HW, K13, K15 и K36) също не бяха предоставени. Нито една координата не е въвеждана на ръка.</p>
+<div class="insight-box">
+<span class="insight-label">Какво би решило отворените въпроси</span>Истинска координата Global25 за Ай, изчислена от суровия ѝ файл през същия процес като референтната таблица, би показала колко от сигнала на най-финото измерение оцелява и би позволила сравненията с Жълтата река, рюкюанците и Нагабака да се направят както трябва. Рюкюанска референция с документирани проби и нормално поведение, плюс древни проби от остров Окинава, би проверила южния въпрос. Сравнения по отделни индивиди от Жълтата река през същия процес и формално моделиране на примеса спрямо публикувани източници биха проверили дали съществува някакъв специфичен за Жълтата река сигнал. Дотогава всяко твърдение за Жълтата река и Рюкю тук е следа, а не находка.</div>
+<h3 class="sub-heading">Литература</h3>
+<p>Cooke NP, Mattiangeli V, Cassidy LM, Okazaki K, Stokes CA, Onbe S, Hatakeyama S, Machida K, Kasai K, Tomioka N, Matsumoto A, Ito M, Kojima Y, Bradley DG, Gakuhari T, Nakagome S (2021). Ancient genomics reveals tripartite origins of Japanese populations. <em>Science Advances</em> 7: eabh2419. doi:10.1126/sciadv.abh2419. Източник на модела с трите потока — Джомон, Яйой (североизточноазиатски) и Кофун (източноазиатски).</p>
+<p>Cooke NP, Mattiangeli V, Cassidy LM, Okazaki K, Kasai K, Bradley DG, Gakuhari T, Nakagome S (2023). Genomic insights into a tripartite ancestry in the Southern Ryukyu Islands. <em>Evolutionary Human Sciences</em> 5: e23. doi:10.1017/ehs.2023.18. Източник на груповите оценки за Нагабака и на предложението за по-късно движение.</p>
+<p>Ning C, Li T, Wang K, Zhang F, Li T, Wu X, Gao S, Zhang Q, Zhang H, Hudson MJ, Dong G, Wu S, Fang Y, Liu C, Feng C, Li W, Han T, Li R, Wei J, Zhu Y, Zhou Y, Wang C-C, Fan S, Xiong Z, Sun Z, Ye M, Sun L, Wu X, Liang F, Cao Y, Wei X, Zhu H, Zhou H, Krause J, Robbeets M, Jeong C, Cui Y (2020). Ancient genomes from northern China suggest links between subsistence changes and human migration. <em>Nature Communications</em> 11: 2700. doi:10.1038/s41467-020-16557-2.</p>
+<p>Liu X, et al. (2024). Decoding triancestral origins, archaic introgression, and natural selection in the Japanese population by whole-genome sequencing. <em>Science Advances</em> 10(16): eadi8419. Регионални оценки на произхода от Джомон (около 28,5% Окинава, 18,9% Тохоку, 13,4% Кансай), по резюме на ExploreYourDNA.</p>
+<p>Gelabert P, et al. (2022). Northeastern Asian and Jomon-related genetic structure in the Three Kingdoms period Gaya Confederacy. <em>Current Biology</em>. Източник на геномите от Кимхе.</p>
+<p>Robbeets M, et al. (2021). Triangulation supports agricultural spread of the Transeurasian languages. <em>Nature</em> 599: 616–621. Първоначална публикация на секвенционните данни от Нагабака, както са цитирани от Cooke et al. (2023).</p>
+<p>Kim J, et al. (2026). Ancient genomes reveal early-stage admixture and genetic diversity in the Northwestern Kyushu Yayoi. <em>Scientific Reports</em> 16: 4833, по резюме на ExploreYourDNA (2026), „Japan Is Made of Three Peoples, Not Two“, което предоставя и рюкюанската референция и независим, непрегледан от рецензенти модел Global25 за произхода от Джомон.</p>
+</div></div>
+</div>
+</div>
+</div>
+</body>
+</html>
