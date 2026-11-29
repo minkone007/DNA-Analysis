@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>松下・愛 — 発掘、ストーリー版</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --parchment:#f5efe4;--parchment-dark:#ede3d0;--ink:#1c1610;--ink-mid:#4a3f30;
+  --ink-light:#8a7a65;--accent:#7a3a1a;--accent-light:#c4845a;--gold:#b89a5a;
+  --gold-light:#e8d5a0;--steppe:#6b8a6b;--sea:#3a6b8a;--stone:#8a8a7a;
+  --cinnabar:#8a2a1a;--era-line:#c8b89a;--east:#2a6b5a;
+}
+body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.9}
+
+.lang-bar{position:fixed;top:1rem;right:1.2rem;z-index:200;display:flex;gap:.4rem}
+.lang-btn{font-family:'Inter',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-decoration:none;padding:.3rem .7rem;border-radius:3px;background:rgba(28,22,16,.85);color:var(--ink-light);border:1px solid #3a3020;backdrop-filter:blur(4px);transition:color .15s,border-color .15s}
+.lang-btn:hover{color:var(--gold-light);border-color:var(--gold)}
+.lang-btn--active{color:var(--gold);border-color:var(--gold);pointer-events:none}
+
+.cover{background:var(--ink);color:var(--parchment);padding:6rem 4rem 5rem;position:relative;overflow:hidden}
+.cover::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(255,255,255,.015) 40px,rgba(255,255,255,.015) 41px);pointer-events:none}
+.cover-eyebrow{font-family:'Inter',sans-serif;font-size:.7rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.cover h1{font-size:3.5rem;font-weight:400;letter-spacing:-.02em;color:var(--parchment);line-height:1.1;margin-bottom:.5rem}
+.cover-sub{font-size:1.3rem;font-style:italic;color:var(--gold-light);margin-bottom:.8rem}
+.cover-sub2{font-family:'Inter',sans-serif;font-size:.78rem;color:#a09070;letter-spacing:.08em;margin-bottom:3.5rem}
+.cover-meta{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-light);border-top:1px solid #3a3020;padding-top:1.5rem;display:flex;gap:2.5rem;flex-wrap:wrap}
+.cover-stat{display:flex;flex-direction:column}
+.cover-stat-val{font-size:1.8rem;font-weight:600;color:var(--gold-light);font-family:'EB Garamond',serif}
+.cover-stat-label{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-light)}
+
+.nav-sidebar{position:fixed;left:0;top:0;bottom:0;width:200px;background:var(--ink);padding:2rem 1rem;overflow-y:auto;z-index:100}
+.nav-sidebar h4{font-family:'Inter',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;padding-bottom:.6rem;border-bottom:1px solid #3a3020}
+.nav-link{display:block;font-family:'Inter',sans-serif;font-size:.73rem;color:var(--ink-light);text-decoration:none;padding:.3rem .4rem;border-radius:3px;margin-bottom:.1rem;line-height:1.4;transition:color .15s,background .15s}
+.nav-link:hover{color:var(--gold-light);background:rgba(255,255,255,.05)}
+.nav-divider{border:none;border-top:1px solid #2a2218;margin:.8rem 0}
+.main-content{margin-left:200px}
+
+.era-block{display:flex;gap:0;padding:3.5rem 4rem 3.5rem 0;border-bottom:1px solid var(--parchment-dark);max-width:1100px;margin:0 auto}
+.era-marker{width:120px;flex-shrink:0;position:relative;padding-top:.35rem;display:flex;flex-direction:column;align-items:center;gap:.4rem}
+.era-marker::before{content:'';position:absolute;left:50%;top:0;bottom:-3.5rem;width:1px;background:var(--era-line);transform:translateX(-50%);z-index:0}
+.era-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid var(--parchment);box-shadow:0 0 0 3px var(--gold);align-self: center;z-index:1;flex-shrink:0}
+.era-dot--mid{background:var(--steppe);box-shadow:0 0 0 3px var(--steppe)}
+.era-dot--ancient{background:var(--stone);box-shadow:0 0 0 3px var(--stone)}
+.era-dot--special{background:var(--accent);box-shadow:0 0 0 3px var(--accent)}
+.era-label{font-family:'Inter',sans-serif;font-size:.62rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-light);text-align:center;line-height:1.4;background-color: var(--parchment);z-index:1}
+.era-content{flex:1;padding-left:2.5rem}
+.era-content h2{font-size:1.7rem;font-weight:600;color:var(--ink);margin-bottom:1.2rem;letter-spacing:-.01em;line-height:1.2}
+.era-content p{margin-bottom:1.1rem;color:var(--ink-mid);font-size:1rem;line-height:1.85}
+.sub-heading{font-size:1.15rem;font-weight:600;color:var(--ink);margin:2rem 0 .8rem;padding-bottom:.3rem;border-bottom:1px solid var(--parchment-dark)}
+.descent-note{font-style:italic;color:var(--ink-light)!important;font-size:.95rem!important;margin-bottom:1.6rem!important;padding-bottom:1rem;border-bottom:1px dashed var(--era-line)}
+
+.insight-box{background:var(--parchment-dark);border-left:4px solid var(--gold);padding:1.1rem 1.4rem;margin:1.5rem 0;border-radius:0 6px 6px 0}
+.insight-box--final{background:var(--ink);color:var(--parchment);border-color:var(--gold)}
+.insight-label{font-family:'Inter',sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:.5rem}
+.plain-box{background:rgba(58,107,138,.07);border-left:4px solid var(--sea);padding:1.1rem 1.4rem;margin:1.6rem 0;border-radius:0 6px 6px 0;color:var(--ink-mid)}
+.plain-box strong{color:var(--ink);font-weight:600}
+.plain-box em{font-style:italic;color:var(--ink)}
+.plain-box mark{background:var(--gold-light);color:var(--ink);padding:.05em .25em;border-radius:3px;font-style:normal}
+.plain-label{font-family:'Inter',sans-serif;font-style:normal;font-size:.63rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sea);display:block;margin-bottom:.45rem}
+.insight-label--white{color:var(--gold-light)}
+.equation{font-family:'Inter',sans-serif;font-size:.88rem;line-height:2.1;color:var(--gold-light)}
+.equation strong{color:#fff;font-size:1rem}
+
+.dist-table{width:100%;border-collapse:collapse;font-size:.85rem;margin:1.2rem 0}
+.dist-table th{font-family:'Inter',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-light);padding:.4rem .5rem;border-bottom:2px solid var(--parchment-dark);text-align:left}
+.dist-table td{padding:.32rem .5rem;border-bottom:1px solid var(--parchment-dark);vertical-align:middle}
+.dist-table tr:first-child td{font-weight:600;color:var(--ink)}
+.dist-bar-bg{width:160px;height:6px;background:var(--parchment-dark);border-radius:3px;display:inline-block;vertical-align:middle;margin-right:.5rem}
+.dist-bar-fill{height:100%;border-radius:3px;background:var(--gold);display:block}
+.dist-bar-fill--steppe{background:var(--steppe)}
+.dist-bar-fill--stone{background:var(--stone)}
+.dist-val{font-family:'Inter',monospace;font-size:.78rem;color:var(--ink-light)}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin:1.5rem 0}
+.table-heading{font-family:'Inter',sans-serif;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-light);margin-bottom:.6rem}
+.data-table{width:100%;border-collapse:collapse;font-size:.88rem}
+.data-table td{padding:.3rem .4rem;border-bottom:1px solid var(--parchment-dark);vertical-align:middle}
+.pct-cell{width:70%}
+.pct-bar{display:inline-block;height:6px;background:var(--gold);border-radius:3px;vertical-align:middle;margin-right:.4rem;opacity:.75}
+.pct-val{font-family:'Inter',sans-serif;font-size:.8rem;color:var(--ink-light)}
+
+.snp-table-wrap{margin:1.5rem 0;overflow-x:auto}
+.snp-table{width:100%;border-collapse:collapse;font-size:.82rem}
+.snp-table th{font-family:'Inter',sans-serif;font-size:.62rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-light);padding:.4rem .5rem;border-bottom:2px solid var(--parchment-dark);text-align:left}
+.snp-table td{padding:.35rem .5rem;border-bottom:1px solid var(--parchment-dark);vertical-align:top}
+.snp-rsid{font-family:'Inter',monospace;font-size:.78rem;color:var(--accent)}
+.snp-gene{font-family:'Inter',sans-serif;font-weight:600;font-size:.82rem}
+.snp-geno{font-family:'Inter',monospace;font-weight:700;font-size:.9rem}
+.snp-found{color:var(--steppe)}
+.snp-missing{color:var(--ink-light);font-weight:400;font-size:.78rem}
+.snp-desc{font-size:.82rem;color:var(--ink-light)}
+
+.disclaimer{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-light);background:var(--parchment-dark);padding:1rem 1.4rem;margin:0;line-height:1.6;border-top:1px solid var(--era-line)}
+
+/* ═══ GENETIC STRATIGRAPHY — CHRONOLOGICAL FIELD ═══ */
+.genetic-stratigraphy{margin:3.5rem 0 0;padding:1.5rem 0 0;background:transparent;border:none;border-radius:0}
+.strat-intro{max-width:720px;margin:0 auto 3rem;text-align:center}
+.strat-kicker{display:block;font-family:'Inter',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.35rem}
+.strat-intro h2{font-size:clamp(1.3rem,2.6vw,1.7rem);margin-bottom:.5rem}
+.strat-intro p{color:var(--ink-light);font-size:.95rem;line-height:1.6}
+.band-label{min-width:0}
+.band-label strong{display:block;font-size:.84rem;line-height:1.2;font-weight:600}
+.band-label span{display:block;margin-top:.12rem;font-size:.66rem;line-height:1.25;color:var(--ink-light)}
+.band-distance{flex-shrink:0;font-family:'Inter',sans-serif;font-size:.63rem;color:var(--ink-light);white-space:nowrap}
+.band-slavic{border-left-color:var(--cinnabar)}.band-thracian{border-left-color:var(--accent)}.band-modern{border-left-color:var(--gold)}
+.band-steppe{border-left-color:var(--steppe)}
+.band-farmer{border-left-color:var(--sea)}
+.band-whg{border-left-color:var(--stone)}
+.band-ehg{border-left-color:#5a7a5a}.band-chg{border-left-color:#7a6a4a}
+.band-deep{min-height:70px;background:rgba(28,22,16,.035);border:none;border-left:4px solid var(--ink);box-shadow:none}
+.deep-note{max-width:430px;margin-left:auto;font-size:.66rem;line-height:1.4;color:var(--ink-light);font-style:italic}
+@media (max-width:700px){
+.genetic-stratigraphy{padding:2rem 0 2.5rem}
+.band-label strong{font-size:.75rem}.band-label span{font-size:.60rem}.band-distance{font-size:.56rem}.deep-note{display:none}}
+ 
+.strata-zone{position:absolute;left:0;width:100%}
+.strata-zone--modern{background:var(--gold)}
+.strata-zone--slavic{background:var(--cinnabar)}.strata-zone--thracian{background:var(--accent)}
+.strata-zone--steppe{background:var(--steppe)}.strata-zone--farmer{background:var(--sea)}
+.strata-zone--whg{background:var(--stone)}.strata-zone--ehg{background:#5a7a5a}.strata-zone--chg{background:#7a6a4a}
+.strata-zone--deep{background:var(--ink)}
+
+/* ═══════════════════════════════════════════════════════════════
+   GENETIC STRATIGRAPHY — DUAL LINEAGE
+   ═══════════════════════════════════════════════════════════════ */
+.genetic-stratigraphy { margin: 3.5rem 0 0rem; padding: 2.5rem 0 0rem; background: transparent; border: none; --rail-w: 10px; --hg-w: 15px; --axis-w: 120px; }
+
+/* ── INTRO ── */
+.strat-intro { max-width: 720px; margin: 0 auto 2.5rem; text-align: center; }
+.strat-kicker { display: block; font-family: 'Inter', sans-serif; font-size: .68rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin-bottom: .35rem; }
+.strat-intro h2 { font-size: clamp(1.3rem, 2.6vw, 1.7rem); margin-bottom: .5rem; }
+.strat-intro p { color: var(--ink-light); font-size: .95rem; line-height: 1.6; }
+
+/* ── SHARED MAP CONTAINER ── */
+.dual-heads, .dual-field { --axis-half: 60px; max-width: 1100px; margin: 0 auto; position: relative; }
+
+/* ── COLUMN HEADERS ── */
+.dual-heads { display: grid; grid-template-columns: 1fr calc(var(--axis-half) * 2) 1fr; align-items: end; margin-bottom: 1rem; max-width: 920px; padding: 0 2rem; box-sizing: border-box; }
+.dual-head strong { display: block; font-size: .9rem; letter-spacing: .04em; }
+.dual-head span { display: block; font-size: 1rem; color: var(--ink-light); margin-top: .15rem; }
+.dual-head--paternal { text-align: right; padding-right: 1rem; }
+.dual-head--time { position: relative; top: auto; left: auto; margin-bottom: 1rem; text-align: center; font-family: Inter, sans-serif; font-size: 0.7rem; letter-spacing: 0.1em; color: var(--ink-light); }
+
+/* ── MAIN STRATIGRAPHY FIELD ── */
+.dual-field { position: relative; z-index: 5; width: 100%; height: 1900px; --rail-w: 10px; --hg-w: 15px; --axis-w: 120px; --card-inset: 28px; --line-width: 55%; --connector-w: 24px; }
+.summary-images-container { display: flex; flex-direction: column; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 2.35rem 1.5rem; position: absolute; top: 46%; left: -8.25rem; transform: translate(-50%, -50%); width: max-content; z-index: 5; }
+.summary-image { display: flex; flex-direction: column; align-items: center; width: 140px; flex-shrink: 0; }
+.summary-image img { width: 130px; height: 130px; object-fit: contain; object-position: center top; background: #f5f0e6; box-sizing: border-box; display: block; }
+.summary-image-text { margin-top: 0.55rem; color: var(--ink, #3c3226); font-weight: 600; text-align: center; font-size: 0.78rem; line-height: 1.25; letter-spacing: 0.02em; z-index: 5;background-color: var(--parchment); }
+.summary-image--portrait { width: 180px; margin: 1rem 0 0 0; }
+.summary-image--portrait img { width: 160px; height: 150px; object-fit: contain; object-position: center top; background: #f5f0e6; box-sizing: border-box; display: block; z-index: 5; }
+.summary-image--portrait .summary-image-text { margin-top: 0.55rem; }
+
+/* ── TIMELINE MARKERS ── */
+.dual-marker { position: absolute; inset: 0; z-index: auto; pointer-events: none; }
+.marker-left { position: absolute; right: calc(var(--rail-w) + var(--hg-w)); width: calc(var(--rail-w) + var(--line-width) + 50px); border-top: 1px dotted var(--era-line); z-index: 0; }
+.marker-bc { position: absolute; right: calc(var(--rail-w) + var(--hg-w) + -45px); width: 50px; border-top: 1px dotted var(--era-line); z-index: 0; }
+.dual-marker > span { position: absolute; left: auto; right: calc(var(--rail-w) + var(--hg-w) - 80px); width: var(--axis-w); transform: translateY(-50%); text-align: center; font-family: 'Inter', sans-serif; font-size: .65rem; font-weight: 600; letter-spacing: .05em; color: var(--ink-light); white-space: nowrap; z-index: 2; background: rgba(245, 239, 228, .95); padding: 0 .35rem; box-sizing: border-box; }
+
+/* ── LINEAGE COLUMNS ── */
+.dual-col { position: absolute; top: 0; bottom: 0; width: calc(50% - var(--axis-half)); z-index: 1; }
+.dual-col--p { right: 0; width: calc(50% - var(--axis-half)); }
+
+/* ── STRATIGRAPHIC RAILS ── */
+.dual-rail { position: absolute; top: 0; bottom: 0; width: var(--rail-w); min-height: 100%; z-index: 10; border-radius: 3px; overflow: hidden; background: transparent; display: block; }
+.dual-col--p .dual-rail { right: 0; background: transparent; }
+
+/* ── STRATIGRAPHIC BANDS ── */
+.strata-zone { position: absolute; left: 0; width: 100%; min-height: 1px; box-shadow: inset 0 1px 0 rgba(245, 239, 228, .75); }
+.strata-zone--modern { background: var(--gold); }
+.strata-zone--slavic { background: var(--cinnabar); }
+.strata-zone--byzantine { background: #6b3a5c; }
+.strata-zone--thracian { background: var(--accent); }
+.strata-zone--steppe { background: #7a5a8a; }
+.strata-zone--farmer { background: var(--sea); }
+.strata-zone--eastasia { background: #d08a5b; }
+.strata-zone--jomon { background: var(--east); }
+.strata-zone--hg { background-color: #b9c0c7; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.45) 0px, rgba(255,255,255,.45) 2px, transparent 2px, transparent 8px); }
+.strata-zone--whg { background: #8fa3ac; }
+.strata-zone--ehg { background: #4a7a52; }
+.strata-zone--chg { background: #7a6a4a; }
+.strata-zone--deep { background: var(--ink); }
+.strata-zone--deep2 { background-color: #4a3d31; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.45) 0px, rgba(255,255,255,.45) 2px, transparent 2px, transparent 8px); }
+.strata-zone--grey { background: grey; }
+.strata-tick { position: absolute; left: -4px; width: calc(var(--rail-w) + 8px); height: 2px; background: var(--ink-light); opacity: .9; z-index: 2; }
+.strat-map-wrap { position: relative; width: 100%; max-width: 920px; margin: 0 auto; padding: 0 2rem; box-sizing: border-box; }
+.annotation-lane { position: absolute; left: 2rem; top: 0; bottom: 0; width: 50px; z-index: 5; pointer-events: none; }
+
+/* ── HUNTER-GATHERER SUB-LANES ── */
+.dual-hg-block { position: absolute; top: 0; bottom: 0; z-index: 2; }
+.dual-col--p .dual-hg-block { right: var(--rail-w); }
+.dual-col--m .dual-hg-block { left: var(--rail-w); }
+.dual-hg-lane { position: absolute; top: 0; bottom: 0; width: 5px; border-radius: 2px; overflow: hidden; }
+.dual-hg-lane--0 { left: 0; }
+.dual-hg-lane--1 { left: 5px; }
+.dual-hg-lane--2 { left: 10px; }
+.dual-hg-lane--3 { left: -5px; }
+
+/* ── ANCESTRY CARDS ── */
+.dual-card { --bc: var(--ink-mid); --bw: 3px; --bs: solid; position: absolute; transform: translateY(-50%); width: calc(100% - var(--rail-w) - var(--hg-w) - 60px); min-height: 40px; padding: .45rem .7rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .3rem 1rem; background: rgba(245, 239, 228, .82); border: none; border-radius: 2px; z-index: 2; }
+.dual-col--p .dual-card { right: calc(var(--rail-w) + var(--hg-w) + var(--card-inset)); width: calc(100% - var(--rail-w) - var(--hg-w) - var(--card-inset) - 8px); border-right: var(--bw) var(--bs) var(--bc); }
+
+/* ── CARD CONTENT ── */
+.band-label { min-width: 0; }
+.band-label strong { display: block; font-size: 1rem; line-height: 1.2; font-weight: 600; }
+.band-label span { display: block; margin-top: .12rem; font-size: .8rem; line-height: 1.25; color: var(--ink-light); }
+.band-distance { flex-shrink: 0; font-family: 'Inter', sans-serif; font-size: .63rem; color: var(--ink-light); white-space: nowrap; }
+.deep-note { flex-basis: 100%; font-size: .66rem; line-height: 1.4; color: var(--ink-light); font-style: italic; }
+
+/* ── CARD TYPES ── */
+.band-slavic { --bc: var(--cinnabar); }
+.band-byzantine { --bc: #6b3a5c; }
+.band-thracian { --bc: var(--accent); }
+.band-modern { --bc: var(--gold); }
+.band-steppe { --bc: #7a5a8a; }
+.band-farmer { --bc: var(--sea); }
+.band-eastasia { --bc: #d08a5b; }
+.band-whg { --bc: #8fa3ac; }
+.band-jomon { --bc: var(--east); }
+.band-ehg { --bc: #4a7a52; }
+.band-chg { --bc: #7a6a4a; }
+.band-deep { --bc: var(--ink); --bw: 4px; background: rgba(28, 22, 16, .2); }
+.band-deep::before { content: ""; position: absolute; inset: 0; background: rgba(245, 239, 228, .82); z-index: -1; }
+.band-deep2 { --bc: #4a3d31; --bw: 4px; background: rgba(28, 22, 16, .2); }
+.band-deep2::before { content: ""; position: absolute; inset: 0; background: rgba(245, 239, 228, .82); z-index: -1; }
+
+/* ── SHARED / BOTH-LINEAGES BAND ── */
+.dual-shared { position: absolute; left: 0; right: 0; width: 85%; transform: translateY(-50%); z-index: 1; display: grid; grid-template-columns: 1fr calc(var(--axis-half) * 2 + 30px) 1fr; align-items: center; min-height: 70px; padding: .45rem .7rem; border-left: none; border-right: 4px solid var(--ink); border-radius: 2px; }
+.dual-field .band-deep { border-left: none; border-right: 4px solid var(--ink); }
+.dual-shared .deep-note { flex-basis: auto; }
+  
+/* ═══════════════════════════════════════════════════════════════
+   MOBILE OPTIMIZATION
+   ═══════════════════════════════════════════════════════════════ */
+
+@media (max-width: 700px) {
+  html, body { overflow-x: hidden; }
+  .main-content, .cover { width: 100%; margin-left: 0; box-sizing: border-box; }
+  .main-content { padding: 0; }
+  h1 { font-size: clamp(2rem, 9vw, 3rem); line-height: 1.05; }
+  h2 { font-size: 1.35rem; line-height: 1.2; }
+  h3 { font-size: 1.05rem; line-height: 1.25; }
+  p { font-size: 0.92rem; line-height: 1.65; }
+  .cover { padding: 4rem 1.2rem 3rem; text-align: center; }
+  .era-block { padding: 2rem 1.2rem; flex-direction: column; }
+  .era-marker { width: 100%; flex-direction: column; align-items: center; margin-bottom: 1.25rem; gap: 0.6rem; }
+  .era-marker::before { display: none; }
+  .era-content { padding-left: 0; }
+  .summary-image--portrait { width: 130px; margin: 0.4rem auto 0; }
+  .summary-image--portrait img { width: 120px; height: 160px; }
+  .summary-images-container { display: none !important; } /* omit circular images on mobile */
+  .genetic-stratigraphy { padding: 2rem 0.75rem 2.5rem; }
+  .strat-intro { padding: 0 0.5rem; margin-bottom: 1.5rem; }
+  .strat-intro h2 { font-size: 1.3rem; }
+  .strat-intro p { font-size: 0.82rem; line-height: 1.5; }
+  .dual-rail, .dual-hg-block, .annotation-lane { display: none !important; }
+  .dual-field { height: auto !important; position: static; }
+  .dual-card { position: static !important; right: auto !important; left: auto !important; top: auto !important; width: 100% !important; margin: 0 0 1rem 0; padding: 0.7rem 0.85rem; border-left: 3px solid var(--era-line); background: rgba(245,239,228,0.6); border-radius: 0 4px 4px 0; }
+  .dual-shared-gap, .dual-shared .deep-note, .deep-note { display: none; }
+  .dual-head--time { position: static; top: auto; left: auto; font-size: 0.7rem; margin: 0 0 1.2rem; text-align: center; }
+  .lang-bar { padding: 0.4rem 0.6rem; gap: 0.3rem; }
+  .lang-btn { padding: 0.3rem 0.5rem; font-size: 0.65rem; }
+ .genetic-stratigraphy { overflow: visible; padding: 2rem 0.75rem 2.5rem; }
+
+  /* Kill the fixed height and absolute layout */
+  .dual-field { height: auto !important; min-height: 0 !important; position: relative !important; }
+
+  /* Hide only the pure decorative / absolute pieces */
+  .dual-rail,
+  .dual-hg-block,
+  .annotation-lane,
+  .dual-marker,
+  .marker-left,
+  .marker-bc { display: none !important; }
+
+  /* Force cards into normal document flow */
+  .dual-col { position: static !important; width: 100% !important; height: auto !important; }
+  .dual-card,
+  .dual-shared { 
+    position: static !important; 
+    top: auto !important; 
+    right: auto !important; 
+    left: auto !important; 
+    transform: none !important; 
+    width: 100% !important; 
+    margin: 0 0 1rem 0 !important;
+    display: block !important;
+  }
+
+  .summary-images-container { display: none !important; }
+  .dual-head--time { position: static; text-align: center; margin-bottom: 1rem; }
+}
+  
+@media print{.nav-sidebar,.lang-bar{display:none}.main-content,.cover{margin-left:0}}
+@media(max-width:900px){.nav-sidebar{display:none}.main-content,.cover{margin-left:0}.era-block{padding:2rem 1.5rem;flex-direction:column}.era-marker{width:100%;flex-direction:row;padding-top:0}.era-marker::before{display:none}.era-content{padding-left:0}.two-col{grid-template-columns:1fr}}
+
+/* story panels: no fill; four frame lines in the layer colour that run past the corners */
+body{color:var(--ink)}
+.era-block{--ext:.5rem;--lw:1px}
+.era-content .story-panel{position:relative;background:none;color:var(--ink);padding:1.5rem 1.7rem 1.35rem;margin-top:.55rem}
+.era-content .story-panel::after{content:"";position:absolute;inset:-3px;background:color-mix(in srgb,var(--pc)5%,transparent);z-index:-1;pointer-events:none;}
+.era-content .story-panel::before{content:"";position:absolute;inset:calc(-1 * var(--ext));pointer-events:none;background:
+ linear-gradient(var(--pc),var(--pc)) left 0 top var(--ext)/100% var(--lw) no-repeat,
+ linear-gradient(var(--pc),var(--pc)) left 0 bottom var(--ext)/100% var(--lw) no-repeat,
+ linear-gradient(var(--pc),var(--pc)) left var(--ext) top 0/var(--lw) 100% no-repeat,
+ linear-gradient(var(--pc),var(--pc)) right var(--ext) top 0/var(--lw) 100% no-repeat}
+.era-content .story-panel h2{color:var(--ink);font-size:1.3rem;line-height:1.25;margin-bottom:.9rem}
+.era-content .story-panel p{color:var(--ink);font-size:1rem;line-height:1.85;margin-bottom:1rem}
+.era-content .story-panel a{color:var(--accent);text-underline-offset:3px}
+.era-content .story-panel .sure{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-mid);display:flex;align-items:center;gap:.65rem;margin:.2rem 0 0}
+.meter{display:inline-flex;gap:3px;flex:none}
+.story-panel .meter i{width:.95rem;height:.38rem;background:var(--ink);opacity:.2;border-radius:1px}
+.story-panel .m3 i,.story-panel .m2 i:nth-child(-n+2),.story-panel .m1 i:first-child{opacity:.85}
+.era-block>.era-marker>.era-dot{background:var(--pc);box-shadow:0 0 0 3px var(--pc)}
+.pn-s_summary{--pc:var(--sea)}
+.pn-s_surface{--pc:var(--stone)}
+.pn-s_modern{--pc:var(--gold)}
+.pn-s_medieval{--pc:var(--cinnabar)}
+.pn-s_bronze{--pc:var(--steppe)}
+.pn-s_neolithic{--pc:var(--sea)}
+.pn-s_mesolithic{--pc:var(--ink-light)}
+.pn-s_archaic{--pc:var(--accent)}
+.pn-s_surprises{--pc:var(--accent-light)}
+.pn-s_snps{--pc:var(--gold)}
+.pn-s_synthesis{--pc:var(--ink-mid)}
+.curious-label{display:flex;align-items:center;gap:.8rem;margin:2rem 0 1.3rem;font-family:'EB Garamond',Georgia, serif;font-style:italic;font-size:.82rem;font-weight:600;color:var(--accent)}
+.curious-label::after{content:"";flex:1;border-top:1px dotted var(--ink-light)}
+.disclaimer a{color:var(--accent)}
+@media(max-width:900px){.era-block{--ext:.9rem}.era-content .story-panel{margin-top:0}}
+.band-comparative{--bc:#9a8a6a;--bs:dashed}
+.pn-s_methods{--pc:var(--sea)}
+</style>
+</head>
+<body><div class="lang-bar"><a class="lang-btn" href="ancestry_deep_narrative_Ai.html">EN</a>
+<a class="lang-btn" href="ancestry_deep_narrative_Ai_bg.html">БГ</a>
+<a class="lang-btn lang-btn--active" href="ancestry_deep_narrative_Ai_ja.html">日本語</a>
+</div>
+<nav class="nav-sidebar">
+<h4>発掘</h4>
+<a class="nav-link" href="#s_summary">要約</a>
+<a class="nav-link" href="#s_surface">層0 — 表層</a>
+<a class="nav-link" href="#s_modern">層1 — 現代集団</a>
+<a class="nav-link" href="#s_historic">層2 — 歴史時代</a>
+<a class="nav-link" href="#s_yayoi">層3 — 弥生時代</a>
+<a class="nav-link" href="#s_yellow">層4 — 黄河</a>
+<a class="nav-link" href="#s_jomon">層5 — 縄文時代</a>
+<a class="nav-link" href="#s_archaic">層6 — 古代人類</a>
+<hr class="nav-divider"/>
+<a class="nav-link" href="#s_surprises">注目すべき発見</a>
+<a class="nav-link" href="#s_snps">祖先SNPマーカー</a>
+<a class="nav-link" href="#s_synthesis">全体像</a>
+<a class="nav-link" href="#s_methods">付録：方法とデータ</a>
+</nav>
+<div class="main-content">
+<div class="cover">
+<p class="cover-eyebrow">深層祖先記録</p>
+<h1>松下・愛</h1>
+<p class="cover-sub">一つのゲノムの考古学的発掘</p>
+<p class="cover-sub2">東アジア · 日本列島 · ５万年の歴史</p>
+<div class="cover-meta">
+<div class="cover-stat">
+<span class="cover-stat-val">日本人</span>
+<span class="cover-stat-label">最も近い現代の一致</span>
+</div>
+<div class="cover-stat">
+<span class="cover-stat-val">古墳時代の日本</span>
+<span class="cover-stat-label">最も近い古代の日本の一致</span>
+</div>
+<div class="cover-stat">
+<span class="cover-stat-val">7</span>
+<span class="cover-stat-label">時代の層</span>
+</div>
+<div class="cover-stat">
+<span class="cover-stat-val">2026年11月</span>
+<span class="cover-stat-label">作成日</span>
+</div>
+</div>
+</div>
+<div class="disclaimer"><strong>資料出典と方法：</strong>単一遺伝子の結果（「祖先SNPマーカー」の層）は、アイのMyHeritage生DNAファイル（ヒト参照ゲノムbuild 37、順方向鎖）から直接読み取ったものです。このファイルにはY染色体およびミトコンドリアのデータは含まれていません。集団および古代DNAの比較には、VahaduoのGlobal25スケール済み平均値に加え、黄河流域の後期新石器時代の8個体、宮古島のナガバカ遺跡の9個体、公表されている現代の琉球人平均を用いています。アイのGlobal25形式の座標は、GEDmatchの計算機結果（Eurogenes K15・K13・K36とHarappaWorld）からシミュレーションで推定したものであり、生データから直接投影したものではありません。そのため、すべての距離は近似的でモデルに基づく測定値で、数百分の一程度の誤差の幅があり、一部の所見は確定ではなく探索的なものです。付録に、データ、確認作業、そしてまだ不足しているものを示しています。主な参考文献：Cooke et al. 2021・2023、Ning et al. 2020、Liu et al. 2024、Gelabert et al. 2022。古代DNAの比較は遺伝的な類似性を示すものであり、家系図上の直接の血縁関係を示すものではありません。作成：2026年11月</div>
+<!-- ══ EXECUTIVE SUMMARY ══ -->
+<div class="era-block pn-s_summary" id="s_summary">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">発掘の前に<br/>要約</span>
+<div class="summary-image summary-image--portrait">
+<img alt="愛" height="210" src="images/ai_01.webp" width="160"/>
+<span class="summary-image-text">愛<br/>松下</span>
+</div>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>上空からの眺め</h2>
+<div class="story"><p>アイはDNA検査を受け、結果は短い一覧として返ってきました：日本人87.7%、中国人12.3%。その一覧の下には、はるかに古い発掘が横たわっています——彼女より前に生きた人々を一層ずつ丁寧にたどり、５万年前に生きた人々にまで掘り下げていきます。</p><p>下の地図は発掘の全体を一度に示します。表層が現在、いちばん下が最も深い過去です。層を一つずつ進んでいくと、数字、詳細、そして各発見の確からしさが見えてきます。よく測れた層もあれば、おおまかにしか測れなかった層もあり、報告書はそれを明示します。</p></div></div>
+<!-- ══ GENETIC STRATIGRAPHY ══ -->
+<section class="genetic-stratigraphy">
+<div class="strat-intro">
+<span class="strat-kicker">年代マップ</span>
+<h2>遺伝的層序</h2>
+<p>このプロフィールの解釈に用いた集団と古代の参照サンプルです。</p>
+<p><strong>上が現在、下が最も深い過去です。</strong>色付きの縦の列は、この報告書の語りの順序を表すもので、暦上の正確な開始・終了年ではありません。年代と層は、日本人集団が形成されたと考えられる順序——縄文の基層、弥生の大陸系の層、そして後の東アジア系の到来——に沿っています。距離はアイのシミュレーションによるG25座標から得たもので、実際に計算した箇所にのみ表示しています。</p>
+</div>
+<div class="strat-map-wrap">
+<div class="dual-field">
+<!-- images -->
+<div class="summary-images-container" style="row-gap:7rem;">
+<span class="era-dot era-dot--special"></span>
+<div class="summary-image">
+<img alt="弥生系" height="130" loading="lazy" src="images/yayoi_female_03.webp" width="130"/>
+<span class="summary-image-text">弥生系<br/>祖先</span>
+</div>
+<div class="summary-image">
+<img alt="黄河の参照集団" height="130" loading="lazy" src="images/henan_female.webp" width="130"/>
+<span class="summary-image-text">黄河<br/>参照</span>
+</div>
+<div class="summary-image">
+<img alt="縄文系" height="130" loading="lazy" src="images/jomon_female.webp" width="130"/>
+<span class="summary-image-text">縄文系<br/>祖先</span>
+</div>
+<div class="summary-image">
+<img alt="ネアンデルタール人" height="130" loading="lazy" src="images/neanderthal_female.webp" width="130"/>
+<span class="summary-image-text">ネアンデルタール系<br/>祖先</span>
+</div>
+<div class="summary-image">
+<img alt="デニソワ人" height="130" loading="lazy" src="images/denisovan_female.webp" width="130"/>
+<span class="summary-image-text">デニソワ系<br/>祖先</span>
+</div>
+<span class="era-dot era-dot--special"></span>
+</div>
+<!-- images end -->
+<div class="dual-marker">
+<div class="marker-left" style="top:5.5%;"></div><span style="top:0%;">時間<br/>↓</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:5.5%;"></div>
+<span style="top:5.5%;">現在</span>
+</div>
+<div class="dual-marker">
+<div class="marker-left" style="top:12.5%;"></div>
+<span style="top:12.5%;">~600–900 AD</span>
+<div class="marker-left" style="top:19.5%;"></div>
+<span style="top:15.25%;">~0–300 AD</span>
+</div>
+<div class="dual-marker">
+<span style="top:21.5%;">~800–100 BC</span>
+</div>
+<div class="dual-marker">
+<div class="marker-bc" style="top:27.75%;"></div>
+<div class="marker-bc" style="top:29.25%;"></div>
+<span style="top:28.5%;">~</span>
+</div>
+<div class="dual-marker">
+<div class="marker-left" style="top:31.5%;"></div><span style="top:31.5%;">約5000年前</span></div>
+<div class="dual-marker"><span style="top:44%;">約7500年前</span></div>
+<div class="dual-marker"><span style="top:50.5%;">約9000年前</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:54.5%; width:44%;"></div><span style="top:58%;">約1万1500年前</span></div>
+<div class="dual-marker"><span style="top:66.5%;">約1万4000年前</span></div>
+<div class="dual-marker"><span style="top:78%;">約3万年前</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:96.5%;"></div><span style="top:96.5%;">約6万〜7万年前</span></div>
+<div class="dual-marker"><span style="top:88%;">約5万〜6万年前</span></div>
+<div class="dual-shared band-deep" style="top:88.00%;">
+<div class="band-label"><strong>ネアンデルタール人との混血</strong>
+<span>約5万〜6万年前 · レバント／南西アジア · ゲノムの約1〜2%</span><span class="band-epoch">混血イベントの時期：約5万〜6万年前</span>
+</div>
+<div class="dual-shared-gap"></div>
+<div class="deep-note">アフリカ以外にルーツを持つほぼすべての人に共通するシグナルであり、このゲノムに特有の分析結果ではありません。アイについては測定していません。</div>
+</div>
+<div class="dual-col dual-col--p" style="--hg-w:15px;">
+<div class="dual-rail">
+<div class="strata-zone strata-zone--modern" style="top:0.00%;height:15.00%;" title="東アジアの現代連続体 · 連続体の形成：紀元前約300年〜現在"></div>
+<div class="strata-zone strata-zone--eastasia" style="top:15.00%;height:5.00%;" title="弥生の大陸系の層 · 韓国チャンハン · 弥生時代：紀元前約300年〜西暦300年"></div>
+<div class="strata-zone strata-zone--jomon" style="top:20.00%;height:7.75%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
+<div class="strata-zone strata-zone--jomon" style="top:29.25%;height:40.25%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
+<div class="strata-zone strata-zone--deep" style="top:69.50%;height:19.00%;" title="ネアンデルタール人との混血 · 約5万〜6万年前"></div>
+<div class="strata-zone strata-zone--deep2" style="top:88.50%;height:9.00%;" title="デニソワ人関連のシグナル · 深い祖先、未測定"></div>
+</div>
+<div class="strata-tick" style="top:31.50%; left:auto; right:-4px; z-index:11;" title="China YR LN · 比較用の参照集団のみ"></div>
+<div class="dual-card band-modern" style="top:5.50%; right:100%; width:70%;">
+<div class="band-label"><strong>日本人・現代の基準点</strong>
+<span>最も近い現代集団 · 日本人、次いで韓国人。漢族は明らかに遠い · G25 = 遺伝的距離（小さいほど近い）</span><span class="band-epoch">連続体の形成：紀元前約300年〜現在</span>
+</div>
+<div class="band-distance">G25: 0.025 / 0.028（シミュレーション）</div>
+</div>
+<div class="dual-card band-modern" style="top:12.50%; right:100%; width:70%;">
+<div class="band-label"><strong>古墳時代の本州</strong>
+<span>古墳の時代 · 縄文層と弥生層の上に重なった東アジア系の到来</span><span class="band-epoch">古墳時代：西暦約250〜538年</span>
+</div>
+<div class="band-distance">G25: 0.022 Kofun.SG（シミュレーション）</div>
+</div>
+<div class="dual-card band-eastasia" style="top:19.50%; right:120%; width:70%;">
+<div class="band-label"><strong>弥生の層・北西九州</strong>
+<span>約2300年前 · 列島に到達した大陸系の稲作民 · 北西九州の弥生人2名を通じて測定、大陸側の代役として韓国チャンハンを使用</span><span class="band-epoch">弥生時代：紀元前約300年〜西暦300年</span>
+</div>
+<div class="band-distance">G25: 0.063 Shomura / 0.090 Neshiko11（シミュレーション）</div>
+</div>
+<div class="dual-card band-comparative" style="top:31.50%; right:100%; width:70%;">
+<div class="band-label"><strong>中国・黄河流域の後期新石器時代</strong>
+<span>東アジアの地図上の目印 · 龍山文化期の8個体 · 祖先の供給源ではない</span><span class="band-epoch">後期新石器時代：約4500年前</span>
+</div>
+<div class="band-distance">G25: 0.055 China_YR_LN（シミュレーション）</div>
+</div>
+<div class="dual-card band-jomon" style="top:54.50%; right:120%; width:70%;">
+<div class="band-label"><strong>縄文狩猟採集民</strong>
+<span>列島で最も古くから知られる集団 · 日本人祖先の深い基層と考えられる</span><span class="band-epoch">縄文時代：約1万6000〜2300年前</span>
+</div>
+<div class="band-distance">G25: 0.167–0.173、縄文時代の7サンプル（シミュレーション）</div>
+</div>
+<div class="dual-card band-deep2" style="top:96.50%; right:100%; width:70%;">
+<div class="band-label"><strong>デニソワ人関連のシグナル</strong>
+<span>ゲノムの1%を大きく下回る痕跡で、東アジアの集団に見られる · 深い祖先、ここでは年代を特定せず</span><span class="band-epoch">深い祖先 · アイでは未測定</span>
+</div>
+<div class="band-distance">未測定</div>
+<div class="deep-note">東アジアの集団に共通するごくわずかな痕跡として予想されます。アイの結果には、それを測定するものも、否定するものもありません。</div>
+</div>
+</div> <!-- end dual-col -->
+</div> <!-- end dual-field -->
+</div> <!-- end strat-map-wrap -->
+</section>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">発掘全体が示すもの</h3>
+<p class="descent-note">以下、七つの層が続きます。それぞれ前の層より深くなっていきます。まず、発掘全体を一度に見渡してみましょう。</p>
+<p>今生きている人々と並べると、アイのDNAが最も近いのは<strong>日本人（0.025）</strong>で、<strong>韓国人（0.028）</strong>がすぐ後に続きます。次に満洲族（0.040）、さらに離れて漢族の三集団（0.043〜0.044）が来ます。五つの異なる計算機が、いずれも日本人の参照集団を最も近いものとして挙げています。日本人と韓国人の差は小さいため、安全な読み方は「日本人が最も近く、韓国人がすぐ次」です。MyHeritageのラベル（日本人87.7%、中国人12.3%）は、これと同じ近傍を別の窓から見たものであり、別々の祖先ではありません。</p>
+<p>古代のサンプルで最も近いのは、約1700年前の三つ組です：<strong>加耶時代の韓国・金海（0.018）</strong>、<strong>古墳時代の本州（0.022）</strong>、そして金海の二つ目のサンプル（0.023）。三つはほとんど重なっており、これは公表されている研究が描く姿と合致します——日本が東アジア系祖先の大きな新しい波を受け入れた時代であり、朝鮮海峡の両岸が密接に結びついていた時代です。別の九個体のセット、南琉球の宮古島の人々は、もう一つの近い隣人を加えます。1800年頃にそこに生きた三人は、アイから0.017〜0.037の位置にあります（別の座標系による結果）。彼ら自身も本土の人々に似た構成であるため、これは南方起源の証拠ではなく、手がかりの一つです。</p>
+<p>古墳時代の層の下では、列島の歴史が構造を与えてくれます。紀元前約300年ごろに始まる弥生の稲作民は、さらに遠い位置にいます（0.063、0.090）。その前に何千年も日本に暮らした縄文の狩猟採集民は最も遠く（0.167〜0.173）、これは日本人のほぼ誰にとっても同じです。今回は二つの新しい糸をたどりました。4000年前の<strong>黄河</strong>の農耕民は、大陸のサンプルの中で最も近いものですが、東アジアのどの集団にも同じ順序で等しく近いため、祖先ではなく目印として働きます。<strong>沖縄</strong>の参照集団は特異すぎて比較に使えないため、南の問いは未解決のままです。これらすべての背景にある座標はシミュレーションによるものなので、各結果は最も信頼性の低い次元を除いてやり直しました。近傍と日本人・韓国人のパターンは保たれましたが、中国側へのわずかな偏り、黄河の順序、琉球人の数値は保たれませんでした。</p>
+<table class="dist-table">
+<tr><th></th><th>最も近い一致</th><th>距離</th></tr>
+<tr><td>現代集団</td><td>日本人（次は韓国人で0.028）</td><td class="dist-val">0.025</td></tr>
+<tr><td>古代、約1700年前</td><td>金海（韓国） · 古墳時代の本州 · 金海</td><td class="dist-val">0.018 / 0.022 / 0.023</td></tr>
+<tr><td>歴史時代の宮古島（別の座標セット）</td><td>NAG039 · NAG035 · NAG036</td><td class="dist-val">0.017 / 0.027 / 0.037</td></tr>
+<tr><td>弥生の農耕民（北西九州）</td><td>Shomura / Neshiko11</td><td class="dist-val">0.063 / 0.090</td></tr>
+<tr><td>黄河の後期新石器時代（目印）</td><td>PLTM310 / WD-WT1H16</td><td class="dist-val">0.048 / 0.049</td></tr>
+<tr><td>縄文狩猟採集民</td><td>7サンプル</td><td class="dist-val">0.167–0.173</td></tr>
+</table>
+<div class="insight-box">
+<span class="insight-label">この報告書の読み方</span><strong>G25距離が小さいほど、遺伝的に近いことを意味します。</strong>おおまかな目安として、0.03未満の距離はたいへん近い一致、0.1を超えると集団どうしが明確に異なります。これらのスコアは参照集団への類似度を測るもので、「祖先の何パーセント」を示すものではありません。距離から、血縁関係、移動の経路、接触の時期を示すことはできず、似た座標が異なる混合から生じることもあります。現代のラベル（日本人、韓国人、漢族）は現在の比較集団の名称であり、古代のラベル（古墳、金海、弥生、縄文）は考古学的な参照サンプルであって、祖先そのものではありません。上から下へ読み進めてください。各層は、その上の層より古い時代のものです。</div>
+<p style="margin-top:1.5rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>古墳時代の日本と加耶時代の韓国と同じ近傍に位置し、日本自身の歴史の層の上に築かれた日本人のゲノム。黄河と沖縄に関する問いは未解決のままです。これから先のすべては、この一文の背後にある証拠です。</span></p>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 0 ══ -->
+<div class="era-block pn-s_surface" id="s_surface">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層0<br/>表層</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>箱のラベルは、いちばん面白くない部分です</h2>
+<div class="story"><p>検査結果は次の通りです。日本人87.7%、中国人12.3%。だからといって、アイに中国人の祖父母がいるわけではありません。検査は彼女のDNAを今生きている人々と比べ、誰に似ているかを報告しているだけです。ここでの「中国人」は、彼女のプロフィールの一部が日本人の参照集団よりも大陸の参照集団に似ている、という意味です。これは日本の出身者によくあることで、日本人の祖先には、過去2500年の間に渡来した大陸の農耕民が含まれているからです。</p><p>同じDNAを別の検査にかければ、ラベルは変わります。DNAは変わりません。だからラベルは脇に置いて、発掘を始めます。</p><p class="sure"><span class="meter m3"><i></i><i></i><i></i></span>確か</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">ラベルが伝えていること — そして伝えていないこと</h3>
+<p>すべての発掘は表層から始まります。ここでの表層は、標準的なDNA検査が返してくる民族推定であり、この報告書全体の中で最も信頼性の低い部分です。このキットに対するMyHeritageの推定は次の通りです：</p>
+<table class="dist-table">
+<tbody>
+<tr><td>日本人（日本、沖縄）</td><td class="dist-val">87.7%</td></tr>
+<tr><td>中国人</td><td class="dist-val">12.3%</td></tr>
+</tbody>
+</table>
+<p>MyHeritageは、信頼度の低い追加の遺伝的グループも四つ挙げています。東南アジア系の二つの区分、ドイツ（フライブルク）、そしてインドネシア・シンガポール・トルコを合わせたグループです。これらは、アルゴリズムがごく小さなシグナルに付けた名前にすぎません。それらの地域に祖先がいる証拠ではなく、この報告書もそのようには扱っていません。</p>
+<p><strong>「日本人（日本、沖縄）」</strong>は、アイのDNAが最もよく一致する参照集団の名前です。それは会社が作った参照パネルを表すもので、家系上の出身地ではなく、それだけで琉球列島を指すわけでもありません。後の層で、沖縄の問いを改めて検証します。<strong>「中国人（12.3%）」</strong>は、彼女のプロフィールの一部が、会社の中国の参照パネルに似ているという意味です。これは現代の日本人集団が一般に持つ大陸系祖先と一致しますが、中国人の祖先の数を数えたものではなく、この報告書の後半のGlobal25の結果とは別の参照パネルで測られたものです。</p>
+<div class="plain-box">
+<span class="plain-label">結論</span>正しく読めば、MyHeritageの結果が語ることは一つです。彼女のDNAは、ほかのどの集団よりもはるかに日本人の参照サンプルに似ており、それに加えて大陸寄りの小さな割合がある、ということです。正確なパーセンテージはMyHeritageのパネルのものであり、別のツールを使えば変わります。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>ラベルは発見そのものではありません。国名は現代の参照用タグであり、家系図ではありません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 1 ══ -->
+<div class="era-block pn-s_modern" id="s_modern">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層1<br/>現代<br/>集団</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>日本に根ざし、隣には韓国</h2>
+<div class="story"><p>アイのDNAを今生きている人々と並べると、最も近いのは日本人の参照集団で、韓国人がすぐ後に続きます。次に満洲族の集団が来て、漢族の三集団は明らかに遠い位置にあります。異なる人々が作った五つの検査が、いずれも日本人の参照集団を最も近いものとして挙げています。</p><p>携帯電話の位置を複数の基地局から割り出すのに似ています。一つの基地局だけでは住所までは分かりませんが、五つが同じ地域を指していれば、その地域は信頼できます。日本人と韓国人の差は小さいので、安全な読み方は「日本人が最も近く、韓国人がすぐ次」であり、それ以上細かくは言えません。</p><p>では、沖縄は？今回は、公表されている琉球人の参照集団を比較に加えました。しかし、期待されるようなことは言えません。その理由はそれ自体が一つの物語で、以下で語ります。</p><p class="sure"><span class="meter m3"><i></i><i></i><i></i></span>日本人が最も近いという点は確か。韓国人はすぐ次。沖縄との比較は結論が出ない</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">現代集団の地図 — ゲノムが今どこに位置するか</h3>
+<p>アイの座標を、Global25の枠組みの中で現代集団の平均値と比較しました。最も近いのは日本人の<strong>0.025</strong>で、次に韓国人が0.028、韓国人（Antu）が0.029です。満洲族が0.040で続き、漢族の三つの参照集団（山西、河南、山東）は0.043〜0.044でひとかたまりになります。彼女の座標のもとになった四つの計算機の重みづけを何通りかに変えても、日本人は最も近いまま、日本人と韓国人の差は0.002〜0.006にとどまり、両者を確信を持って順位づけするには小さすぎます。</p>
+<table class="dist-table">
+<thead><tr><th>現代集団</th><th>G25距離</th><th></th></tr></thead>
+<tbody>
+<tr><td>日本人</td><td class="dist-val">0.025</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:25%"></div></div></td></tr>
+<tr><td>韓国人</td><td class="dist-val">0.028</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:28%"></div></div></td></tr>
+<tr><td>韓国人（Antu）</td><td class="dist-val">0.029</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:29%"></div></div></td></tr>
+<tr><td>満洲族</td><td class="dist-val">0.040</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:40%"></div></div></td></tr>
+<tr><td>漢族（山西）</td><td class="dist-val">0.043</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:43%"></div></div></td></tr>
+<tr><td>漢族（河南）</td><td class="dist-val">0.044</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:44%"></div></div></td></tr>
+<tr><td>漢族（山東）</td><td class="dist-val">0.044</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:44%"></div></div></td></tr>
+<tr><td>琉球人（沖縄）の参照集団</td><td class="dist-val">0.048</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:48%"></div></div></td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">五つの計算機が示すこと</h3>
+<p>五つのGEDmatch計算機も実行しました。どれも、最も近い単一集団として日本人の参照集団を挙げています。数値は各ツール固有のもので、行をまたいで比較することはできませんが、パターンは比較できます。Eurogenes K13とDodecad V3は日本人の参照集団を近隣集団よりはるかに前に置き、MDLP K16とHarappaWorldは、次の集団とほとんど区別していません。</p>
+<table class="dist-table">
+<thead><tr><th>計算機</th><th>最も近い単一集団</th><th>距離</th><th>次に近い非日本人の参照集団</th></tr></thead>
+<tbody>
+<tr><td>World9</td><td>Japanese_Dodecad</td><td class="dist-val">1.98</td><td>調べた結果には含まれず</td></tr>
+<tr><td>Eurogenes K13</td><td>日本人</td><td class="dist-val">2.13</td><td>Tu（5.66）</td></tr>
+<tr><td>MDLP K16</td><td>Japanese_Japan</td><td class="dist-val">3.00</td><td>Korean_Korea（3.08）</td></tr>
+<tr><td>Dodecad V3</td><td>Japanese_Dodecad</td><td class="dist-val">3.71</td><td>Korean_Dodecad（6.85）</td></tr>
+<tr><td>HarappaWorld</td><td>Japanese_HGDP</td><td class="dist-val">8.15</td><td>Naxi_HGDP（8.91）</td></tr>
+</tbody>
+</table>
+<p>同じゲノムでも、ツールによって成分の名前がまったく異なります。World9は東アジア系72.99%とシベリア系24.78%、Dodecad V3は東南アジア系68.77%と北東アジア系24.94%、MDLP K16は東南アジア系67.56%、シベリア系28.07%、北極圏系2.59%、Eurogenes K13は東アジア系64.73%、シベリア系32.20%、オセアニア系1.71%、HarappaWorldは北東アジア系67.29%、シベリア系13.71%、東南アジア系13.46%と報告しています。「東南アジア系」は、計算機によって約13%から69%まで幅があります。これらの名前は、各ツールが自分のクラスターにつけた呼び名であり、最近のシベリアや東南アジアからの祖先を意味するものではありません。</p>
+<h3 class="sub-heading">沖縄の問い</h3>
+<p>琉球の人々、すなわち沖縄とその南の島々の先住の人々は、本土の日本人より多くの縄文狩猟採集民の祖先を持つことで知られています。理研が主導した3256人の全ゲノムを調べた大規模な研究（Liu et al. 2024）では、縄文由来の祖先は沖縄で最も高く約28.5%、東北で約19%、関西で約13%でした。MyHeritageの参照集団のラベルに「沖縄」が入っていることから、アイのDNAが南を指しているかどうかを問うのは自然なことです。</p>
+<p>2026年10月にExploreYourDNAがGlobal25座標で公表した現代の琉球人平均を、アイと比較しました。生の距離は<strong>0.048</strong>で、漢族の参照集団（0.043〜0.044）のわずか先、日本人（0.025）よりはるかに遠い位置です。しかし、この数字に意味を持たせる前に、参照集団そのものを確認する必要があります。この平均は<strong>標準の日本人平均から0.057</strong>離れており、これはアイ自身の0.025の2倍以上です。参照シート上で最も近い隣人は、日本人ではなく漢族や韓国人の集団です。これは、本土より<em>多くの</em>縄文祖先を持つ集団のあるべき姿とは正反対です。ExploreYourDNA自身の解説も、単一の琉球人平均は証拠として薄いとし、大規模なゲノム研究の28.5%という数値を採っています。特に奇妙な次元が一つあります。25個の数字のうち最後の一つが、この参照集団と日本人平均との差の約40%を占め、その差は東アジアの集団間に見られるばらつきの約4.7倍に相当します。この参照集団には「低解像度」という表示がありますが、それは辻褄が合うものの、ファイルからは理由が分かりません。</p>
+<p>したがって、0.048は沖縄との近さを示すものとも、近さがないことを示すものとも読めません。最も奇妙な次元を除いたものを含め、どの版の検査でも、アイは琉球人の参照集団（0.048、または0.044）より、本土の日本人平均（0.025、または最後の次元を除くと0.018）のほうに近い位置にあります。少し曲がっているかもしれない定規で部屋を測るようなものです。どちらの壁が近いかは言えても、何センチ違うかは言えません。きちんと検証するには、より良い琉球人の参照集団と、できれば参照集団と同じ方法で計算したアイ自身の座標が必要です。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>どの検査も見出しでは一致しています。アイのDNAは日本人であり、韓国人が近い隣人です。彼女が中国側にどれだけ偏っているかについては意見が分かれ、利用できる唯一の沖縄の参照集団は特異すぎて、南とのつながりについては何も言えません。次の層では、歴史が何を付け加えるかを見ていきます。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>どの検査でも日本人が最も近く、韓国人がすぐ次です。琉球人の参照集団が通常の集団平均のように振る舞わないため、沖縄との比較は結論が出ません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 2 ══ -->
+<div class="era-block pn-s_medieval" id="s_historic">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層2<br/>歴史時代<br/>西暦250〜1850年頃</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>一つの海峡の二つの岸、そして南の島</h2>
+<div class="story"><p>3世紀から7世紀にかけて、アジア大陸から新しい人々の波が日本に到達しました。巨大な前方後円墳が築かれた時代であり、日本最初の中央集権国家が形づくられた時代です。2021年の古代ゲノム研究は、この時代に埋葬された人々がすでに現代の日本人とほとんど見分けがつかないほど似ていることを見いだしました。アイのDNAもそれと一致し、さらに一つのひねりを加えます。参照シートの古代サンプルのうち、三つが彼女とほぼ同じ位置にあります。本州の古墳時代の一個体と、まったく同じ数世紀に埋葬された韓国南部・金海の二人です。測定からは、どれが最も近いかは言えません。言えるのは、彼女のDNAが、1700年前に日本と韓国南部が重なり合っていた場所に位置している、ということです。</p><p>はるか南では、別の座標のセットが興味深い詳細を加えます。1800年頃に南琉球の宮古島で暮らした三人は、調べた古代・歴史時代のサンプルの中でアイに最も近いものに含まれ、最も近い一人は0.017です。彼らも同じ本土型の近傍にいるため、今のところは南方起源ではなく、追跡すべき手がかりです。</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>近傍についてはほぼ確実。その内部の順序と宮古島との関係は未解決</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">古墳の層 — 列島が定まる</h3>
+<p>古墳時代は3世紀から7世紀ごろまでで、日本各地に築かれた巨大な土の墓、その数16万基以上にちなんで名づけられました。中央集権国家が形をとり、思想、技術、人々が日本、朝鮮半島、中国の間を自由に行き来した時代です。遺伝学上の大きな問いは、新しい人々も到来したのかどうかです。Cooke et al.（2021）の答えは「はい」です。彼らは日本の古代ゲノム12個体（縄文9、古墳時代3）を解読し、二つの祖先の流れ（縄文と弥生の農耕民）という従来の図式では足りないことを見いだしました。第三の流れ、すなわち現代の漢族に似た東アジア系祖先が、古墳時代に到来したのです。彼らの推定では、それが本土の日本人の遺伝子プールの最大の部分となり（報道では約71%と伝えられています）、古墳時代の個体はすでに現代の日本人とよく似ています。これは、本土の遺伝的構成が約1400年にわたって大筋で安定してきたことを示唆します。</p>
+<p>アイはまさにそこに位置しています。彼女の座標では、本州の古墳時代のサンプル（<strong>Japan_Honshu_Kofun.SG、0.022</strong>）が、古代・現代を問わず日本のどのサンプルよりも近く、現代の日本人平均そのもの（0.025）よりも近い位置にあります。</p>
+<h3 class="sub-heading">海峡の向こうの隣人</h3>
+<p>より広い古代シートは、さらに隣人を加えます。韓国南部の加耶地域にある金海の二つのサンプルは、同程度かそれ以上に近い位置にあります：<strong>SouthKorea_Gimhae_DaeseongDong（0.018）</strong>とGimhae_YuhaRi（0.023）です。これらは加耶連盟の8ゲノムを調べた2022年の研究（Gelabert et al.）に由来し、年代はおよそ西暦300〜500年で、古墳時代の日本人と同時代です。その研究は金海に二つの遺伝的グループを見いだし、その一方が縄文に関連する祖先を持っていたことから、朝鮮海峡の両岸の人々が密接に結びついていたことがうかがえます。最も近い三つのサンプルの幅はわずか0.005で、シミュレーション座標の誤差の範囲に収まり、古墳と大成洞のサンプルどうしも0.016しか離れていません。したがって、アイのDNAを、海峡の韓国側ではなく日本側に位置づけることはできません。言えるのは、彼女が、4〜5世紀に両岸が共有していた遺伝的な近傍に位置している、ということです。</p>
+<table class="dist-table">
+<thead><tr><th>古代サンプル（標準シート）</th><th>時代</th><th>距離</th></tr></thead>
+<tbody>
+<tr><td>韓国・金海（大成洞）</td><td>三国時代、加耶、西暦約300〜500年</td><td class="dist-val">0.018</td></tr>
+<tr><td>日本・本州の古墳時代</td><td>古墳時代、本州</td><td class="dist-val">0.022</td></tr>
+<tr><td>韓国・金海（ユハリ）</td><td>三国時代、加耶、西暦約300〜500年</td><td class="dist-val">0.023</td></tr>
+<tr><td>日本・ナガバカ歴史時代（グループ平均）</td><td>宮古島、西暦1800年頃</td><td class="dist-val">0.040</td></tr>
+</tbody>
+</table>
+<p>古墳時代から1800年までの間には長い沈黙があります。シートには、本土の平安・中世・江戸時代のゲノムが含まれておらず、7世紀から現代までの物語は推測に頼るしかありません。本土の日本人の遺伝子が古墳時代以降ほとんど変わらなかったという公表された結果が、最良の手がかりです。</p>
+<h3 class="sub-heading">南の島々：1800年頃の宮古島</h3>
+<p>琉球列島は九州と台湾の間に約1000キロにわたって連なり、その歴史は本土のものとは異なります。南琉球の宮古島のナガバカ遺跡に埋葬されていた、約150年前に生きた4人は、Robbeets et al.（2021）によってゲノムが解読されました。Cooke et al.（2023）はその後、同じ三つの流れの物語がそこにも当てはまるかどうかを調べました。当てはまりますが、割合は異なります。この集団では、縄文系が約26.7%、北東アジア系が30.5%、東アジア系が42.8%と推定され、誤差の幅は大きいものの、古墳時代の個体の縄文系が約13%、現代の本土日本人が約15%であるのと比べて高い値です。島の人々は縄文人の直接の子孫ではありませんでした。二つの流れだけのモデルは彼らにはあてはまらなかったからです。著者たちは、三つの流れが一緒に南琉球に届いたこと、つまり三つをすでに併せ持った人々が後の時代に移り住み、島のより古い先史時代の住民と混ざり合ったことを示唆しています。これは、それぞれの流れが別々に到来した本土とは対照的です。これらは正式な手法による集団レベルの推定で、アイについては何も語っていません。</p>
+<p>ナガバカの9個体のファイル（DNAGENICS座標）を使えば、アイをその中に位置づけることができます。9個体は二つのはっきりしたグループに分かれます：</p>
+<table class="dist-table">
+<thead><tr><th>ナガバカの個体</th><th>時代</th><th>アイまでの距離</th></tr></thead>
+<tbody>
+<tr><td>NAG039</td><td>歴史時代（西暦約1800年）、最も高いカバレッジ</td><td class="dist-val">0.017</td></tr>
+<tr><td>NAG035</td><td>歴史時代、カバレッジが低い</td><td class="dist-val">0.027</td></tr>
+<tr><td>NAG036</td><td>歴史時代、カバレッジが低い</td><td class="dist-val">0.037</td></tr>
+<tr><td>NAG007</td><td>歴史時代</td><td class="dist-val">0.073</td></tr>
+<tr><td>NAG038, NAG019, NAG012, NAG037</td><td>より古い先史時代</td><td class="dist-val">0.121–0.143</td></tr>
+<tr><td>NAG016</td><td>より古い先史時代</td><td class="dist-val">0.253</td></tr>
+</tbody>
+</table>
+<p>最も近い三つは歴史時代の個体で、最も近いNAG039は、この報告書全体の中でアイに最も近いサンプルの一つです。より古い時代の個体ははるかに遠く、これは、ここ数世紀の人々のほうが、古代の貝塚の人々より現代人に似ているという予想と一致します。ただし歴史時代のグループは均質ではありません。4人はアイから0.017〜0.073の幅にあり、標準シートの単一のグループ平均（0.040）が最も近い個体と最も遠い個体の間に位置するのはそのためです。最も近い三人は互いにも近く（0.016〜0.028）、アイとの近さは、一つのノイズの多い座標による偶然ではありません。これらの距離は、座標の最も細かい次元を除いてもほとんど変わりません（NAG039は0.017から0.017、NAG035は0.027、NAG036は0.037から0.033）。</p>
+<p><strong>これは琉球を指しているのでしょうか。</strong>興味深い手がかりですが、まだ発見ではありません。理由は三つあります。第一に、ナガバカの座標はこの報告書の他の部分とは別の提供元のもので、提供元どうしは大きく食い違うことがあるため（一個体を二つの提供元で比べた以前の比較では、二つのバージョンが0.167離れていました）、これらの距離は自分のファイルの中にとどめ、上の古墳や金海の数字とは順位づけしていません。第二に、NAG039は一人の個人です。第三に、あくまで大まかな診断として、ナガバカの最も近い三個体を標準シートと照らし合わせると、最も近い隣人は金海と古墳のサンプルです（NAG039：金海0.026と0.028、古墳0.035）。これは、本土型の東アジア系の割合を大きく持つ島の人々に期待されることです。つまり、アイがNAG039に近いのは、古墳時代の日本や加耶時代の韓国と共有している近傍を、別の人物を通して見ているだけかもしれません。手元のデータでは、二つの解釈を区別できません。</p>
+<p>もう一つの奇妙な点が慎重さを促します。より古い時代の5つの座標は、標準シートの縄文型のナガバカの約2800年前のサンプルとは一致せず、そのサンプルは9個体のファイルのどの個体からも0.16〜0.22離れています。理由が何であれ（個体の違い、カバレッジ、処理の違い）、その距離は「遠い」としか読めません。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>アイに最も近い古代の人々は、約1700年前、日本の古墳時代と、海峡の向こうの韓国・加耶地域に生きていました。両者は互いに近すぎて、この検査では勝者を決められません。それは公表された研究の結果とも合っています。両岸は密接に結びついており、日本の遺伝子プールはその後ほとんど変わりませんでした。1800年頃の宮古島の人々も彼女に非常に近く、一人が最も近い位置にあります。それらの島の人々自身が、本土の日本人を形づくったのと同じ三つの流れの混合だったため、そのうちの一人に近いことは、アイと彼が本土型の背景を共有していることを意味するかもしれず、彼女の家族が島から来たことを意味するとは限りません。きちんと検証する価値はありますが、まだ結論ではありません。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>古墳時代の日本、加耶時代の韓国（0.018〜0.023）、そして歴史時代の宮古島の個体（0.017〜0.037、別の座標セット）は、いずれもアイの近傍にあります。宮古島とのつながりは手がかりであり、結論ではありません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 3 ══ -->
+<div class="era-block pn-s_bronze" id="s_yayoi">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層3<br/>弥生時代<br/>紀元前300年〜<br/>西暦300年</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>最前線の稲作民</h2>
+<div class="story"><p>約2300年前、大陸の農耕民が朝鮮半島を経て北部九州に到達し、水田稲作と青銅器をもたらして、すでにそこに暮らしていた縄文の狩猟採集民の間に定住しました。彼らは縄文人を一掃したわけではありません。その後数世紀の間、同じ小さな島々には、大陸系の祖先を持つ人々、まったく持たない人々、そしてその間で混ざり合う家族が共存していました。</p><p>北西九州沖の島々の弥生時代の4個体が比較に入っています。そのうち二人はアイから0.063と0.090の位置にあり、古墳時代のサンプルより遠く、残りの二人は縄文人そのものと同じくらい彼女から遠い位置（約0.165）にいます。これは歴史の予測どおりです。アイのDNAを支配しているのは、最初の農耕民ではなく、後の古墳時代の層です。</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>物語についてはほぼ確実。割合は示せない</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">弥生の層 — 大陸から来た稲作民</h3>
+<p>稲作は大陸から朝鮮半島を経て列島に到達し、人々もそれとともにやって来ました。この時代は伝統的に紀元前約300年からとされていますが、放射性炭素年代は、大陸系の遺伝子流入の開始をそれより早い約2500年前としています。Cooke et al.（2021）は、弥生の流れを、西遼河地域やアムール川流域の古代集団に似た北東アジア系祖先と結びつけました。彼らのモデルでは、弥生時代の大陸系祖先は北東アジア系の流れが優勢で、古墳時代に東アジア系の流れがそれに取って代わります。</p>
+<p>比較に使った弥生のサンプルは、最初の移住者が上陸したはずのまさにその場所、北西九州のものです。壱岐島の<strong>Shomura</strong>（0.063）と、平戸島のNeshiko遺跡の個体です。これらの島々の4ゲノムを調べた2026年の研究（Kim et al.、ExploreYourDNAによる要約）は、印象的な姿を見いだしました。平戸島のNeshiko 13とNeshiko 16の二人は、農耕の時代に生きていたにもかかわらず、ほぼ混ざりけのない縄文人です。一方、その1世紀ほど後のNeshiko 11とShomuraの男性は、大陸系の祖先を相当量持っています。個々の家族は、両方向に混ざり合っていたのです。アイの座標では、Neshiko11は<strong>0.090</strong>、縄文型の二人のNeshiko個体は約0.165で、縄文のサンプルと同じ水準です。</p>
+<table class="dist-table">
+<thead><tr><th>参照</th><th>備考</th><th>距離</th><th></th></tr></thead>
+<tbody>
+<tr><td>日本・本州の古墳時代</td><td>古墳時代（層2）</td><td class="dist-val">0.022</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:13%"></div></div></td></tr>
+<tr><td>日本・北西九州の弥生（Shomura）</td><td>弥生時代、壱岐島</td><td class="dist-val">0.063</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:37%"></div></div></td></tr>
+<tr><td>日本・北西九州の弥生（Neshiko11）</td><td>弥生時代、平戸島</td><td class="dist-val">0.090</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:52%"></div></div></td></tr>
+<tr><td>韓国・チャンハン</td><td>より古い朝鮮半島のサンプル</td><td class="dist-val">0.100</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:58%"></div></div></td></tr>
+<tr><td>Neshiko 13と16（縄文型）</td><td>弥生時代、平戸島</td><td class="dist-val">~0.165</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:95%"></div></div></td></tr>
+</tbody>
+</table>
+<p>なぜ弥生の個体は古墳時代のサンプルよりアイから遠いのでしょうか。それは、彼らが進行中の過程の最前線だったからです。すでに大陸系の祖先を持っていた二人の弥生の個体は、多くの縄文祖先と混ざっており、後の古墳時代の渡来者は、現代のプロフィールを支配する、別のより漢族に近い流れをもたらしました。古墳時代の人は、初期の弥生の人よりもアイの良い代役になりますが、これはまさに公表されたモデルの予測どおりです。これらから、アイの弥生の割合は導けません。シミュレーションによる座標と、九州の一角の4人の弥生の個体だけでは、それは偽りの精密さになってしまいます。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>最初の稲作民はアイの物語の一部ですが、いちばん大きな声ではありません。彼女のDNAにとって最も重要な人々は後の古墳時代に到来し、すでに弥生人と縄文人を含んでいた集団の中に混ざり込みました。ここで測定した弥生の個体は、古墳時代の人々よりも彼女から遠い位置にあります。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>弥生時代の個体（0.063、0.090）は、三つの流れの歴史が予測するとおり、古墳時代のサンプルよりアイから遠い位置にあります。弥生の割合は示せません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 4 ══ -->
+<div class="era-block pn-s_bronze" id="s_yellow">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層4<br/>黄河<br/>紀元前2300〜<br/>1800年頃</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>中央平原の雑穀農耕民 — 手がかりと思われたものは、地図だった</h2>
+<div class="story"><p>4000年前、中国の黄河中流域で、龍山文化の農耕民が雑穀を育て、城壁をめぐらせた町に暮らしていました。そこは、のちに中国文明の中心となる地域です。そのうちの8人が3つの遺跡から見つかり、DNAが解読されて、アイと同じ地図の上に置かれました。</p><p>アイは、そのうちの二人、PLTM310とWD-WT1H16に最も近く、8人の順序は検査ごとに安定しています。心惹かれる結果です。しかし、同じ8人を韓国人、漢族、古墳時代の日本人に対して測っても、順序は同じです。この二人は単に東アジアの真ん中に最も近い個体であり、アイは、この地域のほかの誰とも同じように、その地図の上にいます。今のところ、黄河の人々は、アイへと続く糸ではなく、目印として読めます。</p><p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>興味深いが、アイに特有のものではない</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">黄河の層 — 八人は誰か</h3>
+<p>サンプルはNing et al.（2020）に由来します。彼らは、過去7500年にわたる中国北部の古代ゲノム55個体を分析しました。黄河地域の後期新石器時代のグループ（龍山文化、紀元前約2300〜1800年）は、3つの遺跡から8個体で、郝家台から2人、平糧台から4人、瓦店から2人であり、ここで使った8件の座標記録と一致します。彼らはこの地域の人々からの無作為な標本ではなく、たまたま発見され解読された個体にすぎません。元の論文は、黄河の集団が時間を通じて大筋で安定しており、中期新石器時代以降は中国南部に関連する集団からの流入が一部あったことを見いだしました。2023年の南琉球の研究は、このグループを日本人祖先の供給源としては使っておらず、アムール川に関連する古代の個体と現代の漢族を使いました。この報告書の以前の版は、黄河の後期新石器時代のグループを最も近い大陸の参照集団として挙げていました。8個体が利用できる今は、それをきちんと調べることができ、答えはより微妙なものです。</p>
+<table class="dist-table">
+<thead><tr><th>個体</th><th>遺跡</th><th>カタログ上の分類</th><th>アイまでの距離</th></tr></thead>
+<tbody>
+<tr><td>PLTM310</td><td>平糧台</td><td>インライア</td><td class="dist-val">0.048</td></tr>
+<tr><td>WD-WT1H16</td><td>瓦店</td><td>インライア</td><td class="dist-val">0.049</td></tr>
+<tr><td>PLTM313</td><td>平糧台</td><td>インライア</td><td class="dist-val">0.052</td></tr>
+<tr><td>PLTM311</td><td>平糧台</td><td>インライア</td><td class="dist-val">0.052</td></tr>
+<tr><td>PLTM312</td><td>平糧台</td><td>アウトライア</td><td class="dist-val">0.059</td></tr>
+<tr><td>HJTM107</td><td>郝家台</td><td>インライア</td><td class="dist-val">0.063</td></tr>
+<tr><td>HJTM109</td><td>郝家台</td><td>アウトライア</td><td class="dist-val">0.070</td></tr>
+<tr><td>WD-WT5M2</td><td>瓦店</td><td>アウトライア</td><td class="dist-val">0.071</td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">パターンと、その正体</h3>
+<p>二つの特徴が目を引きます。第一に、順序が驚くほど安定していることです。アイの座標を使った以前の四回の実行（四つの異なる計算機から導いたもの）では、PLTM310とWD-WT1H16が常に最も近い二人で、PLTM311とPLTM313が常にその次に来て、PLTM312は常に5位、HJTM107は常に6位でした。第二に、カタログの「インライア」（集団の中心に位置する個体）は、「アウトライア」（外れ値として分類された個体）より、平均してアイに近い位置にあります（ここでは平均0.053に対して0.066）。パターンは完全にきれいではありません。アウトライアのPLTM312が、インライアのHJTM107より上の5位に来ています。四つの計算機の実行は、同じゲノムを四通りに読み取ったものなので、それらの一致は、結果がこの手法の中では安定していることを示すだけで、独立に再現されたことを示すものではありません。</p>
+<p>アウトライアが遠いのには、単純な理由があります。「アウトライア」とは、遺伝的な地図上で集団の中心から離れた個体という意味で、ここでのアウトライアは集団の中心から0.032〜0.040離れており、インライアは0.014〜0.021です。彼らは誰からも遠いため、アイから遠いことは彼ら自身について語るもので、彼女について語るものではありません。このような個体は、集団の大多数とは異なる祖先の混合を反映していることが多く、これは、北と南の隣人と接触していた地域という元の論文の描写に合いますが、一人だけでは確認できません。カタログのラベルは、アイとの類似度を順位づけするために作られたものではありません。</p>
+<h3 class="sub-heading">黄河の糸ではない理由</h3>
+<p>鍵となる検証は単純です。他の集団でも同じ順序が現れるかどうか。ほぼ完全に現れます。8個体を、現代の韓国人、古墳時代の日本人サンプル、金海のサンプル、河南省の漢族からの距離で並べると、アイと同じ順序になります（順位相関は韓国人、古墳、金海で1.00、河南の漢族で0.98、標準の日本人平均で0.95）。PLTM310とWD-WT1H16は、8人の中で最も中心的な個体、つまりほとんどの集団にとって東アジアの地図の真ん中に最も近い個体にすぎません。表は、いくつかの集団がこの二人からどれだけ離れているかを示しています：</p>
+<table class="dist-table">
+<thead><tr><th>集団</th><th>PLTM310までの距離</th><th>WD-WT1H16までの距離</th></tr></thead>
+<tbody>
+<tr><td>漢族（河南）</td><td class="dist-val">0.023</td><td class="dist-val">0.025</td></tr>
+<tr><td>韓国人</td><td class="dist-val">0.033</td><td class="dist-val">0.034</td></tr>
+<tr><td><strong>アイ</strong></td><td class="dist-val">0.048</td><td class="dist-val">0.049</td></tr>
+<tr><td>古墳時代、本州</td><td class="dist-val">0.052</td><td class="dist-val">0.053</td></tr>
+<tr><td>日本人（標準平均）</td><td class="dist-val">0.056</td><td class="dist-val">0.056</td></tr>
+<tr><td>琉球人の参照集団</td><td class="dist-val">0.062</td><td class="dist-val">0.058</td></tr>
+</tbody>
+</table>
+<p>この階段は、地理から予想されるとおりです。集団が中国大陸に近いほど、黄河の人々にも近くなります。漢族が最も近く、次に韓国人、次にアイ、次に日本人の順です。アイは韓国人と本土の日本人平均の間に位置し、これは層1で占めている位置と同じです。日本人平均の0.056に対して0.048という彼女の位置は、やや大陸寄りであることを意味しますが、その偏りは脆いものです。シミュレーション座標の最も細かい次元を除くと、その優位は消えます（8個体の平均で、アイが0.048、日本人平均が0.046）。8個体の順序も入れ替わり、インライアとアウトライアの差も縮みます。最も粗い次元だけを使うと、差はなくなり、アウトライアのWD-WT5M2が最も近くなります。このパターンは、計算機に基づくシミュレーションが最も確定しにくい部分に宿っているため、歴史的な主張を支えることはできません。</p>
+<h3 class="sub-heading">言えること</h3>
+<p>控えめにとどめる限り、かなり多くのことが言えます。4000年前の黄河の農耕民は、東アジアの遺伝子プールの北の部分のスナップショットであり、後の漢族の集団はそこから生まれました。Cooke et al.（2021）は、日本に古墳時代に到来した人々が現代の漢族に似ていることを見いだしたので、漢族に近い大陸系の要素は、日本の遺伝子プールの一部として長く存在してきました。アイがこれらの個体に近いことは、それと矛盾しません。しかし、これらの人々が彼女の祖先であったこと、黄河の集団が日本に移動したこと、彼女がほかの日本人より多くの黄河の祖先を持つことを示すものではありません。移動の経路も、そこからは読み取れません。「アイは東アジアの範囲の中にあり、他のあらゆる東アジアの集団と同じように黄河のグループに近い」という点の確信度は高く、黄河に特有の何かについての確信度は低いです。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>野原に8人の村人が立っていて、そこへ9人目の人が海から歩いてくる様子を想像してください。村人のうち二人が野原の真ん中に最も近い場所に立っているので、どの方向から歩いてきても、ほとんどの人はその二人に最も近くなります。黄河の比較が示しているのはそれです。アイが東アジアの地図の上、その真ん中近くにいることは分かりますが、特定の村から来たことは分かりません。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>アイはPLTM310とWD-WT1H16（0.048〜0.049）に最も近いものの、東アジアのどの集団も同じ順序で同じように近く、アイの座標の最も細かい部分を取り除くとそのパターンは薄れます。黄河は有用な目印であり、祖先の供給源ではありません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 5 ══ -->
+<div class="era-block pn-s_neolithic" id="s_jomon">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層5<br/>縄文時代<br/>紀元前1万4000〜<br/>300年頃</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>もともとここにいた人々</h2>
+<div class="story"><p>稲作の前、日本は縄文の人々のものでした。列島に数千年にわたって暮らした狩猟採集漁撈民で、世界でも最古級の土器をつくり、驚くほど孤立を保っていました。調べた縄文のサンプルはどれも、アイからほぼ同じ距離にあり、それは日本人のほぼ誰にとっての距離とも同じです。縄文の人々が非常に独特な集団だったからです。</p><p>その距離は、彼女に縄文の祖先がいないという意味ではありません。公表された推定では、縄文の割合は本土の日本人で約13〜19%、沖縄ではそれより高いとされていますが、シミュレーション座標との単純な比較では一人の人について測れないため、ここでは縄文の割合は主張しません。</p><p>縄文をめぐる最も印象的な物語は琉球列島にあります。宮古島では、2800年前に暮らした人々はほぼ純粋に縄文型でしたが、1800年頃にそこで暮らしていた人々は三つの流れの混合でした。</p><p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>日本人の祖先には一般に存在するが、このデータではアイについて測定できない</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">縄文の層 — 一万五千年の孤立</h3>
+<p>縄文の人々は約1万6000年前から列島に暮らした狩猟採集漁撈民で、約1万6500年前から土器を作りました。これは世界でも最古級です。彼らの祖先は1万5000年以上前に他の東アジア人から分かれ、何千年にもわたって小さく孤立したままでした。そのため、数千年の時を隔て、列島の両端に生きた縄文の個体どうしも、遺伝的によく似ています。Cooke et al.（2021）は、古墳時代の個体で縄文祖先が約13.1%、現代の本土日本人で15.0%と推定しました。理研の研究（Liu et al. 2024）は、その割合が地域によって異なり、関西の約13%から東北の約19%、沖縄の約28.5%までに及ぶことを見いだしました。これらは正式な手法による集団の推定であり、アイには適用していません。</p>
+<p>縄文時代の7サンプルをアイと比較しました。すべて0.167〜0.173にあり、これは標準の日本人平均が縄文から離れている距離（0.165）と同じ範囲です。縄文の人々はあまりに独特だったため、現代の日本人のほぼ誰もが、これくらい離れています。</p>
+<table class="dist-table">
+<thead><tr><th>縄文時代のサンプル</th><th>時代</th><th>距離</th></tr></thead>
+<tbody>
+<tr><td>日本・縄文狩猟採集民</td><td>縄文狩猟採集民の参照サンプル</td><td class="dist-val">0.167</td></tr>
+<tr><td>日本・本州の縄文早期</td><td>縄文早期、本州</td><td class="dist-val">0.169</td></tr>
+<tr><td>日本・本州の縄文中〜後期</td><td>縄文中〜後期、本州</td><td class="dist-val">0.171</td></tr>
+<tr><td>日本・縄文</td><td>縄文</td><td class="dist-val">0.172</td></tr>
+<tr><td>日本・四国の縄文後期</td><td>縄文後期、四国</td><td class="dist-val">0.172</td></tr>
+<tr><td>日本・四国の縄文草創期</td><td>縄文草創期、四国</td><td class="dist-val">0.173</td></tr>
+<tr><td>日本・ナガバカ2800BP</td><td>宮古島、約2800年前</td><td class="dist-val">0.173</td></tr>
+</tbody>
+</table>
+<p>縄文の早期と後期は、ここでは区別できません。7つ全体の幅はわずか0.007で、計算機の重みづけを変えたときの影響より小さく、アイの結果には、早い時期と遅い時期の縄文の間に一貫した差はありません。両者を分けるには、彼女の真のGlobal25座標が必要です。</p>
+<h3 class="sub-heading">2800年にわたる南琉球</h3>
+<p>宮古島は、一つの場所からの珍しい時系列を与えてくれます。ナガバカの最古のサンプル（約2800年前）は、ほぼ純粋に縄文型です。ExploreYourDNAによる、独立したものの査読されていないGlobal25モデルは、紀元前約800〜680年の間にそこに埋葬された二人を、約99%縄文と見積もっています。これは、2000年前の本土の縄文人と同じくらい混ざりけがありません。1800年頃までに状況は変わりました。Cooke et al.（2023）は、縄文が約27%で、残りを大陸系祖先が占めると推定し、後の渡来者は本土の流れをすでに併せ持った人々だったと結論づけています。理研の研究による現代の沖縄の推定（約28.5%）は、1800年頃の値と同程度の大きさですが、これは別の島を対象とし、別の手法で出されたものです。</p>
+<p>標準シートは、おおまかにその図と一致します。古い宮古島のサンプルは、歴史時代の宮古島のグループから0.137、標準の日本人平均から0.171離れています。歴史時代のグループは、日本人から0.042、古墳時代の本州から0.040で、琉球人の平均は歴史時代のグループから0.055、古いサンプルから0.167離れています。言い換えれば、南の島々は縄文型の集団から本土型の集団へと変わり、現代の琉球人の参照集団は、2800年前の状態よりも1800年頃の状態にはるかに近い位置にあります。他の箇所と同様、琉球人の平均自体が奇妙な振る舞いをするため、これは連続性の大まかな目安であり、測定ではありません。</p>
+<p>アイはどこに位置するでしょうか。古い宮古島のサンプルから0.173、歴史時代のグループから0.040の位置にあり、その系列の現代的な、混合した側にいます。古い縄文型の島の人々に異常に近いプロフィールを示すものは何もありません。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>縄文の人々は、この物語の中で今も測定できる最も古い人々であり、アイのDNAは、日本のほぼ誰とも同じくらい、彼ら全員から離れています。彼女が日本のほかの人々より縄文祖先を多く持つか少なく持つかは、この検査ではなく、きちんとした検査で答えるべき問いです。宮古島では縄文が最も長く続き、その後急速に変わり、アイは後の混合した状態の側にいます。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>縄文のサンプルはどれもほぼ同じ距離（0.167〜0.173）にあるため、縄文の割合は主張しません。宮古島は縄文型から混合へと変わり、アイは混合した側にいます。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ LAYER 6 ══ -->
+<div class="era-block pn-s_archaic" id="s_archaic">
+<div class="era-marker">
+<span class="era-dot"></span>
+<span class="era-label">層6<br/>古代人類<br/>5万年以上前</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>アフリカ以外のすべての人が共有するもの</h2>
+<div class="story"><p>すべての下には、ネアンデルタール人のDNAがわずかに、およそ1〜2%あります。アフリカ以外にルーツを持つほぼすべての人が持っているものです。アイもほぼ確実に持っていますが、この分析ではそれを地図にしていません。東アジアの集団はまた、デニソワ人のDNAのかすかな痕跡を、1%をはるかに下回る量で持っています。</p><p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>予想されるが、測定していない</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">古代人類の堆積物 — アフリカ以外のすべての人が共有するもの</h3>
+<p>約5万〜6万年前、アフリカ以外の人々の祖先はネアンデルタール人と混血し、アフリカ以外のほぼすべての人が今もそのDNAのわずかな割合、ゲノムの約1〜2%を持っています。平均すると、東アジア人のゲノムはヨーロッパ人のものよりやや多く持っています。デニソワ人に由来する第二の古代人類の糸は、東アジアの集団にはるかに低い水準で、1%をはるかに下回る量で存在し、オセアニアの集団に見られる量よりずっと少ないです。どちらもアイの結果では測定されておらず、結果のどこにも、典型的な量を超える割合を示唆するものはありません。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>この層はアフリカ以外のほぼすべての人に共通するため、人の祖先が日本やアジアのどこに暮らしていたかについては、ほとんど何も語りません。地図には、完全を期して載せています。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>小さな共通のネアンデルタール人の背景と、さらにかすかなデニソワ人の痕跡は、予想されますが測定していません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ NOTABLE FINDINGS ══ -->
+<div class="era-block pn-s_surprises" id="s_surprises">
+<div class="era-marker">
+<span class="era-dot era-dot--mid"></span>
+<span class="era-label">注目すべき<br/>発見</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>もう一度見直す価値のある三つのこと</h2>
+<div class="story"><p>一つ目は近傍です。古墳時代の日本、加耶時代の韓国、歴史時代の宮古島は、いずれもアイの座標から数百分の一の範囲にあります。これは本物のパターンであり、あらゆる検査に耐えるこの報告書の部分ですが、それは近傍であって、住所ではありません。</p><p>二つ目は、検証のなかで消えた二つの手がかりです。黄河の人々と琉球人の参照集団は、どちらも最初は、つながりのように見えました。よく見ると、前者は東アジアのどの集団も近くにいる目印であり、後者は通常の集団平均のように振る舞わない参照集団です。</p><p>三つ目は偏りです。座標全体では、アイは地図上でやや漢族の側に寄っていますが、その偏りのほとんどは一つの細かい次元から来ており、それを取り除くと薄れます。実際のものか、通常のばらつきか、人為的な産物かは分かりません。解決していません。</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>確かなパターンが一つ。二つの手がかりと一つの偏りは未解決</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">保たれる近傍</h3>
+<p>アイの結果は、何通りかの方法でやり直しました。座標の25次元すべてを使うもの、最後の（最も細かい）一つを除くもの、最初の10個（最も粗い）だけを使うものです。どの版でも保たれる所見があります。日本人は最も近い現代集団であり続け、金海と古墳のサンプルは最も近い古代のサンプルであり続けます（最後の次元を除くと0.016と0.019、最初の10次元だけだと0.011と0.014）。歴史時代の宮古島で最も近い三個体もほとんど動きません（三つの版でNAG039は0.017、0.017、0.015）。この座標について他に何が不確かであっても、近傍は確かです。</p>
+<p><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>古墳・加耶・宮古島の近傍は、どの版の検査でも保たれます。</span></p>
+<h3 class="sub-heading">消えた二つの手がかり</h3>
+<p><strong>黄河。</strong>アイが黄河の二人に近いことはパターンのように見え、四回の計算機の実行で順序が安定していることから、結果のようにも見えます。しかし、同じ順序は韓国人、漢族、古墳時代の日本人にも現れるため、それは個体について語るものであってアイについてではなく、最も細かい次元を除くと順序が入れ替わります（層4）。</p>
+<p><strong>琉球人の平均。</strong>この参照集団は日本人平均から0.057離れ、琉球の人々が本土より多くの縄文祖先を持つにもかかわらず、日本人の集団よりも漢族や韓国人の集団に近い位置にあります。その差の約40%は最後の次元だけで説明されます。アイとの距離0.048は、南とのつながりについて何も語りません（層1）。</p>
+<p><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>どちらも、より良い参照集団で再検討する価値がありますが、どちらも発見ではありません。</span></p>
+<h3 class="sub-heading">現れたり消えたりする偏り</h3>
+<p>この報告書の以前の版は、控えめな大陸寄りの偏りを指摘していました。日本人平均と漢族の混合のほうが、日本人平均だけよりアイによく当てはまる、というものです。その偏りの大きさは、座標のどれだけを使うかによって変わります。下の重みは幾何学的な当てはまりを表すもので、祖先の割合ではありません。</p>
+<table class="dist-table">
+<thead><tr><th>使用した次元</th><th>日本人のみ</th><th>日本人＋漢族（山西）の当てはまり</th><th>漢族の重み</th></tr></thead>
+<tbody>
+<tr><td>25次元すべて</td><td class="dist-val">0.025</td><td class="dist-val">0.016</td><td class="dist-val">31%</td></tr>
+<tr><td>最後の1次元を除く</td><td class="dist-val">0.018</td><td class="dist-val">0.016</td><td class="dist-val">23%</td></tr>
+<tr><td>最初の10次元のみ</td><td class="dist-val">0.011</td><td class="dist-val">0.011</td><td class="dist-val">6%</td></tr>
+</tbody>
+</table>
+<p>最も粗い次元では、アイは日本人平均のちょうど上にあり、漢族を加えても何も改善しません。偏りは、最も細かい次元を含めるにつれて大きくなり、その次元だけでアイと日本人平均との差の二乗の46%を占めます。考えられる理由は、最も細かい次元が、計算機に基づくシミュレーションにとって最も確定しにくいものだということですが、ファイルからはそれを確認できません。MyHeritageの中国人12.3%も同じ方向を指していますが、それは別の会社のラベルであり、この問いに決着をつけることはできません。正直な要約は、日本人平均を超える大陸寄りの偏りがあるとしても、それは小さく、不確かで、この座標では確立されていない、ということです。</p>
+<p><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>全体の座標に見られる小さな大陸寄りの偏りは、最も信頼性の低い次元を除くと縮みます。未解決のままです。</span></p>
+</div></div>
+</div>
+</div>
+<!-- ══ SNPs ══ -->
+<div class="era-block pn-s_snps" id="s_snps">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">祖先<br/>SNPマーカー</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>一文字で書かれた手がかり</h2>
+<div class="story"><p>DNAの中には、一文字で書かれた手がかりがあります。アイの生ファイルから直接読み取ったものです。彼女は、東アジア型のEDAR変異を2コピー持っており、これは太い髪と多めの汗腺に関連するものです。ヨーロッパ系祖先が現れる遺伝子（肌、目、乳糖の消化）では、毎回、祖先型を持っています。</p><p>これらは推定ではなく、直接の読み取りです。ただし、一つの遺伝子は一つの形質についてのヒントであって、祖先の割合ではなく、縄文、弥生、古墳の祖先を区別できるものもありません。</p><p class="sure"><span class="meter m3"><i></i><i></i><i></i></span>確か。DNAから直接読み取り</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">主要な祖先情報遺伝子型</h3>
+<p class="descent-note">MyHeritageの生ファイル（build 37、順方向鎖）からの直接の判定です。各遺伝子型は、ファイルから実際に読み取った文字の組であり、推定ではありません。このファイルは低カバレッジの全ゲノムシーケンスによるもので、一部の判定は統計的に推定されたものです。</p>
+<div class="snp-table-wrap">
+<table class="snp-table">
+<thead><tr><th>rsID</th><th>遺伝子</th><th>遺伝子型</th><th>意義</th></tr></thead>
+<tbody>
+<tr><td class="snp-rsid">rs3827760</td><td class="snp-gene">EDAR</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">東アジア型の変異（EDAR 370A。太い髪、多めの汗腺、シャベル型切歯に関連）は、この鎖ではGと読まれ、アイは2コピー持っています。ほぼすべての東アジア人に見られ、ヨーロッパ人やアフリカ人にはほとんどありません。そのため彼女の祖先と一致しますが、縄文・弥生・古墳のどれがどれだけかは示せません。</td></tr>
+<tr><td class="snp-rsid">rs17822931</td><td class="snp-gene">ABCC11</td><td class="snp-geno snp-found">TC</td><td class="snp-desc">耳垢の遺伝子：乾いた耳垢（T）が1コピー、湿った耳垢（C）が1コピー。乾いた型は東アジアで一般的なので、1コピー持つことは普通です。</td></tr>
+<tr><td class="snp-rsid">rs671</td><td class="snp-gene">ALDH2</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">一般的な型。A対立遺伝子（東アジア特有のアルコールによる顔面紅潮の変異）は東アジアでかなりの少数派に見られ、アイは持っていませんが、これは特筆すべきことではありません。</td></tr>
+<tr><td class="snp-rsid">rs1800414</td><td class="snp-gene">OCA2</td><td class="snp-geno snp-found">TT</td><td class="snp-desc">東アジア特有の肌を明るくする変異（C対立遺伝子）は持っていません。東アジア人に一般的ですが全員ではないので、それだけでは何も分かりません。</td></tr>
+<tr><td class="snp-rsid">rs1426654</td><td class="snp-gene">SLC24A5</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">ヨーロッパ系の主要な肌の明色化の遺伝子座：祖先型で、東アジア系祖先から予想されるとおりです。</td></tr>
+<tr><td class="snp-rsid">rs16891982</td><td class="snp-gene">SLC45A2</td><td class="snp-geno snp-found">CC</td><td class="snp-desc">ヨーロッパ系の第二の肌の明色化の遺伝子座：こちらも祖先型です。</td></tr>
+<tr><td class="snp-rsid">rs1042602</td><td class="snp-gene">TYR</td><td class="snp-geno snp-found">CC</td><td class="snp-desc">チロシナーゼ：祖先型です。派生型（A）対立遺伝子はヨーロッパ人に一般的で、東アジア人にはありません。</td></tr>
+<tr><td class="snp-rsid">rs12913832</td><td class="snp-gene">HERC2</td><td class="snp-geno snp-found">AA</td><td class="snp-desc">青い目のスイッチ：AAは祖先型の茶色い目の遺伝子型で、東アジアで普通のものです。</td></tr>
+<tr><td class="snp-rsid">rs4988235</td><td class="snp-gene">LCT/MCM6</td><td class="snp-geno snp-found">GG</td><td class="snp-desc">ヨーロッパ型の乳糖持続性変異（A対立遺伝子）はありません。これは東アジアで普通の状態です。</td></tr>
+<tr><td class="snp-rsid">rs2814778</td><td class="snp-gene">DARC</td><td class="snp-geno snp-found">TT</td><td class="snp-desc">アフリカ以外の通常の型。C対立遺伝子（ダッフィー陰性）は西・中央アフリカでほぼ全員が持ち、ここにはありません。</td></tr>
+<tr><td class="snp-rsid">rs1805007</td><td class="snp-gene">MC1R</td><td class="snp-geno snp-missing">ファイルにありません</td><td class="snp-desc">赤毛の変異。この位置はMyHeritageのアレイに含まれていません。</td></tr>
+</tbody>
+</table>
+</div>
+<p>ファイルには、22本の常染色体とX染色体にわたる約58万5000の位置が含まれ、Y染色体とミトコンドリアのデータはありません。父方・母方のハプログループは、このファイルからは読み取れず、別のY-DNAまたはmtDNA検査が必要です。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと</span>11の位置を調べ、すべてが東アジア系祖先と矛盾なく一致し、驚きはありませんでした。最も情報量が多いのはEDARで、アイは両方の染色体に東アジア型を持っています。それでも、一つの遺伝子から縄文、弥生、古墳の祖先をどれだけ持つかは分からず、この11のどれも、その三つを区別できません。<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>単一遺伝子の手がかりは、東アジア系祖先と一致します。それらはヒントであり、測定された祖先の割合ではありません。</span></p>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ SYNTHESIS ══ -->
+<div class="era-block pn-s_synthesis" id="s_synthesis">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">全体像</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>海峡をまたぐ近傍にある日本人のゲノム</h2>
+<div class="story"><p>最初にここにいた狩猟採集民、大陸から来た稲作民、そして古墳の時代に来た後の東アジア系の渡来者の波が、重なり合い、混ざり合いました。アイのDNAは一つの民族ではありません。いくつもの人々の出会いの場であり、それこそが日本そのものが形づくられた姿です。</p><p>彼女に最も近いのは日本人、次に隣の韓国人、そして古代の人々の中では、約1700年前の朝鮮海峡の両岸の人々です。黄河と琉球は興味深い脇道ですが、このデータではまだたどれません。</p><p>そのすべての下には、アフリカ以外にルーツを持つほぼすべての人と同じように、ネアンデルタール人のDNAのわずかな部分、約1〜2%があります。</p><p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>全体としてほぼ確実</p></div></div>
+<div class="curious"><p class="curious-label">発掘</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">完全な発掘 — 七つの層すべてが共に語ること</h3>
+<p>表層では、MyHeritageはアイを日本人とし、それに小さな中国人の割合が加わると説明しています。これらのラベルは、彼女の家系図よりも、会社の参照パネルについて多くを語っています。Global25の距離はより正確です。日本人が0.025、韓国人がすぐ後の0.028、満洲族と漢族はさらに外側です。五つの計算機が日本人を最も近いとすることで一致し、その順序はどの版の検査でも保たれました。今回の版で加えた沖縄の参照集団は、南とのつながりについて何かを言うには特異すぎます。</p>
+<p>現代の層の下では、公表された列島の歴史が構造を与えてくれます。縄文の狩猟採集民、北東アジア由来の弥生の農耕民、そして現代の漢族に似た東アジア系祖先が流入した古墳時代です。古代のサンプルはその順序に合います。最も近いのは約1700年前の三つ組で、加耶時代の韓国・金海（0.018）、古墳時代の本州（0.022）、金海の二つ目のサンプル（0.023）です。それらが互いに近いことは、密接な接触のあった二つの岸という姿と合致します。南琉球の宮古島の歴史時代の個体も近い位置にあります（0.017〜0.037、別の座標セット）。彼らは混合した祖先を持ち、本土より多くの縄文系祖先を持つため、これは将来の検査のための手がかりであり、南方起源の証拠ではありません。弥生のサンプル（0.063、0.090）がそれに続き、4000年前の黄河の農耕民（0.048〜0.071）は、東アジアのどの集団も同じ順序で近くに位置する目印であり、縄文は最も遠く（0.167〜0.173）、これは日本のほぼ誰にとっても同じです。11の直接の遺伝子型は、すべて東アジア系祖先と一致します。</p>
+<p>測定は、まだ層に数字を与えることはできません。弥生の個体は九州の一角のものであり、距離の背景にある座標はシミュレーションで、その最も細かい次元は最も信頼性が低いからです。どの版の検査でも保たれるのは、近傍です。</p>
+<div class="plain-box">
+<span class="plain-label">簡単に言うと — 発掘全体を、最初から最後まで</span>
+<p>物語を上から下へたどると、古い家のペンキを剥がしていくようなものです。それぞれの塗り重ねは下のものより新しく、どれも他のものを消し去ってはいません。表層にいるのは、最も近い現代の親族が日本人で、そのすぐ後に韓国人が続く女性です。少し剥がすと、古墳の時代があり、墳丘が築かれて本土から新しい人々が到来しました。海峡の向こうには、この検査ではほとんど同じに見える韓国の加耶の人々がいます。さらに剥がすと、それ以前に到来し、すでにそこにいた人々と混ざり合った弥生の稲作民がいます。</p>
+<p style="margin-top:.8rem">その下には縄文の人々がいます。彼らは何千年もの間、ほぼ孤立して列島に暮らし、その混じりけのない最後の子孫は、宮古島のような島々にいたのかもしれません。やがて渡来者がそこにも到達するまでは。さらにその下には、アフリカ以外のほぼすべての人と同じように、ネアンデルタール人の祖先のかすかな痕跡があります。それぞれの層は実際の歴史であり、アイのDNAは、それらの層が築いた近傍の中に、日本人集団の一員として彼女を位置づけます。</p>
+<p style="margin-top:.75rem"><span style="background-color:var(--parchment); padding:2px 5px;"><strong>要点：</strong>一つの連続した物語：縄文 → 弥生の農耕民 → 古墳時代の渡来者 → 現代の日本人集団。韓国と南の島々が近い隣人です。黄河と琉球とのつながりは未解決の問いであり、発見ではありません。</span></p>
+</div>
+<div class="insight-box insight-box--final">
+<span class="insight-label insight-label--white">アイの祖先の方程式</span>
+<div class="equation">縄文狩猟採集民 — 列島に最初に定住した人々<br/>
+        + 弥生の農耕民 — 大陸から来た稲作、紀元前約300年<br/>
+        + 古墳時代の東アジア系渡来者 — 西暦3〜7世紀頃<br/>
+        ＝ <strong>日本列島の集団</strong><br/><br/>
+<strong>最も近い現代集団：日本人 0.025 · 韓国人 0.028</strong><br/>
+<strong>最も近い古代集団：韓国・金海 0.018 · 古墳時代の本州 0.022</strong><br/>
+<strong>南琉球の手がかり：宮古島 NAG039 0.017（別の座標セット）</strong><br/>
+<strong>黄河の目印：0.048〜0.071 · 縄文のサンプル：0.167〜0.173</strong><br/>
+<strong>すべての距離はシミュレーションによるG25座標から</strong></div>
+</div>
+</div></div>
+</div>
+</div>
+<!-- ══ METHODS AND DATA ══ -->
+<div class="era-block pn-s_methods" id="s_methods" style="border-bottom:none">
+<div class="era-marker">
+<span class="era-dot era-dot--special"></span>
+<span class="era-label">付録<br/>方法と<br/>データ</span>
+</div>
+<div class="era-content">
+<div class="story-panel"><h2>測定はどのように行われたか</h2>
+<div class="story"><p>上の層のすべては、少数のデータファイルと、いくつかの単純な確認作業に支えられています。この付録は、それらを一覧にし、何を検証したかを述べ、何がまだ不足しているかを示します。</p></div></div>
+<div class="curious"><p class="curious-label">付録</p>
+<div class="curious-body">
+<h3 class="sub-heading" style="margin-top:.2rem">データセットとその出所</h3>
+<table class="dist-table">
+<thead><tr><th>データ</th><th>内容</th><th>どこまで信頼できるか</th></tr></thead>
+<tbody>
+<tr><td>生のDNAファイル</td><td>MyHeritageの低カバレッジ全ゲノムファイル、build 37、約58万5000の位置（染色体1〜22とX）</td><td>直接の読み取り。単一遺伝子の表にのみ使用。</td></tr>
+<tr><td>アイの座標</td><td>Ai_Consensus_G25_v1_sim_scaled。四つの計算機の出力（Eurogenes K15・K13・K36とHarappaWorld）からシミュレーションした座標の加重平均です。生ファイルから投影したものではありません。</td><td>近似的です。先頭の次元はよく制約されていますが、最も細かい次元はそうではありません（下記参照）。0.01程度以下の差は、過大に読み取ってはいけません。</td></tr>
+<tr><td>標準シート</td><td>VahaduoのGlobal25スケール済み平均値（現代と古代）。日本人、韓国人、漢族、古墳、金海、縄文、China_YR_LN、ナガバカの各行を含みます。</td><td>層1〜3と5の主要な参照枠組み。</td></tr>
+<tr><td>弥生の行</td><td>ShomuraとNeshikoの3個体。手作業でシートに追加しました。</td><td>提供元は、提供されたファイルに記録されていません。</td></tr>
+<tr><td>黄河の個体</td><td>後期新石器時代の8個体（Genoplotカタログ、Ning et al. 2020）：郝家台（2）、平糧台（4）、瓦店（2）</td><td>遺跡と個体数は論文の概要表と一致します。性別、カバレッジ、アウトライアのラベルは、補足表と照合していません。</td></tr>
+<tr><td>ナガバカの座標</td><td>宮古島の9個体、DNAGENICS（Nagabaka9ファイル）</td><td>別の提供元。自分のファイルの中にとどめました。古い時代の5個体の年代は、提供されたサンプル一覧によります。</td></tr>
+<tr><td>琉球人の参照集団</td><td>「Ryukyuan（低解像度）」平均。2026年10月にExploreYourDNAが公表。サンプル数と島ごとの構成は不明。</td><td>異例な振る舞いをします（下記参照）。結論は出ないものとして扱いました。</td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">距離を信頼する前に確認したこと</h3>
+<p>Global25は、各ゲノムを25個の数字で表し、集団間の最も広い違いから最も細かい違いへと順に並べています。25個の数字を共有しているからといって、二つの座標セットに互換性があるとは限りません。確認は三つ行いました。黄河の8個体は、シート自身のChina_YR_LN行からわずか0.005の点に平均されるため、そのファイルはシートと同じ空間にあります。琉球人の平均はそうではありません。日本人平均から0.057離れ、日本のどの集団よりも漢族の山西やユグルに近く、その最後の次元は日本人平均から約4.7倍のばらつき分離れています。シートのナガバカ歴史時代の行は、最も近いDNAGENICSの3個体から0.037〜0.054の位置にありますが、シートの2800年前のナガバカの行は9個体すべてから0.16〜0.22離れており、古い時代のDNAGENICSの座標はそれと一致しません。</p>
+<p>アイ自身の座標が最大の未知数です。その座標では、最後の次元だけで日本人平均との差の二乗の46%を占めるため、すべての結果を、25次元すべて、最後の次元を除いたもの、最初の10次元のみの三通りでやり直しました：</p>
+<table class="dist-table">
+<thead><tr><th>結果</th><th>25次元すべて</th><th>最後を除く</th><th>最初の10次元</th><th>判定</th></tr></thead>
+<tbody>
+<tr><td>最も近い現代集団</td><td>日本人 0.025</td><td>日本人 0.018</td><td>日本人 0.011（チベット地域の集団とほぼ同点）</td><td>保たれる</td></tr>
+<tr><td>最も近い古代（金海、古墳）</td><td>0.018, 0.022</td><td>0.016, 0.019</td><td>0.011, 0.014</td><td>保たれる</td></tr>
+<tr><td>最も近いナガバカ（NAG039、035、036）</td><td>0.017, 0.027, 0.037</td><td>0.017, 0.027, 0.033</td><td>0.015, 0.026, 0.029</td><td>保たれる</td></tr>
+<tr><td>アイは琉球人の参照集団より日本人に近い</td><td>0.025 対 0.048</td><td>0.018 対 0.044</td><td>0.011 対 0.031</td><td>保たれる</td></tr>
+<tr><td>日本人＋漢族の当てはまりでの漢族の重み</td><td>31%</td><td>23%</td><td>6%</td><td>安定しない</td></tr>
+<tr><td>黄河の順序（最も近い個体）</td><td>PLTM310</td><td>PLTM311</td><td>WD-WT5M2</td><td>安定しない</td></tr>
+<tr><td>平均距離、インライア対アウトライア</td><td>0.053 対 0.066</td><td>0.044 対 0.054</td><td>0.034 対 0.034</td><td>安定しない</td></tr>
+<tr><td>アイは日本人平均よりも黄河のグループに近いか</td><td>0.058 対 0.067</td><td>0.048 対 0.046</td><td>0.034 対 0.028</td><td>安定しない</td></tr>
+</tbody>
+</table>
+<h3 class="sub-heading">黄河：四つの計算機の実行</h3>
+<p>依頼とともに提供された計算機ごとの表（HarappaWorld、K13、K15、K36）は、そのまま使用しました。その背後にある四つの座標ファイルは利用できなかったため、それらの数値はここでは再計算していません。平均順位は、PLTM310が1.25、WD-WT1H16が1.75、PLTM311とPLTM313が3.50、PLTM312が5.00、HJTM107が6.00、HJTM109とWD-WT5M2が7.50で、インライアの平均距離は四つすべてでアウトライアの平均距離より小さくなっています（0.050〜0.061に対して0.064〜0.074）。四つは同じデータの変換であり、独立した検査ではありません。層4の合意値は、提供されたファイルから再計算したもので、その順序と一致しています。</p>
+<h3 class="sub-heading">まだ不足しているファイル</h3>
+<p>依頼で挙げられた四つの参照ファイルは、座標ファイルとして提供されませんでした：<strong>Japanese_modern_n476</strong>、<strong>Kofun_Honshu_AD571_625_average</strong>、<strong>Okinawa_Nagabaka_BC800_average</strong>、<strong>Okinawa_Nagabaka_historic_AD1800_average</strong>。代わりに標準シートの日本人、古墳、ナガバカの行を使用しましたが、それらがこれらの平均と一致する保証はありません。アイの四つの計算機の座標ファイル（HW、K13、K15、K36）も提供されませんでした。座標は一つも手入力していません。</p>
+<div class="insight-box">
+<span class="insight-label">未解決の問いに決着をつけるもの</span>参照シートと同じ処理手順で、アイの生ファイルから計算した本物のGlobal25座標があれば、最も細かい次元のシグナルがどれだけ残るかが分かり、黄河、琉球人、ナガバカの比較をきちんと行えるようになります。文書化されたサンプルを持ち、通常の振る舞いをする琉球人の参照集団と、沖縄本島の古代サンプルがあれば、南の問いを検証できます。同じ処理手順による黄河の個体ごとの比較と、公表された供給源に対する正式な混合モデルがあれば、黄河に特有のシグナルが存在するかどうかを検証できます。それまでは、ここでの黄河と琉球人に関するすべての記述は、手がかりであって発見ではありません。</div>
+<h3 class="sub-heading">参考文献</h3>
+<p>Cooke NP, Mattiangeli V, Cassidy LM, Okazaki K, Stokes CA, Onbe S, Hatakeyama S, Machida K, Kasai K, Tomioka N, Matsumoto A, Ito M, Kojima Y, Bradley DG, Gakuhari T, Nakagome S (2021). Ancient genomics reveals tripartite origins of Japanese populations. <em>Science Advances</em> 7: eabh2419. doi:10.1126/sciadv.abh2419. 縄文・弥生（北東アジア系）・古墳（東アジア系）の三つの流れのモデルの出典。</p>
+<p>Cooke NP, Mattiangeli V, Cassidy LM, Okazaki K, Kasai K, Bradley DG, Gakuhari T, Nakagome S (2023). Genomic insights into a tripartite ancestry in the Southern Ryukyu Islands. <em>Evolutionary Human Sciences</em> 5: e23. doi:10.1017/ehs.2023.18. ナガバカ集団の推定値と、後の時代の移動という提案の出典。</p>
+<p>Ning C, Li T, Wang K, Zhang F, Li T, Wu X, Gao S, Zhang Q, Zhang H, Hudson MJ, Dong G, Wu S, Fang Y, Liu C, Feng C, Li W, Han T, Li R, Wei J, Zhu Y, Zhou Y, Wang C-C, Fan S, Xiong Z, Sun Z, Ye M, Sun L, Wu X, Liang F, Cao Y, Wei X, Zhu H, Zhou H, Krause J, Robbeets M, Jeong C, Cui Y (2020). Ancient genomes from northern China suggest links between subsistence changes and human migration. <em>Nature Communications</em> 11: 2700. doi:10.1038/s41467-020-16557-2.</p>
+<p>Liu X, et al. (2024). Decoding triancestral origins, archaic introgression, and natural selection in the Japanese population by whole-genome sequencing. <em>Science Advances</em> 10(16): eadi8419. 地域別の縄文系祖先の推定値（沖縄約28.5%、東北18.9%、関西13.4%）。ExploreYourDNAによる要約から。</p>
+<p>Gelabert P, et al. (2022). Northeastern Asian and Jomon-related genetic structure in the Three Kingdoms period Gaya Confederacy. <em>Current Biology</em>. 金海のゲノムの出典。</p>
+<p>Robbeets M, et al. (2021). Triangulation supports agricultural spread of the Transeurasian languages. <em>Nature</em> 599: 616–621. ナガバカの配列データの最初の公表。Cooke et al.（2023）による引用に基づく。</p>
+<p>Kim J, et al. (2026). Ancient genomes reveal early-stage admixture and genetic diversity in the Northwestern Kyushu Yayoi. <em>Scientific Reports</em> 16: 4833。ExploreYourDNA（2026）「Japan Is Made of Three Peoples, Not Two」による要約から。同記事は、琉球人の参照集団と、縄文系祖先に関する独立した、査読されていないGlobal25モデルも提供しています。</p>
+</div></div>
+</div>
+</div>
+</div>
+</body>
+</html>
