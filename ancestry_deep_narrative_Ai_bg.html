@@ -178,7 +178,8 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .strata-zone--thracian { background: var(--accent); }
 .strata-zone--steppe { background: #7a5a8a; }
 .strata-zone--farmer { background: var(--sea); }
-.strata-zone--eastasia { background: #d08a5b; }
+.strata-zone--kofun { background: #d08a5b; }
+.strata-zone--yayoi { background: #7a6a4a; }
 .strata-zone--jomon { background: var(--east); }
 .strata-zone--hg { background-color: #b9c0c7; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.45) 0px, rgba(255,255,255,.45) 2px, transparent 2px, transparent 8px); }
 .strata-zone--whg { background: #8fa3ac; }
@@ -219,7 +220,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .band-modern { --bc: var(--gold); }
 .band-steppe { --bc: #7a5a8a; }
 .band-farmer { --bc: var(--sea); }
-.band-eastasia { --bc: #d08a5b; }
+.band-yayoi { --bc: #d08a5b; }
 .band-whg { --bc: #8fa3ac; }
 .band-jomon { --bc: var(--east); }
 .band-ehg { --bc: #4a7a52; }
@@ -438,13 +439,12 @@ body{color:var(--ink)}
 <span style="top:5.5%;">ДНЕС</span>
 </div>
 <div class="dual-marker">
-<div class="marker-left" style="top:12.5%;"></div>
-<span style="top:12.5%;">~600–900 AD</span>
-<div class="marker-left" style="top:19.5%;"></div>
-<span style="top:15.25%;">~0–300 AD</span>
+<div class="marker-left" style="top:13%;"></div>
+<span style="top:13%;">~250 – 538 г.</span>
 </div>
 <div class="dual-marker">
-<span style="top:21.5%;">~800–100 BC</span>
+<div class="marker-left" style="top:19.5%;"></div>
+<span style="top:19.5%;">~300 г. пр.н.е. – 300 г.</span>
 </div>
 <div class="dual-marker">
 <div class="marker-bc" style="top:27.75%;"></div>
@@ -452,69 +452,67 @@ body{color:var(--ink)}
 <span style="top:28.5%;">~</span>
 </div>
 <div class="dual-marker">
-<div class="marker-left" style="top:31.5%;"></div><span style="top:31.5%;">~5 хил. г.<br/>назад</span></div>
-<div class="dual-marker"><span style="top:44%;">~7,5 хил. г.<br/>назад</span></div>
-<div class="dual-marker"><span style="top:50.5%;">~9 хил. г.<br/>назад</span></div>
+<div class="marker-left" style="top:34.5%;"></div><span style="top:34.5%;">~5 хил. г.<br/>назад</span></div>
 <div class="dual-marker">
-<div class="marker-left" style="top:54.5%; width:44%;"></div><span style="top:58%;">~11,5 хил. г.<br/>назад</span></div>
-<div class="dual-marker"><span style="top:66.5%;">~14 хил. г.<br/>назад</span></div>
-<div class="dual-marker"><span style="top:78%;">~30 хил. г.<br/>назад</span></div>
+<div class="marker-left" style="top:51.5%;"></div><span style="top:51.5%;">~16 хил. г.<br/>назад</span></div>
 <div class="dual-marker">
-<div class="marker-left" style="top:96.5%;"></div><span style="top:96.5%;">~60–70 хил. г.<br/>назад</span></div>
-<div class="dual-marker"><span style="top:88%;">~50–60 хил. г.<br/>назад</span></div>
-<div class="dual-shared band-deep" style="top:88.00%;">
+<div class="marker-left" style="top:69.5%;"></div><span style="top:69.5%;">~50–60 хил. г.<br/>назад</span></div>
+<div class="dual-marker">
+<div class="marker-left" style="top:82.5%;"></div><span style="top:82.5%;">~60–70 хил. г.<br/>назад</span></div>
+<div class="dual-shared band-deep" style="top:69.50%;">
 <div class="band-label"><strong>Неандерталска примес</strong>
 <span>~50 000–60 000 г. назад · Левант / Югозападна Азия · приблизително 1–2% от генома</span><span class="band-epoch">Прозорец на примеса: ~50 000–60 000 г. назад</span>
 </div>
 <div class="dual-shared-gap"></div>
 <div class="deep-note">Сигнал, споделен от почти всички с произход извън Африка, а не анализ, специфичен за този геном. Не е измерен при Ай.</div>
 </div>
+<div class="dual-shared band-deep2" style="top:82.50%;">
+<div class="band-label"><strong>Денисовански сигнал</strong>
+<span>~60 000–70 000 г. назад · Следа, доста под 1% от генома, открита в източноазиатските популации · дълбок произход, тук не е датиран</span><span class="band-epoch">Дълбок произход · не е измерен при Ай</span>
+</div>
+<div class="dual-shared-gap"></div>
+<div class="deep-note">Очаква се като малка споделена следа в източноазиатските популации. Нищо в резултатите на Ай не я измерва и не я изключва.</div>
+</div>
 <div class="dual-col dual-col--p" style="--hg-w:15px;">
 <div class="dual-rail">
-<div class="strata-zone strata-zone--modern" style="top:0.00%;height:15.00%;" title="Източноазиатски съвременен континуум · Континуумът оформен: ~300 г. пр.н.е. – днес"></div>
-<div class="strata-zone strata-zone--eastasia" style="top:15.00%;height:5.00%;" title="Яйойски континентален пласт · Корея Чанхан · Период Яйой: ~300 г. пр.н.е. – 300 г."></div>
-<div class="strata-zone strata-zone--jomon" style="top:20.00%;height:7.75%;" title="Ловци-събирачи Джомон · Период Джомон: ~16 000–2300 г. назад"></div>
+<div class="strata-zone strata-zone--modern" style="top:0.00%;height:13.00%;" title="Източноазиатски съвременен континуум · Континуумът оформен: ~300 г. пр.н.е. – днес"></div>
+<div class="strata-zone strata-zone--kofun" style="top:11.00%;height:4.00%;" title="Кофунски континентален пласт · Корея Чанхан · Период Кофун: ~250–538 г."></div>
+<div class="strata-zone strata-zone--yayoi" style="top:15.00%;height:8.00%;" title="Яйойски континентален пласт · Корея Чанхан · Период Яйой: ~300 г. пр.н.е. – 300 г."></div>
+<div class="strata-zone strata-zone--jomon" style="top:23.00%;height:4.75%;" title="Ловци-събирачи Джомон · Период Джомон: ~16 000–2300 г. назад"></div>
 <div class="strata-zone strata-zone--jomon" style="top:29.25%;height:40.25%;" title="Ловци-събирачи Джомон · Период Джомон: ~16 000–2300 г. назад"></div>
-<div class="strata-zone strata-zone--deep" style="top:69.50%;height:19.00%;" title="Неандерталска примес · ~50 000–60 000 г. назад"></div>
-<div class="strata-zone strata-zone--deep2" style="top:88.50%;height:9.00%;" title="Денисовански сигнал · дълбок произход, не е измерен"></div>
+<div class="strata-zone strata-zone--deep" style="top:69.50%;height:13.00%;" title="Неандерталска примес · ~50 000–60 000 г. назад"></div>
+<div class="strata-zone strata-zone--deep2" style="top:82.50%;height:14.00%;" title="Денисовански сигнал · дълбок произход, не е измерен"></div>
 </div>
-<div class="strata-tick" style="top:31.50%; left:auto; right:-4px; z-index:11;" title="China YR LN · само сравнителна референция"></div>
-<div class="dual-card band-modern" style="top:5.50%; right:100%; width:70%;">
+<div class="strata-tick" style="top:34.50%; left:auto; right:-4px; z-index:11;" title="China YR LN · само сравнителна референция"></div>
+<div class="dual-card band-modern" style="top:5.50%; right:80%; width:70%;">
 <div class="band-label"><strong>Японци · Съвременна котва</strong>
 <span>Най-близка съвременна популация · японци, после корейци · G25 = генетично разстояние</span><span class="band-epoch">Оформен: ~300 г. пр.н.е. – днес</span>
 </div>
-<div class="band-distance">G25: 0.025 / 0.028 (симулирано)</div>
+<div class="band-distance">G25: 0.025 / 0.028 (сим.)</div>
 </div>
 <div class="dual-card band-modern" style="top:12.50%; right:100%; width:70%;">
 <div class="band-label"><strong>Хоншу, епоха Кофун</strong>
-<span>Ера на могилите · източноазиатски пристигания върху Джомон и Яйой</span><span class="band-epoch">Кофун: ~250–538 г.</span>
+<span>Ера на могилите · източноазиатски пристигания <br/>върху Джомон и Яйой</span><span class="band-epoch">Кофун: ~250–538 г.</span>
 </div>
-<div class="band-distance">G25: 0.022 Kofun.SG (симулирано)</div>
+<div class="band-distance">G25: 0.022 Kofun.SG (сим.)</div>
 </div>
-<div class="dual-card band-eastasia" style="top:19.50%; right:120%; width:70%;">
+<div class="dual-card band-yayoi" style="top:20.00%; right:120%; width:70%;">
 <div class="band-label"><strong>Яйойски пласт · СЗ Кюшу</strong>
-<span>~2300 г. назад · континентални оризопроизводители · измерени чрез двама индивиди от СЗ Кюшу, с Чанхан като заместител</span><span class="band-epoch">Яйой: ~300 г. пр.н.е. – 300 г.</span>
+<span>~2300 г. назад · континентални оризопроизводители, достигнали архипелага · измерени чрез двама яйойски индивиди от СЗ Кюшу</span><span class="band-epoch">Яйой: ~300 г. пр.н.е. – 300 г.</span>
 </div>
-<div class="band-distance">G25: 0.063 Shomura / 0.090 Neshiko11 (симулирано)</div>
+<div class="band-distance">G25: 0.063 Shomura / 0.090 Neshiko11 (сим.)</div>
 </div>
-<div class="dual-card band-comparative" style="top:31.50%; right:100%; width:70%;">
+<div class="dual-card band-comparative" style="top:34.50%; right:100%; width:70%;">
 <div class="band-label"><strong>Китай · Късен неолит, Жълта река</strong>
-<span>Ориентир на източноазиатската карта · осем индивида от Луншан · не е родов източник</span><span class="band-epoch">Късен неолит: ~4500 г. назад</span>
+<span>Ориентир на източноазиатската карта · осем индивида от Луншан</span><span class="band-epoch">Късен неолит: ~4500 г. назад</span>
 </div>
-<div class="band-distance">G25: 0.055 China_YR_LN (симулирано)</div>
+<div class="band-distance">G25: 0.055 China_YR_LN (сим.)</div>
 </div>
-<div class="dual-card band-jomon" style="top:54.50%; right:120%; width:70%;">
+<div class="dual-card band-jomon" style="top:51.50%; right:120%; width:70%;">
 <div class="band-label"><strong>Ловци-събирачи Джомон</strong>
 <span>Най-ранната известна популация на архипелага · дълбокият субстрат на японския произход</span><span class="band-epoch">Джомон: ~16 000–2300 г. назад</span>
 </div>
-<div class="band-distance">G25: 0.167–0.173, седем проби от периода Джомон (симулирано)</div>
-</div>
-<div class="dual-card band-deep2" style="top:96.50%; right:100%; width:70%;">
-<div class="band-label"><strong>Денисовански сигнал</strong>
-<span>Следа, доста под 1% от генома, открита в източноазиатските популации · дълбок произход, тук не е датиран</span><span class="band-epoch">Дълбок произход · не е измерен при Ай</span>
-</div>
-<div class="band-distance">Не е измерен</div>
-<div class="deep-note">Очаква се като малка споделена следа в източноазиатските популации. Нищо в резултатите на Ай не я измерва и не я изключва.</div>
+<div class="band-distance">G25: 0.167–0.173 (сим.)</div>
 </div>
 </div> <!-- end dual-col -->
 </div> <!-- end dual-field -->
