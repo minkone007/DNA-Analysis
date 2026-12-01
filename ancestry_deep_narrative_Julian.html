@@ -111,6 +111,8 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .dual-shared .note{font-size:.7rem;color:var(--ink-light);font-style:italic;line-height:1.4;max-width:420px;margin:.2rem auto 0}
 .summary-images-container{display:flex;flex-direction:column;align-items:flex-start;gap:2.35rem 1.5rem;position:absolute;top:46%;left:-8.25rem;transform:translate(-50%,-50%);width:max-content;z-index:5}
 .summary-images-container--m{left:auto;right:-8.25rem;transform:translate(50%,-50%);row-gap:12.5rem}
+.summary-images-container--m::before{content:'';position:absolute;left:70px;top:6px;bottom:0;width:1px;background:var(--era-line);transform:translateX(-50%);z-index:0;pointer-events:none}
+.summary-images-container--m>*{position:relative;z-index:1}
 .summary-image{display:flex;flex-direction:column;align-items:center;width:140px}
 .summary-image img{width:130px;height:130px;object-fit:contain;background:#f5f0e6;display:block}
 .summary-image-text{margin-top:.55rem;font-weight:600;text-align:center;font-size:.78rem;line-height:1.25;background:var(--parchment)}
@@ -204,24 +206,31 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
             <div class="summary-image"><img src="images/whg.webp" alt="WHG" width="130" height="130" loading="lazy"><span class="summary-image-text">WHG<br>ANCESTRY</span></div>
             <div class="summary-image"><img src="images/neanderthal.webp" alt="Neanderthal" width="130" height="130" loading="lazy"><span class="summary-image-text">NEANDERTHAL<br>ANCESTRY</span></div>
           </div>
-          
+                  
           <div class="summary-images-container summary-images-container--m">
             <span class="era-dot era-dot--special"></span>
-            <div class="summary-image"><img src="images/yayoi.webp" alt="Yayoi" width="130" height="130" loading="lazy" decoding="async">
+          
+            <div class="summary-image">
+              <img src="images/yayoi.webp" alt="Yayoi" width="130" height="130" loading="lazy">
               <span class="summary-image-text">YAYOI<br>ANCESTRY</span>
             </div>
-            <div class="summary-image"><img src="images/henan.webp" alt="Han Henan" width="130" height="130" loading="lazy" decoding="async">
+          
+            <div class="summary-image">
+              <img src="images/henan.webp" alt="Han Henan" width="130" height="130" loading="lazy">
               <span class="summary-image-text">HAN HENAN<br>REFERENCE</span>
             </div>
-            <div class="summary-image"><img src="images/jomon.webp" alt="Jomon" width="130" height="130" loading="lazy" decoding="async">
+          
+            <div class="summary-image">
+              <img src="images/jomon.webp" alt="Jomon" width="130" height="130" loading="lazy">
               <span class="summary-image-text">JOMON<br>ANCESTRY</span>
             </div>
-            <div class="summary-image"><img src="images/denisovan.webp" alt="Denisovan" width="130" height="130" loading="lazy" decoding="async">
+          
+            <div class="summary-image">
+              <img src="images/denisovan.webp" alt="Denisovan" width="130" height="130" loading="lazy">
               <span class="summary-image-text">DENISOVAN<br>ANCESTRY</span>
             </div>
           </div>
-          
-        
+   
 
           <div class="dual-marker">
             <span style="top:0%;">TIME<br>↓</span>
