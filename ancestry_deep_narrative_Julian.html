@@ -12,6 +12,14 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .lang-bar{position:fixed;top:1rem;right:1.2rem;z-index:200;display:flex;gap:.4rem}
 .lang-btn{font-family:'Inter',sans-serif;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-decoration:none;padding:.3rem .7rem;border-radius:3px;background:rgba(28,22,16,.85);color:var(--ink-light);border:1px solid #3a3020}
 .lang-btn--active{color:var(--gold);border-color:var(--gold);pointer-events:none}
+.nav-sidebar{position:fixed;left:0;top:0;bottom:0;width:200px;background:var(--ink);padding:2rem 1rem;overflow-y:auto;z-index:100}
+.nav-sidebar h4{font-family:'Inter',sans-serif;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem;padding-bottom:.6rem;border-bottom:1px solid #3a3020}
+.nav-link{display:block;font-family:'Inter',sans-serif;font-size:.73rem;color:var(--ink-light);text-decoration:none;padding:.3rem .4rem;border-radius:3px;margin-bottom:.1rem;line-height:1.4;transition:color .15s,background .15s}
+.nav-link:hover{color:var(--gold-light);background:rgba(255,255,255,.05)}
+.nav-divider{border:none;border-top:1px solid #2a2218;margin:.8rem 0}
+.main-content{margin-left:200px}
+@media print{.nav-sidebar,.lang-bar{display:none}.main-content{margin-left:0}}
+@media(max-width:900px){.nav-sidebar{display:none}.main-content{margin-left:0}}
 .cover{background:var(--ink);color:var(--parchment);padding:6rem 4rem 5rem}
 .cover-eyebrow{font-family:'Inter',sans-serif;font-size:.7rem;font-weight:500;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
 .cover h1{font-size:3.5rem;font-weight:400;letter-spacing:-.02em;line-height:1.1;margin-bottom:.5rem}
@@ -107,7 +115,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .summary-image img{width:130px;height:130px;object-fit:contain;background:#f5f0e6;display:block}
 .summary-image-text{margin-top:.55rem;font-weight:600;text-align:center;font-size:.78rem;line-height:1.25;background:var(--parchment)}
 .summary-image--portrait{width:180px;margin-top:1.5rem}
-.summary-image--portrait img{width:160px;height:180px}
+.summary-image--portrait img{width:160px;height:180px;z-index: 1}
 @media(max-width:1300px){.summary-images-container{display:none!important}}
 @media(max-width:900px){.era-block{padding:2rem 1.5rem;flex-direction:column;--ext:.9rem}.era-marker{width:100%;flex-direction:row;padding-top:0}.era-marker::before{display:none}.era-content{padding-left:0}}
 @media(max-width:700px){.cover{padding:4rem 1.2rem 3rem}.dual-field{height:auto}.dual-marker,.dual-rail{display:none}.dual-col{position:static;width:100%}.dual-card,.dual-shared{position:static;transform:none;width:100%;margin:0 0 1rem}}
@@ -120,6 +128,26 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
   <a href="ancestry_deep_narrative_Julian_bg.html" class="lang-btn">БГ</a>
   <a href="ancestry_deep_narrative_Julian_ja.html" class="lang-btn">日本語</a>
 </div>
+
+<nav class="nav-sidebar" aria-label="Report sections">
+  <h4>The Dig</h4>
+  <a href="#s_summary" class="nav-link">Executive Summary</a>
+  <a href="#s_surface" class="nav-link">Layer 0 — The Surface</a>
+  <a href="#s_modern" class="nav-link">Layer 1 — Living Populations</a>
+  <a href="#s_paternal" class="nav-link">Layer 2 — Medieval Balkans</a>
+  <a href="#s_maternal" class="nav-link">Layer 3 — Kofun and Yayoi</a>
+  <a href="#s_bronze" class="nav-link">Layer 4 — Bronze Age</a>
+  <a href="#s_neolithic" class="nav-link">Layer 5 — Neolithic</a>
+  <a href="#s_jomon" class="nav-link">Layer 6 — Jomon</a>
+  <a href="#s_archaic" class="nav-link">Layer 7 — Archaic</a>
+  <hr class="nav-divider">
+  <a href="#s_findings" class="nav-link">Notable Findings</a>
+  <a href="#s_snps" class="nav-link">Ancestry SNPs</a>
+  <a href="#s_synthesis" class="nav-link">The Full Picture</a>
+  <a href="#s_methods" class="nav-link">Appendix: Methods and Data</a>
+</nav>
+
+<div class="main-content">
 
 <div class="cover">
   <p class="cover-eyebrow">Deep Ancestry Report</p>
@@ -326,6 +354,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
           <h3 class="table-heading">G25 Distance, Modern Groups (sim.)</h3>
           <table class="dist-table" style="margin:0">
             <tr><td>Nogai (Dobruja)</td><td><div class="dist-bar-bg"><div class="dist-bar-fill dist-bar-fill--steppe" style="width:14%"></div></div></td><td class="dist-val">0.069</td></tr>
+            <tr><td>Uygur</td><td><div class="dist-bar-bg"><div class="dist-bar-fill dist-bar-fill--steppe" style="width:15%"></div></div></td><td class="dist-val">0.074</td></tr>
             <tr><td>Mongol</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:47%"></div></div></td><td class="dist-val">0.235</td></tr>
             <tr><td>Bulgarian</td><td><div class="dist-bar-bg"><div class="dist-bar-fill dist-bar-fill--gold" style="width:59%"></div></div></td><td class="dist-val">0.294</td></tr>
             <tr><td>Japanese</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:63%"></div></div></td><td class="dist-val">0.313</td></tr>
@@ -333,11 +362,12 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
           </table>
         </div>
       </div>
-      <p>The bars tell the story at a glance. One group sits close, a midpoint people between West and East, and then everything else clusters far out at almost the same distance. Bulgarian and Japanese are nearly level because Julian sits halfway between them. The table below repeats the check with the finest dimensions removed.</p>
+      <p>The bars tell the story at a glance. Two groups sit close, both midpoint peoples between West and East, and then everything else clusters far out at almost the same distance. Bulgarian and Japanese are nearly level because Julian sits halfway between them. The table below repeats the check with the finest dimensions removed.</p>
       <table class="dist-table">
         <thead><tr><th>Modern group</th><th>All 25 dimensions</th><th>Without the last</th><th>First 10 only</th></tr></thead>
         <tbody>
           <tr><td>Nogai (Dobruja)</td><td class="dist-val">0.069</td><td class="dist-val">0.069</td><td class="dist-val">0.063</td></tr>
+          <tr><td>Uygur</td><td class="dist-val">0.074</td><td class="dist-val">0.073</td><td class="dist-val">0.066</td></tr>
           <tr><td>Mongol</td><td class="dist-val">0.235</td><td class="dist-val">0.234</td><td class="dist-val">0.231</td></tr>
           <tr><td>Bulgarian</td><td class="dist-val">0.294</td><td class="dist-val">0.294</td><td class="dist-val">0.293</td></tr>
           <tr><td>Japanese</td><td class="dist-val">0.313</td><td class="dist-val">0.312</td><td class="dist-val">0.301</td></tr>
@@ -376,9 +406,8 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
           <tr><td>Hungary Late Avar Elite</td><td class="dist-val">0.301</td><td class="dist-val">0.089</td><td class="dist-val">0.092</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:18%"></div></div></td></tr>
         </tbody>
       </table>
-      <p>Julian keeps the same order as his father: Avar mountains, Mid Avar, then Macedonia and Bulgaria level. But the whole top of the list is squeezed into 0.278–0.292, a spread of 0.014, which is inside the few hundredths this method can resolve. The exact midpoint of his parents gives the same order (0.284, 0.290, 0.297, 0.298), so it is inherited from the father’s half and is not a new signal about Julian.</p>
+      <p>Julian keeps the same order as his father: Avar mountains, Mid Avar, then Macedonia (0.291) and Bulgaria (0.292), now almost tied where his father has them 0.004 apart. But the whole top of the list is squeezed into 0.278–0.292, a spread of 0.014, which is inside the few hundredths this method can resolve. The exact midpoint of his parents gives the same order (0.284, 0.290, 0.297, 0.298), so it is inherited from the father’s half and is not a new signal about Julian.</p>
       <p>The last row shows the opposite effect. The ruling-class Avar burials carried heavy East Asian-related ancestry. They sit far from his father (0.301), which is why his father’s report found no elite signal. They sit close to Julian (0.089), and again close to the exact midpoint (0.092). That is his East Asian half pulling him toward them, and not an Avar link. The same effect puts the East Asian-admixed medieval Bulgarian outlier at 0.233, much nearer than the typical medieval group is to his father.</p>
-      <p>These are all bunched between 0.29 and 0.37 for the same reason as before: each sits roughly the same distance from the midpoint of his parents. They show the order of the references, not how much of each Julian carries. The one trace readable directly is the HERC2 blue-eye variant, one copy, a very old European hunter-gatherer variant (see the SNP layer).</p>
       <div class="plain-box"><span class="plain-label">In Plain Terms</span>
         The paternal tree is a crossroads of farmers, herders and the older peoples of the Balkans, mixed with Slavic-speaking newcomers. <span class="take"><strong>Takeaway:</strong> The paternal stream is his father’s Eastern Balkan story; Julian’s own distances cannot split it into parts.</span></div>
     </div>
@@ -410,7 +439,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
           <tr><td>Japan Jomon.SG</td><td>Jomon hunter-gatherer</td><td class="dist-val">~0.172</td><td class="dist-val">0.253</td><td class="dist-val">0.242</td><td><div class="dist-bar-bg"><div class="dist-bar-fill" style="width:51%"></div></div></td></tr>
         </tbody>
       </table>
-      <p>The Yayoi rows confirm the pattern. Read the Julian column from the top: Korea Changhang is nearest (0.218), then the Jomon-like Neshiko individuals and Jomon.SG tie (0.253), then Neshiko11 (0.270), Nagabaka historic (0.283), Shomura (0.287) and, farthest, Kofun (0.310). That is almost the mirror image of his mother’s order, where Kofun is nearest and the Jomon-like samples are farthest. The last column shows why. The exact midpoint of his parents produces Julian’s order exactly, with every distance about 0.011–0.013 smaller. So the order comes from where the references sit on the map, not from a Jomon or Yayoi signal in Julian: Changhang and the Jomon-like samples lie nearer the center, and a halfway genome lands nearest the center. His mother’s own order is the one to trust for the layers, and Julian carries a random half of it.</p>
+      <p>The Yayoi rows confirm the pattern. The table is ordered by his mother’s distances, so read the Julian column by size: Korea Changhang is nearest (0.218), then the Jomon-like Neshiko individuals and Jomon.SG tie (0.253), then Neshiko11 (0.270), Nagabaka historic (0.283), Shomura (0.287) and, farthest, Kofun (0.310). That is almost the mirror image of his mother’s order, where Kofun is nearest and the Jomon-like samples are farthest. The last column shows why. The exact midpoint of his parents produces Julian’s order exactly, with every distance about 0.011–0.013 smaller. So the order comes from where the references sit on the map, not from a Jomon or Yayoi signal in Julian: Changhang and the Jomon-like samples lie nearer the center, and a halfway genome lands nearest the center. His mother’s own order is the one to trust for the layers, and Julian carries a random half of it.</p>
       <table class="dist-table">
         <thead><tr><th>Landmark</th><th>Period</th><th>Ai</th><th>Julian</th></tr></thead>
         <tbody><tr><td>China Yellow River Late Neolithic</td><td>Landmark only, not a source</td><td class="dist-val">0.055</td><td class="dist-val">0.321</td></tr></tbody>
@@ -639,5 +668,6 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
   </div>
 </div>
 
+</div>
 </body>
 </html>
