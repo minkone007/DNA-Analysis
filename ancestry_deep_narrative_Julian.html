@@ -105,7 +105,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .badge--archaic{background:rgba(138,42,26,.08);color:var(--cinnabar);border:1px solid rgba(138,42,26,.2)}
 .disclaimer{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--ink-muted);background:var(--parchment-dark);padding:1rem 1.4rem;margin:0;line-height:1.6;border-top:1px solid var(--era-line)}
 /* GENETIC STRATIGRAPHY — DUAL LINEAGE */
-.genetic-stratigraphy{margin:3.5rem 0 4.5rem;padding:2.5rem 0 3rem;background:transparent;border:none}
+.genetic-stratigraphy{margin:3.5rem 0 0rem;padding:2.5rem 0 0rem;background:transparent;border:none}
 /* INTRO */
 .strat-intro{max-width:720px;margin:0 auto 2.5rem;text-align:center}
 .strat-kicker{display:block;font-family:'Inter',sans-serif;font-size:.68rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.35rem}
@@ -125,7 +125,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 /* TIMELINE MARKERS */
 .dual-marker{position:absolute;inset:0;z-index:15;pointer-events:none}
 .marker-left{position:absolute;right:calc(50% + var(--axis-half));width:200px;border-top:1px dotted var(--era-line)}
-.marker-right{position:absolute;left:calc(50% + var(--axis-half));width:200px;border-top:1px dotted var(--era-line)}
+.marker-right{position:absolute;left:calc(50% + var(--axis-half));width:100px;border-top:1px dotted var(--era-line)}
 .marker-bc{position:absolute;right:calc(46% + var(--axis-half));width:60px;z-index: 5;border-top:1px dotted var(--era-line)}
 .dual-marker > span{position:absolute;left:50%;transform:translate(-50%,-50%);width:100px;text-align:center;font-family:'Inter',sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.05em;color:var(--ink-muted);white-space:nowrap;z-index:2;background:rgba(245,239,228,.95);padding:0 .35rem;box-sizing:border-box}
 /* LINEAGE COLUMNS */
@@ -195,7 +195,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .band-deep2::before{content:"";position:absolute;inset:0;background:rgba(245,239,228,.82);z-index:-1}
 /* SHARED / BOTH-LINEAGES BAND */
 .dual-shared{position:absolute;left:0;right:0;transform:translateY(-50%);z-index:1;display:grid;grid-template-columns:1fr calc(var(--axis-half) * 2 + 50px) 1fr;align-items:center;min-height:70px;padding:.45rem .7rem;border-left:4px solid var(--ink);border-radius:2px}
-.dual-shared-d{position: absolute;left: 0;right: 0;width: 35%;transform: translateY(-50%);z-index: 1;display: grid;grid-template-columns: 1fr;align-items: center;min-height: 70px;padding: .45rem .7rem;border-left: none;border-right: 4px solid var(--ink);border-radius: 2px;}
+.dual-shared-d{position: absolute;left: 30rem;right: 0;width: 41%;transform: translateY(-50%);z-index: 1;display: grid;grid-template-columns: 1fr;align-items: center;min-height: 70px;padding: .45rem .7rem;border-left: none;border-right: 4px solid var(--ink);border-radius: 2px;}
 .dual-shared .deep-note{flex-basis:auto}
 /* MOBILE */
 @media (max-width: 700px){
@@ -434,14 +434,14 @@ body{color:var(--ink)}
     <div class="dual-marker" aria-hidden="true">
       <span style="top:0%;">TIME<br>↓</span>
       <div class="marker-left" style="top:5.5%;"></div>
-      <div class="marker-right" style="top:7.5%;"></div>
+      <div class="marker-right" style="top:5.5%;"></div>
       <span style="top:5.5%;">TODAY</span>
       <div class="marker-left" style="top:12.75%;"></div>
       <div class="marker-right" style="top:13%;"></div>
       <span style="top:12.75%;">~250–900 AD</span>
-      <div class="marker-right" style="top:19.5%;"></div>
+      <div class="marker-right" style="top: 19%;"></div>
       <span style="top:19%;">~300 BC–300 AD</span>
-      <div class="marker-left" style="top:21.5%;"></div>
+      <div class="marker-left" style="top: 22.5%;"></div>
       <div class="marker-left" style="top:15.5%;"></div>
       <span style="top:22.5%;">~800–100 BC</span>
       <div class="marker-bc" style="top:28%;"></div>
@@ -461,6 +461,7 @@ body{color:var(--ink)}
       <span style="top:66%;">~14k ya</span>
       <span style="top:69.5%;">~50–60k ya</span>
       <span style="top:82.5%;">~60–70k ya</span>
+      <div class="marker-right" style="top:82.5%;"></div>
     </div>
 
     <div class="dual-shared band-deep" style="top:74.50%;">
@@ -580,7 +581,7 @@ body{color:var(--ink)}
     <div class="strata-zone strata-zone--denisovan" style="top:82.5%;height:14%;"></div>
    </div>
    <div class="strata-tick" style="top:38%;" title="China YR LN · comparative reference only"></div>
-    <div class="dual-card band-modern" style="top:7.5%;">
+    <div class="dual-card band-modern" style="top:5%;">
     <div class="band-label">
      <strong>Japanese · Maternal Reference</strong>
      <span>His mother’s closest modern match is Japanese, then Korean · for Julian, Japanese and Bulgarian are almost tied</span>
