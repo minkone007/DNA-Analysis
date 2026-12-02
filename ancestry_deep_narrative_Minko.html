@@ -1485,7 +1485,83 @@ body{color:var(--ink)}
 </div>
 </div>
 </div>
+<!-- METHODS -->
+<div class="era-block pn-s_methods" id="s_methods" style="border-bottom:none">
+  <div class="era-marker">
+    <span class="era-dot"></span>
+    <span class="era-label">Appendix<br>Methods<br>and Data</span>
+  </div>
+  <div class="era-content">
+    <div class="story-panel">
+      <h2>How the measurements were made</h2>
+      <p>Everything above rests on a few data files and simple checks, listed here with what is still missing.</p>
+    </div>
+    <div class="curious">
+      <p class="curious-label">Appendix</p>
+      <table class="dist-table">
+        <thead>
+          <tr><th>Data</th><th>What it is</th><th>How far to trust it</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Raw DNA file</td>
+            <td>MyHeritage low-pass whole-genome file, build 37, forward strand. It has no Y-chromosome or mitochondrial calls.</td>
+            <td>Direct readings, used for the SNP table and the Neanderthal catalogue check. That check covers only 1,070 of 88,625 catalogue positions.</td>
+          </tr>
+          <tr>
+            <td>Minko’s coordinate</td>
+            <td>A Global25-style coordinate simulated from GEDmatch calculator results (Eurogenes K36, Dodecad V3, puntDNAL K15, EUtest K15, Ancient Eurasia K6) and MyHeritage ethnicity estimates, through a custom mapping script.</td>
+            <td>Approximate. It is not projected from his raw file, and the calculators are transformations of the same data, not independent tests. Every distance and percentage is a model-based estimate with a margin of a few points.</td>
+          </tr>
+          <tr>
+            <td>Reference sheets</td>
+            <td>Vahaduo Global25 modern and ancient scaled averages.</td>
+            <td>The reference frame for all distances. Lower distance means genetically closer; distances are not percentages of ancestry.</td>
+          </tr>
+          <tr>
+            <td>Mixing models</td>
+            <td>Best-fit combinations of reference populations for the steppe, farmer and hunter-gatherer shares and for the medieval stratum.</td>
+            <td>Never unique: other recipes fit almost as well, so the shares are estimates that point the same way as the distances.</td>
+          </tr>
+          <tr>
+            <td>Calculator and company estimates</td>
+            <td>MyHeritage and GEDmatch percentages, quoted as reported.</td>
+            <td>Each company invents its own cluster names, so the labels are reference tags, not a family tree.</td>
+          </tr>
+          <tr>
+            <td>Neanderthal catalogue</td>
+            <td>The Neanderthal candidate-variant catalogue of Vespasiani et al. (2022), 88,625 entries, matched to the raw file by position and allele.</td>
+            <td>Catalogue-match counts only. Matching alleles are not an amount of ancestry, and some are older shared variation.</td>
+          </tr>
+          <tr>
+            <td>Family genotypes</td>
+            <td>Julian’s and his mother’s raw files, compared at the three chromosome 16 positions near MMP15.</td>
+            <td>Direct readings. They show consistency with transmission, not that the three variants sit on one chromosome.</td>
+          </tr>
+        </tbody>
+      </table>
 
+      <!--
+      NOT STATED ON THE PAGE, ADD ONLY IF TRUE:
+      - the weights of the consensus coordinate (Julian's page gives 0.35 K15 + 0.30 K13 + 0.25 HW + 0.10 K36 for his own)
+      - whether distances were re-run with all 25 dimensions, without the last, and with the first 10
+      - the tool and settings used for the mixing models
+      - whether the MyHeritage estimate was re-run or taken from an earlier report
+      -->
+
+      <p>The MyHeritage and GEDmatch percentages are quoted from each company’s own report and were not re-run here. What would settle the open questions: a genuine Global25 coordinate projected from the raw file, formal admixture models against published sources, and phased or family-based haplotype data to show whether the three MMP15 variants lie together on one chromosome.</p>
+
+      <h3 class="sub-heading">References</h3>
+      <p>Haak W, et al. (2015). Massive migration from the steppe was a source for Indo-European languages in Europe. <em>Nature</em> 522: 207–211.</p>
+      <p>Vespasiani DM, et al. (2022). Denisovan introgression has shaped the immune system of present-day Papuans. <em>PLOS Genetics</em> 18(12): e1010470. Source of the Neanderthal (S3) catalogue.</p>
+      <p>Olalde I, et al. (2023). Ancient DNA from the Balkans and Roman-era population change. Source of the Slavic-related and Anatolian influx estimates; check the exact citation before publishing.</p>
+      <p>Gretzinger J, et al. (2025). The genetic origin of the Slavs. <em>Nature</em>. Source of the Eastern European origin of Slavic ancestry; check the exact citation before publishing.</p>
+      <!--
+      Also named in the page's opening note but not yet cited in full: Olalde et al. 2019, Antonio et al. 2019, Gnecchi-Ruscone et al. 2022 (Avars). Add their full citations from your sources.
+      -->
+    </div>
+  </div>
+</div>
 
 </div>
 </body>
