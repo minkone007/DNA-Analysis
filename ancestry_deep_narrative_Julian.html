@@ -195,6 +195,7 @@ body{background:var(--parchment);color:var(--ink);font-family:'EB Garamond',Geor
 .band-deep2::before{content:"";position:absolute;inset:0;background:rgba(245,239,228,.82);z-index:-1}
 /* SHARED / BOTH-LINEAGES BAND */
 .dual-shared{position:absolute;left:0;right:0;transform:translateY(-50%);z-index:1;display:grid;grid-template-columns:1fr calc(var(--axis-half) * 2 + 50px) 1fr;align-items:center;min-height:70px;padding:.45rem .7rem;border-left:4px solid var(--ink);border-radius:2px}
+.dual-shared-d{position: absolute;left: 0;right: 0;width: 35%;transform: translateY(-50%);z-index: 1;display: grid;grid-template-columns: 1fr;align-items: center;min-height: 70px;padding: .45rem .7rem;border-left: none;border-right: 4px solid var(--ink);border-radius: 2px;}
 .dual-shared .deep-note{flex-basis:auto}
 /* MOBILE */
 @media (max-width: 700px){
@@ -462,7 +463,7 @@ body{color:var(--ink)}
       <span style="top:82.5%;">~60–70k ya</span>
     </div>
 
-    <div class="dual-shared band-deep" style="top:69.50%;">
+    <div class="dual-shared band-deep" style="top:74.50%;">
       <div class="band-label">
         <strong>Neanderthal Admixture</strong>
         <span>~50,000–60,000 ya · Levant / Southwest Asia · from both parents · roughly 1–2% of the genome</span>
@@ -471,7 +472,7 @@ body{color:var(--ink)}
       <div class="dual-shared-gap"></div>
       <div class="deep-note">Shared by nearly everyone with ancestry from outside Africa, not an analysis specific to this genome. A catalog check found 183 matching positions, which are not an amount.</div>
     </div>
-    <div class="dual-shared band-deep2" style="top:82.50%;">
+    <div class="dual-shared-d band-deep2" style="top:82.50%;">
       <div class="band-label">
         <strong>Denisovan-related Signal</strong>
         <span>A trace, well under 1%, expected in East Asian populations · deep ancestry, not dated here</span>
