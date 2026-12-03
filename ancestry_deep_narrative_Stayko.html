@@ -323,7 +323,9 @@ body{color:var(--ink)}
 .pn-s_bronze{--pc:var(--steppe)}
 .pn-s_neolithic{--pc:var(--sea)}
 .pn-s_mesolithic{--pc:var(--ink-light)}
-.pn-s_archaic{--pc:var(--accent)}
+.pn-s_deep_roots{--pc:var(--accent)} 
+.pn-s_neanderthal{--pc:var(--accent)} 
+.pn-s_methods{--pc:var(--ink-mid)}
 .pn-s_surprises{--pc:var(--accent-light)}
 .pn-s_snps{--pc:var(--gold)}
 .pn-s_synthesis{--pc:var(--ink-mid)}
@@ -351,11 +353,13 @@ body{color:var(--ink)}
   <a href="#s_bronze" class="nav-link">Layer 3 — Bronze Age</a>
   <a href="#s_neolithic" class="nav-link">Layer 4 — Neolithic</a>
   <a href="#s_mesolithic" class="nav-link">Layer 5 — Mesolithic</a>
-  <a href="#s_archaic" class="nav-link">Layer 6 — Archaic</a>
+  <a href="#s_deep_roots" class="nav-link">Layer 6 — Deep Roots</a>
+  <a href="#s_neanderthal" class="nav-link">Layer 7 — Archaic</a>
   <hr class="nav-divider">
   <a href="#s_surprises" class="nav-link">Notable Findings</a>
   <a href="#s_snps" class="nav-link">Ancestry SNPs</a>
   <a href="#s_synthesis" class="nav-link">The Full Picture</a>
+  <a href="#s_methods" class="nav-link">Methods and Data</a>
 </nav>
 
 <div class="main-content">
@@ -375,7 +379,7 @@ body{color:var(--ink)}
       <span class="cover-stat-label">Closest Balkan medieval match</span>
     </div>
     <div class="cover-stat">
-      <span class="cover-stat-val">7</span>
+      <span class="cover-stat-val">8</span>
       <span class="cover-stat-label">Layers of time</span>
     </div>
     <div class="cover-stat">
@@ -385,7 +389,7 @@ body{color:var(--ink)}
   </div>
 </div>
 
-<div class="disclaimer"><strong>Sources and methods:</strong> Single-gene results (the “Ancestry SNPs” layer) are read directly from Stayko’s MyHeritage raw DNA file (human reference build 37, forward strand). The file contains no Y-chromosome or mitochondrial calls, so paternal and maternal haplogroups cannot be read from it. Population and ancient-DNA comparisons use Vahaduo Global25 scaled averages. Stayko’s Global25-style coordinate is simulated from GEDmatch calculator results (Eurogenes K36, Dodecad V3, puntDNAL K15, EUtest K15, Ancient Eurasia K6) and MyHeritage ethnicity estimates through a custom mapping script, not projected directly from his raw file. Every distance and percentage is therefore a model-based estimate with a margin of a few points. Main references: Haak et al. 2015, Olalde et al. 2019, Antonio et al. 2019, Gnecchi-Ruscone et al. 2022 (Avars), Olalde et al. 2023 (Balkans), Gretzinger et al. 2025 (Slavs). Ancient-DNA models describe genetic similarity, not literal family-tree descent. Generated November 2026.</div>
+<div class="disclaimer"><strong>Sources and methods:</strong> Single-gene results (the “Ancestry SNPs” layer) are read directly from Stayko’s MyHeritage raw DNA file (human reference build 37, forward strand). The file contains no Y-chromosome or mitochondrial calls, so paternal and maternal haplogroups cannot be read from it. Population and ancient-DNA comparisons use Vahaduo Global25 scaled averages. Stayko’s Global25-style coordinate is simulated from GEDmatch calculator results (Eurogenes K36, Dodecad V3, puntDNAL K15, EUtest K15, Ancient Eurasia K6) and MyHeritage ethnicity estimates through a custom mapping script, not projected directly from his raw file. Every distance and percentage is therefore a model-based estimate with a margin of a few points. Main references: Haak et al. 2015, Olalde et al. 2019, Antonio et al. 2019, Gnecchi-Ruscone et al. 2022 (Avars), Vespasiani et al. 2022, Olalde et al. 2023 (Balkans), Gretzinger et al. 2025 (Slavs). Ancient-DNA models describe genetic similarity, not literal family-tree descent. Generated November 2026.</div>
 
 <!-- ══ EXECUTIVE SUMMARY ══ -->
 <div class="era-block pn-s_summary" id="s_summary">
@@ -403,7 +407,7 @@ body{color:var(--ink)}
   <h2>The View From Above</h2>
   <div class="story">
     <p>Stayko took a DNA test and got back a tidy list of percentages and country names. Beneath that list is a much older story. This report digs for it, down through the people who came before him, layer by layer, until it reaches hunters who lived fifty thousand years ago.</p>
-    <p>The map below shows the whole excavation at once, with the present at the surface and the deepest past at the bottom. After it come seven layers. Each opens with the short story, and the evidence sits underneath for anyone who wants to check the work.</p>
+    <p>The map below shows the whole excavation at once, with the present at the surface and the deepest past at the bottom. After it come eight layers. Each opens with the short story, and the evidence sits underneath for anyone who wants to check the work.</p>
   </div>
 </div>
 
@@ -594,7 +598,7 @@ body{color:var(--ink)}
    <div class="dual-shared-gap">
    </div>
    <div class="deep-note">
-    Shown for context. Neanderthal ancestry was not mapped in this genome; nearly everyone with ancestry from outside Africa carries about 1–2%.
+    Shown for context. Neanderthal ancestry was not measured in this genome (see Layer 7 for the catalogue check); nearly everyone with ancestry from outside Africa carries about 1–2%.
    </div>
   </div>
   <div class="dual-col dual-col--p" style="--hg-w:15px;">
@@ -776,7 +780,7 @@ body{color:var(--ink)}
 <div class="curious">
   <p class="curious-label">The Dig</p>
   <div class="curious-body">
-    <p class="descent-note">Seven layers follow, each deeper than the last. First, the whole excavation in one pass.</p>
+    <p class="descent-note">Eight layers follow, each deeper than the last. First, the whole excavation in one pass.</p>
     <p>Set against people alive today, Stayko’s DNA lands closest to <strong>Gagauz (0.016)</strong>, <strong>Bulgarians (0.017)</strong> and <strong>Romanians (0.020)</strong>, with Macedonians and Greeks from Macedonia right behind. That is a neighborhood, not a single country, and he sits in its southern half, with a gentle pull toward the Aegean. The MyHeritage labels (Greek and Albanian about 43%, Balkan about 42%) are two windows onto this same Southeast European gene pool, not separate ancestors.</p>
     <p>Among ancient Balkan skeletons, the nearest are from <strong>medieval Bulgaria (0.027)</strong> and <strong>medieval Macedonia (0.036)</strong>. Those are the centuries when Slavic-speaking newcomers mixed with the people already living in the Balkans. A 2023 ancient-DNA study estimated that Slavic-related ancestry makes up roughly 30–60% of present-day Balkan peoples, so a medieval Balkan profile is just what the history predicts.</p>
     <p>Under the medieval layer, the models read the genome as a blend of two big ingredients: <strong>steppe herders</strong> from north of the Black Sea (about 54%) and <strong>early farmers from Anatolia</strong> (about 46%). Hunter-gatherers from Mesolithic Europe show up on their own at only about 1%, though more of their ancestry rides inside the steppe share, which had already absorbed hunters before it reached the Balkans. These shares come from one model run on a simulated coordinate, so a few points either way is normal.</p>
@@ -824,7 +828,7 @@ body{color:var(--ink)}
     </div>
     <div class="plain-box">
       <span class="plain-label">Takeaway</span>
-      Eastern Balkan profile with a mild Aegean lean: roughly balanced steppe herders and early farmers, then Slavic-era mixing that produced a medieval Bulgarian-like population. Everything that follows — <mark>seven layers, fifty thousand years</mark> — is the evidence behind that sentence.
+      Eastern Balkan profile with a mild Aegean lean: roughly balanced steppe herders and early farmers, then Slavic-era mixing that produced a medieval Bulgarian-like population. Everything that follows — <mark>eight layers, fifty thousand years</mark> — is the evidence behind that sentence.
     </div>
 
   </div>
@@ -1202,10 +1206,10 @@ body{color:var(--ink)}
 
 
 <!-- ══ LAYER 6 ══ -->
-<div class="era-block pn-s_archaic" id="s_archaic">
+<div class="era-block pn-s_deep_roots" id="s_deep_roots">
   <div class="era-marker">
     <span class="era-dot era-dot--ancient"></span>
-    <span class="era-label">Layer 6<br>Archaic<br>50,000+ BP</span>
+    <span class="era-label">Layer 6<br>Deep Roots<br>50,000+ BP</span>
   </div>
   <div class="era-content">
 <div class="story-panel">
@@ -1221,7 +1225,7 @@ body{color:var(--ink)}
 <div class="curious">
   <p class="curious-label">The Dig</p>
   <div class="curious-body">
-    <h3 class="sub-heading" style="margin-top:.2rem">The Archaic Sediment: The Deep Ancestry Decomposition</h3>
+    <h3 class="sub-heading" style="margin-top:.2rem">The Deep Roots Sediment: The Deep Ancestry Decomposition</h3>
     <p class="descent-note">Even the hunter-gatherers were not a single people. Beneath them lie the older Stone Age populations that formed them, the deepest this excavation can reach.</p>
     <p>Model 4 compares Stayko’s coordinate with deeper reference populations:</p>
     <table class="dist-table">
@@ -1264,7 +1268,140 @@ body{color:var(--ink)}
 </div>
 </div>
 
+<!-- ══ LAYER 7 ══ -->
+<div class="era-block pn-s_neanderthal" id="s_neanderthal">
+  <div class="era-marker">
+    <span class="era-dot era-dot--ancient"></span>
+    <span class="era-label">Layer 7<br>Archaic<br>50,000+ BP</span>
+  </div>
+  <div class="era-content">
+    <div class="story-panel">
+      <h2>Stayko’s Neanderthal legacy</h2>
+      <div class="story">
+        <p>Tens of thousands of years ago, the ancestors of everyone living outside Africa met another kind of human, the Neanderthals, who had lived across Europe and western Asia for hundreds of thousands of years. The two groups had children together, and a small amount of that DNA survives in people today.</p>
+        <p>Stayko’s DNA shows 149 matches with a published collection of Neanderthal-associated variants, and a handful of places where several matches sit close together. Most of what he has in common with his brother Minko is ordinary family inheritance. What the data cannot do is say how much Neanderthal ancestry he carries.</p>
+        <p class="sure"><span class="meter m1"><i></i><i></i><i></i></span>Real matches and some interesting groupings; no percentage can be given</p>
+      </div>
+    </div>
 
+    <div class="curious">
+      <p class="curious-label">The Dig</p>
+      <div class="curious-body">
+
+        <h3 class="sub-heading" style="margin-top:.2rem">What We Compared</h3>
+        <p class="descent-note">Neanderthals did not vanish without a trace. Fragments of their DNA were carried into the modern human gene pool and are still passed down today.</p>
+        <p>Stayko’s raw DNA data was compared with a published catalogue of Neanderthal candidate variants (Vespasiani et al. 2022). The catalogue lists 88,625 entries. Stayko’s MyHeritage file covers only 1,070 of those positions, just over 1%, because the test reads a selected set of positions and not the whole genome.</p>
+        <table class="dist-table">
+          <thead><tr><th>Catalogue check</th><th>Count</th></tr></thead>
+          <tbody>
+            <tr><td>Catalogue positions</td><td class="dist-val">88,625</td></tr>
+            <tr><td>Positions covered by Stayko’s file</td><td class="dist-val">1,070</td></tr>
+            <tr><td>Positions absent from the file</td><td class="dist-val">87,555</td></tr>
+            <tr><td>Matching target alleles</td><td class="dist-val">149</td></tr>
+            <tr><td>&nbsp;&nbsp;of which homozygous</td><td class="dist-val">76</td></tr>
+            <tr><td>&nbsp;&nbsp;of which heterozygous</td><td class="dist-val">73</td></tr>
+            <tr><td>Covered positions without a match</td><td class="dist-val">921</td></tr>
+          </tbody>
+        </table>
+        <p>These are catalogue-match counts, not a measurement of Neanderthal ancestry. Most catalogue positions are not in the raw file at all, so the 149 reflects what the test happened to read. A position missing from the file is not a negative result. It simply was not read. A matching allele in a Neanderthal-focused catalogue also does not prove Neanderthal inheritance, because some of these variants are older variation that modern and archaic humans both carry. Published estimates for people with ancestry from outside Africa are roughly 1–2% Neanderthal. This analysis does not measure Stayko’s own figure, and the 149 matches cannot be converted into one.</p>
+
+        <h3 class="sub-heading">Homozygous and Heterozygous Matches</h3>
+        <p>Everyone has two copies of each position, one from each parent. A <strong>homozygous</strong> match means both copies carry the catalogue’s target allele (76 positions). A <strong>heterozygous</strong> match means one copy does (73 positions).</p>
+        <p>The difference describes which copies Stayko carries, not how much Neanderthal ancestry he has at that position. The annotation below shows why. Of his 76 homozygous matches, 70 are annotated ancestral, meaning a form that is common in many people and was already around before the two human groups split.</p>
+
+        <h3 class="sub-heading">Ancestral or Derived</h3>
+        <p>The catalogue marks each target allele as ancestral or derived. Of Stayko’s 149 matches, 88 are ancestral, 57 are derived and 4 are undetermined. A match to an ancestral allele says little. A derived match is the stronger candidate for archaic inheritance, but it is still only a candidate, and the catalogue’s annotation is a label, not independent proof that the allele came from Neanderthals in him or anyone else. The 57 derived matches are not 57 confirmed Neanderthal-derived variants.</p>
+
+        <h3 class="sub-heading">Where Matches Sit Close Together</h3>
+        <p>A few of the matches are close neighbours. Seven stretches of the genome hold three or more matching positions within 250,000 bases. The table shows how many covered positions in each stretch are matches, because only a small fraction of the catalogue was read.</p>
+        <table class="dist-table">
+          <thead>
+            <tr><th>Stretch (GRCh37)</th><th>Matches / covered</th><th>Derived · ancestral · undetermined</th><th>Same in Minko?</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Chr 1 · 4.168–4.227 Mb</td><td class="dist-val">5 / 5</td><td class="dist-val">4 · 1 · 0</td><td>No. Minko lacks the target at four, and is homozygous at one</td></tr>
+            <tr><td>Chr 1 · 20.066–20.080 Mb</td><td class="dist-val">3 / 3</td><td class="dist-val">3 · 0 · 0</td><td>Yes, identical genotypes</td></tr>
+            <tr><td>Chr 1 · 56.926–57.009 Mb</td><td class="dist-val">3 / 3</td><td class="dist-val">3 · 0 · 0</td><td>Yes, identical genotypes</td></tr>
+            <tr><td>Chr 2 · 173.546–173.694 Mb</td><td class="dist-val">3 / 4</td><td class="dist-val">2 · 1 · 0</td><td>Yes, identical at the three matches</td></tr>
+            <tr><td>Chr 5 · 153.961–154.045 Mb</td><td class="dist-val">3 / 3</td><td class="dist-val">0 · 3 · 0</td><td>Mostly. One genotype differs (rs7444282)</td></tr>
+            <tr><td>Chr 12 · 130.720–130.736 Mb</td><td class="dist-val">3 / 3</td><td class="dist-val">2 · 1 · 0</td><td>Partly. Minko matches two of the three</td></tr>
+            <tr><td>Chr 16 · 57.834–58.062 Mb</td><td class="dist-val">4 / 5</td><td class="dist-val">3 · 0 · 1</td><td>Yes, identical at all four</td></tr>
+          </tbody>
+        </table>
+        <p>Nearby matches are not automatically one continuous archaic segment. The genotypes in the file are unphased, so they do not show which of Stayko’s two chromosomes carries which allele. The next three sections look at the stretches that matter most for the comparison with his brother.</p>
+
+        <h3 class="sub-heading">A Shared Stretch on Chromosome 16</h3>
+        <p>The most notable shared stretch is on chromosome 16, between 57.834 and 58.062 million bases. Stayko’s file covers five catalogue positions there, and four are matches. Three of the four sit within about 3,000 bases of one another, near the MMP15 gene, and the fourth lies about 225,000 bases earlier with a covered non-match in between.</p>
+        <table class="dist-table">
+          <thead><tr><th>Position (GRCh37)</th><th>rsID</th><th>Target allele</th><th>Stayko</th><th>Minko</th><th>Catalogue annotation</th></tr></thead>
+          <tbody>
+            <tr><td>57,833,752</td><td>rs2911354</td><td>T</td><td>TT</td><td>TT</td><td>Derived</td></tr>
+            <tr><td>58,059,155</td><td>rs117219415</td><td>A</td><td>AG</td><td>AG</td><td>Derived</td></tr>
+            <tr><td>58,061,026</td><td>rs117192415</td><td>C</td><td>CA</td><td>CA</td><td>Derived</td></tr>
+            <tr><td>58,062,181</td><td>rs41477045</td><td>C</td><td>TC</td><td>TC</td><td>Undetermined</td></tr>
+          </tbody>
+        </table>
+        <p>The brothers have identical genotypes at all four positions. Each carries one copy of the target allele at each of the three closely spaced positions. The three are not alike, though. The first two target alleles are annotated derived, but at the third the target allele is C, the human reference version, and the catalogue gives it no ancestral or derived call. The three should not all be described as rare or derived.</p>
+        <p>Population-level checks of European reference data found that the minor alleles at these three sites tend to occur together. That is a correlation in a population. It does not show how the alleles are arranged on either brother’s chromosomes, and it does not prove a Neanderthal origin.</p>
+
+        <h3 class="sub-heading">A Chromosome 1 Stretch Richer in Stayko</h3>
+        <p>On chromosome 1, between 4.168 and 4.227 million bases, Stayko carries the target allele at all five covered positions, a span of about 58,000 bases. Four of the five target alleles are annotated derived, and one (rs4614226) is annotated ancestral. At the same five positions Minko lacks the target allele at four and is homozygous for it at rs4614226.</p>
+        <p>This is a real difference between the brothers, but a hard one to read. The catalogue has 66 entries in the wider 4.1–4.3 million base interval, and only these five are covered by the genotyping, so most of the neighbourhood is simply unread, not confirmed absent. With so little coverage, no segment or haplotype can be inferred. Brothers each inherit a different mix of their parents’ chromosomes, so differences like this are expected somewhere in the genome.</p>
+
+        <h3 class="sub-heading">A Chromosome 12 Stretch Where the Brothers Differ</h3>
+        <p>On chromosome 12, between 130.720 and 130.736 million bases, Stayko matches the catalogue at all three covered positions. Two of the three target alleles are annotated derived and one (rs34142665) is annotated ancestral, so the stretch should not be described as three derived alleles. Minko matches at the first two positions but lacks the target allele at the third. Two of the ten genotypes that differ between the brothers lie here (rs34875425 and rs34142665), where Stayko is homozygous and Minko is heterozygous.</p>
+        <p>The catalogue holds 13 entries in this interval and only these three are covered. Again, the coverage is too sparse to say more than that the brothers differ here.</p>
+
+        <h3 class="sub-heading">Comparing the Two Brothers</h3>
+        <table class="dist-table">
+          <thead><tr><th>Catalogue measure</th><th>Minko</th><th>Stayko</th></tr></thead>
+          <tbody>
+            <tr><td>Covered positions</td><td class="dist-val">1,070</td><td class="dist-val">1,070</td></tr>
+            <tr><td>Matching positions</td><td class="dist-val">145</td><td class="dist-val">149</td></tr>
+            <tr><td>&nbsp;&nbsp;homozygous</td><td class="dist-val">78</td><td class="dist-val">76</td></tr>
+            <tr><td>&nbsp;&nbsp;heterozygous</td><td class="dist-val">67</td><td class="dist-val">73</td></tr>
+            <tr><td>Covered positions without a match</td><td class="dist-val">925</td><td class="dist-val">921</td></tr>
+          </tbody>
+        </table>
+        <p>The brothers share matches at 127 positions, and at 117 of those 127 (92.1%) their genotypes are identical. The comparison ignored the order of the two letters, so AC and CA count as the same genotype. Minko has 18 matches that Stayko does not, and Stayko has 22 that Minko does not. Ten shared positions carry different genotypes:</p>
+        <table class="dist-table">
+          <thead><tr><th>Variant</th><th>Minko</th><th>Stayko</th><th>Catalogue target</th></tr></thead>
+          <tbody>
+            <tr><td>rs4614226</td><td>TT</td><td>CT</td><td>T</td></tr>
+            <tr><td>rs75557475</td><td>AC</td><td>AA</td><td>A</td></tr>
+            <tr><td>rs34875425</td><td>TC</td><td>CC</td><td>C</td></tr>
+            <tr><td>rs34142665</td><td>CT</td><td>TT</td><td>T</td></tr>
+            <tr><td>rs12875695</td><td>TT</td><td>TC</td><td>T</td></tr>
+            <tr><td>rs755451</td><td>CC</td><td>AC</td><td>C</td></tr>
+            <tr><td>rs10054150</td><td>GT</td><td>GG</td><td>G</td></tr>
+            <tr><td>rs2269202</td><td>CC</td><td>CT</td><td>C</td></tr>
+            <tr><td>rs7444282</td><td>GA</td><td>GG</td><td>G</td></tr>
+            <tr><td>rs4896970</td><td>AA</td><td>GA</td><td>A</td></tr>
+          </tbody>
+        </table>
+        <p>Two brothers who share both parents are expected to share a great deal of their DNA and to differ at some positions, because each inherits a different half of each parent’s DNA. The broad similarity and the ten differences are therefore what ordinary sibling inheritance predicts. They do not show that the shared alleles are archaic, and they do not show that the shared alleles sit on the same ancestral chromosome. The four extra matches in Stayko’s count do not mean he has more Neanderthal ancestry than Minko.</p>
+
+        <div class="insight-box">
+          <span class="insight-label">What This Does Not Show</span>
+          A match to a catalogue allele is not proof of Neanderthal introgression. The ancestral, derived and undetermined labels are the catalogue’s annotation, not independent evidence of archaic origin in these two men. A group of nearby matches is not automatically one continuous archaic segment, and unphased genotypes cannot show which alleles share a chromosome. The file covers only a small slice of the catalogue and gives no genotype quality scores. No Neanderthal ancestry percentage can be calculated from any of this, and neither brother has a confirmed introgressed segment in the stretches described here.
+        </div>
+
+        <h3 class="sub-heading">Setting It Beside Stayko’s Background</h3>
+        <p>Stayko is Bulgarian, with European ancestry. These results describe which catalogue alleles he carries and how they compare with his brother’s. They say nothing about which ancient population any one variant came from, and nothing here supports tracing a variant to a particular place. Layers 3 to 6 describe the herders, farmers and hunters who shaped his genome. The Neanderthal catalogue sits beneath them as a much older, shared background.</p>
+
+        <h3 class="sub-heading">What We Can Conclude</h3>
+        <p>What was observed is the genotypes: 149 matches with a Neanderthal-focused catalogue over a limited slice of the genome, seven stretches of nearby matches, and close agreement with his brother at most shared positions. What remains hypothesis is whether any of those nearby matches reflect a real inherited Neanderthal-derived segment. The data in hand cannot test that.</p>
+
+        <div class="plain-box">
+          <span class="plain-label">Takeaway</span>
+          149 catalogue matches, seven groupings, a chromosome 16 stretch shared with his brother, and no measurable amount.
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+  
 <!-- ══ NOTABLE FINDINGS ══ -->
 <div class="era-block pn-s_surprises" id="s_surprises">
   <div class="era-marker">
@@ -1386,7 +1523,7 @@ body{color:var(--ink)}
   <h2>A crossroads, not a single story</h2>
   <div class="story">
     <p>Farmers from the southeast, herders from the northeast and hunters who were here first, layered together, then mixed with the Slavs and the older peoples of the Balkans, with an extra lean toward the Aegean. Stayko’s DNA isn’t one people. It’s the meeting place of several, which is exactly what the Eastern Balkans have always been.</p>
-    <p>Beneath all of it, as for almost everyone with ancestry from outside Africa, sits a small slice of Neanderthal DNA, around 1 to 2%. Stayko almost certainly carries it too, though this analysis hasn’t mapped where.</p>
+    <p>Beneath all of it, as for almost everyone with ancestry from outside Africa, sits a small slice of Neanderthal DNA, around 1 to 2%. Stayko almost certainly carries it too, though its amount was not measured; Layer 7 shows only catalogue matches and some groupings of nearby ones.</p>
     <p class="sure"><span class="meter m2"><i></i><i></i><i></i></span>Fairly sure overall</p>
   </div>
 </div>
@@ -1394,7 +1531,7 @@ body{color:var(--ink)}
 <div class="curious">
   <p class="curious-label">The Dig</p>
   <div class="curious-body">
-    <h3 class="sub-heading" style="margin-top:.2rem">The Complete Excavation: What All Seven Layers Tell Together</h3>
+    <h3 class="sub-heading" style="margin-top:.2rem">The Complete Excavation: What All Eight Layers Tell Together</h3>
     <p>At the surface, the MyHeritage percentages describe the profile in modern-population terms, and those labels hide more than they show. The Global25 distances place the genome more precisely: Gagauz at 0.016, Bulgarian at 0.017 and Romanian at 0.020, inside a tight arc of Eastern Balkan populations with Greeks from Macedonia close behind. The closest Balkan medieval matches, Bulgaria (0.027) and Macedonia (0.036), show the match is not only modern. Under that sits an older Balkan population, plus a Slavic-related layer that the 2023 Balkan ancient-DNA study puts at roughly 30–60% of present-day Balkan peoples. In Stayko’s numbers it shows up as a shift away from Late Antique Bulgaria (0.106) toward the medieval population. The East Asian steppe signal of the Avar ruling elite is absent.</p>
     <p>Deeper, the Bronze Age steppe wave and the Neolithic farmers make up almost all of the ancient structure in close to equal parts: about 54% steppe-related and 46% early farmer, with western hunter-gatherers adding under 1% on their own. The Caucasus references run slightly closer than the northern hunter-gatherer ones, and the nearest Aegean and Caucasus populations, Chalcolithic Armenia (0.092) and Mycenaean Greece (0.094), show a shared recipe of farmer plus Caucasus-related ancestry rather than recent ancestry from those places. The oldest single trait readable in the file is the HERC2 blue-eye variant that hunter-gatherers carried before farmers brought their light-skin variants.</p>
     <p>At the base, the Neanderthal layer (about 1–2%) is shared by nearly everyone outside Africa. The single-gene checks agree with the European picture throughout, and the East Asian markers (EDAR, ABCC11, ALDH2, OCA2) all show the ancestral version. The different methods used here all put the genome in the same place: the Eastern Balkan crossroads, a little toward the Aegean.</p>
@@ -1427,7 +1564,89 @@ body{color:var(--ink)}
 </div>
 </div>
 
+<!-- METHODS -->
+<div class="era-block pn-s_methods" id="s_methods" style="border-bottom:none">
+  <div class="era-marker">
+    <span class="era-dot era-dot--special"></span>
+    <span class="era-label">Appendix<br>Methods<br>and Data</span>
+  </div>
+  <div class="era-content">
+    <div class="story-panel">
+      <h2>How the measurements were made</h2>
+      <p>Everything above rests on a few data files and simple checks, listed here with what is still missing.</p>
+    </div>
+    <div class="curious">
+      <p class="curious-label">Appendix</p>
+      <table class="dist-table">
+        <thead>
+          <tr><th>Data</th><th>What it is</th><th>How far to trust it</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Raw DNA file</td>
+            <td>MyHeritage low-pass whole-genome file, build 37, forward strand. It has no Y-chromosome or mitochondrial calls and no genotype quality scores.</td>
+            <td>Direct readings, used for the SNP table and the Neanderthal catalogue check. That check covers only 1,070 of 88,625 catalogue positions.</td>
+          </tr>
+          <tr>
+            <td>Stayko’s coordinate</td>
+            <td>A Global25-style coordinate simulated from GEDmatch calculator results (Eurogenes K36, Dodecad V3, puntDNAL K15, EUtest K15, Ancient Eurasia K6) and MyHeritage ethnicity estimates, through a custom mapping script.</td>
+            <td>Approximate. It is not projected from his raw file, and the calculators are transformations of the same data, not independent tests. Every distance and percentage is a model-based estimate with a margin of a few points.</td>
+          </tr>
+          <tr>
+            <td>Reference sheets</td>
+            <td>Vahaduo Global25 modern and ancient scaled averages.</td>
+            <td>The reference frame for all distances. Lower distance means genetically closer; distances are not percentages of ancestry.</td>
+          </tr>
+          <tr>
+            <td>Mixing models</td>
+            <td>Best-fit combinations of reference populations for the steppe, farmer and hunter-gatherer shares and for the medieval stratum.</td>
+            <td>Never unique: other recipes fit almost as well, so the shares are estimates that point the same way as the distances.</td>
+          </tr>
+          <tr>
+            <td>Calculator and company estimates</td>
+            <td>MyHeritage and GEDmatch percentages, quoted as reported.</td>
+            <td>Each company invents its own cluster names, so the labels are reference tags, not a family tree.</td>
+          </tr>
+          <tr>
+            <td>Neanderthal catalogue</td>
+            <td>The Neanderthal candidate-variant catalogue of Vespasiani et al. (2022), Supplementary Table S3, 88,625 entries, matched to the raw file by position and allele. The genotypes in the audit were re-read against the raw file and agreed at all 1,070 covered positions.</td>
+            <td>Catalogue-match counts only. Matching alleles are not an amount of ancestry, and some are older shared variation. The ancestral/derived labels come from the catalogue and have not been checked against the source.</td>
+          </tr>
+          <tr>
+            <td>Nearby-match groups</td>
+            <td>Stretches with three or more matching positions within 250,000 bases, found by scanning each chromosome in position order.</td>
+            <td>Descriptive only, with no statistical test. Most catalogue positions in each stretch were not read, and unphased genotypes cannot show which alleles share a chromosome.</td>
+          </tr>
+          <tr>
+            <td>Brother comparison</td>
+            <td>Minko’s and Stayko’s Neanderthal audits compared position by position, with the order of the two letters ignored.</td>
+            <td>Direct readings. They show similarity between siblings, not archaic origin and not that shared alleles lie on the same chromosome.</td>
+          </tr>
+        </tbody>
+      </table>
 
+      <!--
+      NOT STATED ON THE PAGE, ADD ONLY IF TRUE:
+      - the weights of the consensus coordinate (Julian's page gives 0.35 K15 + 0.30 K13 + 0.25 HW + 0.10 K36 for his own)
+      - whether distances were re-run with all 25 dimensions, without the last, and with the first 10
+      - the tool and settings used for the mixing models
+      - whether the MyHeritage estimate was re-run or taken from an earlier report
+      -->
+
+      <p>The MyHeritage and GEDmatch percentages are quoted from each company’s own report and were not re-run here. The catalogue’s frequency (MAF) values were not used, because they are source annotations and have not been validated for modern Bulgarians. What would settle the open questions: a genuine Global25 coordinate projected from the raw file, formal admixture models against published sources, and phased or family-based haplotype data to show whether any nearby matches, such as those on chromosomes 1 and 16, lie together on one chromosome.</p>
+
+      <h3 class="sub-heading">References</h3>
+      <p>Haak W, et al. (2015). Massive migration from the steppe was a source for Indo-European languages in Europe. <em>Nature</em> 522: 207–211.</p>
+      <p>Vespasiani DM, et al. (2022). Denisovan introgression has shaped the immune system of present-day Papuans. <em>PLOS Genetics</em> 18(12): e1010470. Source of the Neanderthal (S3) catalogue.</p>
+      <p>Olalde I, et al. (2023). Ancient DNA from the Balkans and Roman-era population change. Source of the Slavic-related and Anatolian influx estimates; check the exact citation before publishing.</p>
+      <p>Gretzinger J, et al. (2025). The genetic origin of the Slavs. <em>Nature</em>. Source of the Eastern European origin of Slavic ancestry; check the exact citation before publishing.</p>
+      <!--
+      Also named in the page's opening note but not yet cited in full: Olalde et al. 2019, Antonio et al. 2019, Gnecchi-Ruscone et al. 2022 (Avars). Add their full citations from your sources.
+      -->
+    </div>
+  </div>
+</div>
+  
 </div>
 </body>
 </html>
