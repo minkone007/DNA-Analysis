@@ -384,141 +384,233 @@ body{color:var(--ink)}
 </div>
 </div>
 <div class="disclaimer"><strong>資料出典と方法：</strong>単一遺伝子の結果（「祖先SNPマーカー」の層）は、アイのMyHeritage生DNAファイル（ヒト参照ゲノムbuild 37、順方向鎖）から直接読み取ったものです。このファイルにはY染色体およびミトコンドリアのデータは含まれていません。集団および古代DNAの比較には、VahaduoのGlobal25スケール済み平均値に加え、黄河流域の後期新石器時代の8個体、宮古島のナガバカ遺跡の9個体、公表されている現代の琉球人平均を用いています。アイのGlobal25形式の座標は、GEDmatchの計算機結果（Eurogenes K15・K13・K36とHarappaWorld）からシミュレーションで推定したものであり、生データから直接投影したものではありません。そのため、すべての距離は近似的でモデルに基づく測定値で、数百分の一程度の誤差の幅があり、一部の所見は確定ではなく探索的なものです。付録に、データ、確認作業、そしてまだ不足しているものを示しています。主な参考文献：Cooke et al. 2021・2023、Ning et al. 2020、Liu et al. 2024、Gelabert et al. 2022。古代DNAの比較は遺伝的な類似性を示すものであり、家系図上の直接の血縁関係を示すものではありません。作成：2026年11月</div>
+
 <!-- ══ EXECUTIVE SUMMARY ══ -->
 <div class="era-block pn-s_summary" id="s_summary">
-<div class="era-marker">
-<span class="era-dot era-dot--special"></span>
-<span class="era-label">発掘の前に<br/>要約</span>
-<div class="summary-image summary-image--portrait">
-<img alt="アイ" height="210" src="images/ai_01.webp" width="160"/>
-<span class="summary-image-text">アイ<br/>松下</span>
+  <div class="era-marker">
+    <span class="era-dot era-dot--special"></span>
+    <span class="era-label">発掘の前に<br/>要約</span>
+    <div class="summary-image summary-image--portrait">
+      <img alt="アイ" height="210" src="images/ai_01.webp" width="160"/>
+      <span class="summary-image-text">アイ<br/>松下</span>
+    </div>
+  </div>
+
+  <div class="era-content">
+    <div class="story-panel">
+      <h2>上空からの眺め</h2>
+      <div class="story">
+        <p>アイはDNA検査を受け、結果は短い一覧として返ってきました：日本人87.7%、中国人12.3%。その一覧の下には、はるかに古い発掘が横たわっています——彼女より前に生きた人々を一層ずつ丁寧にたどり、５万年前に生きた人々にまで掘り下げていきます。</p>
+        <p>下の地図は発掘の全体を一度に示します。表層が現在、いちばん下が最も深い過去です。層を一つずつ進んでいくと、数字、詳細、そして各発見の確からしさが見えてきます。よく測れた層もあれば、おおまかにしか測れなかった層もあり、報告書はそれを明示します。</p>
+      </div>
+    </div>
+
+    <!-- ══ GENETIC STRATIGRAPHY ══ -->
+    <section class="genetic-stratigraphy">
+      <div class="strat-intro">
+        <span class="strat-kicker">年代マップ</span>
+        <h2>遺伝的層序</h2>
+        <p>このプロフィールの解釈に用いた集団と古代の参照サンプルです。</p>
+        <p>
+          <strong>上が現在、下が最も深い過去です。</strong>
+          色付きの縦の列は、この報告書の語りの順序を表すもので、暦上の正確な開始・終了年ではありません。
+          年代と層は、日本人集団が形成されたと考えられる順序——縄文の基層、弥生の大陸系の層、そして後の東アジア系の到来——に沿っています。
+          距離はアイのシミュレーションによるG25座標から得たもので、実際に計算した箇所にのみ表示しています。
+        </p>
+      </div>
+
+      <div class="strat-map-wrap">
+
+        <div class="dual-field">
+
+          <!-- images -->
+          <div class="summary-images-container" style="row-gap:9rem;">
+            <span class="era-dot era-dot--special"></span>
+
+            <div class="summary-image">
+              <img alt="弥生系" height="130" loading="lazy" src="images/yayoi_female_03.webp" width="130"/>
+              <span class="summary-image-text">弥生系<br/>祖先</span>
+            </div>
+
+            <div class="summary-image">
+              <img alt="黄河の参照集団" height="130" loading="lazy" src="images/henan_female.webp" width="130"/>
+              <span class="summary-image-text">黄河<br/>参照</span>
+            </div>
+
+            <div class="summary-image">
+              <img alt="縄文系" height="130" loading="lazy" src="images/jomon_female.webp" width="130"/>
+              <span class="summary-image-text">縄文系<br/>祖先</span>
+            </div>
+
+            <div class="summary-image">
+              <img alt="ネアンデルタール人" height="130" loading="lazy" src="images/neanderthal_female.webp" width="130"/>
+              <span class="summary-image-text">ネアンデルタール系<br/>祖先</span>
+            </div>
+
+            <div class="summary-image">
+              <img alt="デニソワ人" height="130" loading="lazy" src="images/denisovan_female.webp" width="130"/>
+              <span class="summary-image-text">デニソワ系<br/>祖先</span>
+            </div>
+
+            <span class="era-dot era-dot--special"></span>
+          </div>
+          <!-- images end -->
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:5.5%;"></div>
+            <span style="top:0%;">時間<br/>↓</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:5.5%;"></div>
+            <span style="top:5.5%;">現在</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:13%;"></div>
+            <span style="top:13%;">西暦約250〜538年</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:19.5%;"></div>
+            <div class="marker-left" style="top:28.5%;"></div>
+            <span style="top:19.5%;">紀元前約300年〜西暦300年</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-bc" style="top:34.75%;"></div>
+            <div class="marker-bc" style="top:36.25%;"></div>
+            <span style="top:35.5%;">~</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-bc" style="top:54.75%;"></div>
+            <div class="marker-bc" style="top:56.25%;"></div>
+            <span style="top:55.5%;">~</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:45.5%;"></div>
+            <span style="top:45.5%;">約1万6000年前</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:63.5%;"></div>
+            <span style="top:63.5%;">約5万〜6万年前</span>
+          </div>
+
+          <div class="dual-marker">
+            <div class="marker-left" style="top:79.5%;"></div>
+            <span style="top:79.5%;">約6万〜7万年前</span>
+          </div>
+
+          <!-- Neanderthal shared band -->
+          <div class="dual-shared band-deep" style="top:63.50%;">
+            <div class="band-label">
+              <strong>ネアンデルタール人との混血</strong>
+              <span>約5万〜6万年前 · レバント／南西アジア · ゲノムの約1〜2%</span>
+              <span class="band-epoch">混血イベントの時期：約5万〜6万年前</span>
+            </div>
+            <div class="dual-shared-gap"></div>
+            <div class="deep-note">
+              アフリカ以外にルーツを持つほぼすべての人に共通するシグナルであり、このゲノムに特有の分析結果ではありません。アイについては測定していません。
+            </div>
+          </div>
+
+          <!-- Denisovan shared band -->
+          <div class="dual-shared band-deep2" style="top:79.50%;">
+            <div class="band-label">
+              <strong>デニソワ人関連のシグナル</strong>
+              <span>約6万〜7万年前 · ゲノムの1%を大きく下回る痕跡で、東アジアの集団に見られる · 深い祖先、ここでは年代を特定せず</span>
+              <span class="band-epoch">深い祖先 · アイでは未測定</span>
+            </div>
+            <div class="dual-shared-gap"></div>
+            <div class="deep-note">
+              東アジアの集団に共通するごくわずかな痕跡として予想されます。アイの結果には、それを測定するものも、否定するものもありません。
+            </div>
+          </div>
+
+          <div class="dual-col dual-col--p" style="--hg-w:15px;">
+
+            <!-- chronological strata -->
+            <div class="dual-rail">
+              <div class="strata-zone strata-zone--modern" style="top:0.00%;height:13.00%;" title="東アジアの現代連続体 · 連続体の形成：紀元前約300年〜現在"></div>
+
+              <div class="strata-zone strata-zone--kofun" style="top:11.00%;height:4.00%;" title="古墳時代の大陸系の層 · 韓国チャンハン · 古墳時代：西暦約250〜538年"></div>
+
+              <div class="strata-zone strata-zone--yayoi" style="top:15.00%;height:8.00%;" title="弥生の大陸系の層 · 韓国チャンハン · 弥生時代：紀元前約300年〜西暦300年"></div>
+
+              <div class="strata-zone strata-zone--jomon" style="top:23.00%;height:11.75%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
+
+              <div class="strata-zone strata-zone--jomon" style="top:36.25%;height:18.50%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
+
+              <div class="strata-zone strata-zone--jomon" style="top:56.25%;height:7.25%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
+
+              <div class="strata-zone strata-zone--deep" style="top:63.50%;height:16.00%;" title="ネアンデルタール人との混血 · 約5万〜6万年前"></div>
+
+              <div class="strata-zone strata-zone--deep2" style="top:79.50%;height:21.00%;" title="デニソワ人関連のシグナル · 深い祖先、未測定"></div>
+            </div>
+
+            <!-- Yellow River comparative marker -->
+            <div class="strata-tick" style="top:35.50%; left:auto; right:-4px; z-index:11;" title="China YR LN · 比較用の参照集団のみ"></div>
+
+            <!-- Modern anchor -->
+            <div class="dual-card band-modern" style="top:5.50%; right:80%; width:90%;">
+              <div class="band-label">
+                <strong>日本人・現代の基準点</strong>
+                <span>最も近い現代集団 · 日本人、次いで韓国人。漢族は明らかに遠い · G25 = 遺伝的距離（小さいほど近い）</span>
+                <span class="band-epoch">連続体の形成：紀元前約300年〜現在</span>
+              </div>
+              <div class="band-distance">G25: 0.025 / 0.028（模擬）</div>
+            </div>
+
+            <!-- Kofun -->
+            <div class="dual-card band-kofun" style="top:12.50%; right:100%; width:90%;">
+              <div class="band-label">
+                <strong>古墳時代の本州</strong>
+                <span>古墳の時代 · 縄文層と弥生層の上に重なった東アジア系の到来</span>
+                <span class="band-epoch">古墳時代：西暦約250〜538年</span>
+              </div>
+              <div class="band-distance">G25: 0.022 Kofun.SG（模擬）</div>
+            </div>
+
+            <!-- Yayoi -->
+            <div class="dual-card band-yayoi" style="top:20.00%; right:120%; width:90%;">
+              <div class="band-label">
+                <strong>弥生の層・北西九州</strong>
+                <span>約2300年前 · 列島に到達した大陸系の稲作民 · 北西九州の弥生人2名を通じて測定</span>
+                <span class="band-epoch">弥生時代：紀元前約300年〜西暦300年</span>
+              </div>
+              <div class="band-distance">G25: 0.063 Shomura / 0.090 Neshiko11（模擬）</div>
+            </div>
+
+            <!-- Yellow River Late Neolithic -->
+            <div class="dual-card band-comparative" style="top:28.50%; right:100%; width:90%;">
+              <div class="band-label">
+                <strong>中国・黄河流域の後期新石器時代</strong>
+                <span>東アジアの地図上の目印 · 龍山文化期の8個体</span>
+                <span class="band-epoch">後期新石器時代：約4500年前</span>
+              </div>
+              <div class="band-distance">G25: 0.055 China_YR_LN（模擬）</div>
+            </div>
+
+            <!-- Jomon -->
+            <div class="dual-card band-jomon" style="top:45.50%; right:120%; width:90%;">
+              <div class="band-label">
+                <strong>縄文狩猟採集民</strong>
+                <span>列島で最も古くから知られる集団 · 日本人祖先の深い基層と考えられる</span>
+                <span class="band-epoch">縄文時代：約1万6000〜2300年前</span>
+              </div>
+              <div class="band-distance">G25: 0.167–0.173（模擬）</div>
+            </div>
+
+          </div> <!-- end dual-col -->
+        </div> <!-- end dual-field -->
+      </div> <!-- end strat-map-wrap -->
+    </section>
+  </div>
 </div>
-</div>
-<div class="era-content">
-<div class="story-panel"><h2>上空からの眺め</h2>
-<div class="story"><p>アイはDNA検査を受け、結果は短い一覧として返ってきました：日本人87.7%、中国人12.3%。その一覧の下には、はるかに古い発掘が横たわっています——彼女より前に生きた人々を一層ずつ丁寧にたどり、５万年前に生きた人々にまで掘り下げていきます。</p><p>下の地図は発掘の全体を一度に示します。表層が現在、いちばん下が最も深い過去です。層を一つずつ進んでいくと、数字、詳細、そして各発見の確からしさが見えてきます。よく測れた層もあれば、おおまかにしか測れなかった層もあり、報告書はそれを明示します。</p></div></div>
-<!-- ══ GENETIC STRATIGRAPHY ══ -->
-<section class="genetic-stratigraphy">
-<div class="strat-intro">
-<span class="strat-kicker">年代マップ</span>
-<h2>遺伝的層序</h2>
-<p>このプロフィールの解釈に用いた集団と古代の参照サンプルです。</p>
-<p><strong>上が現在、下が最も深い過去です。</strong>色付きの縦の列は、この報告書の語りの順序を表すもので、暦上の正確な開始・終了年ではありません。年代と層は、日本人集団が形成されたと考えられる順序——縄文の基層、弥生の大陸系の層、そして後の東アジア系の到来——に沿っています。距離はアイのシミュレーションによるG25座標から得たもので、実際に計算した箇所にのみ表示しています。</p>
-</div>
-<div class="strat-map-wrap">
-<div class="dual-field">
-<!-- images -->
-<div class="summary-images-container" style="row-gap:7rem;">
-<span class="era-dot era-dot--special"></span>
-<div class="summary-image">
-<img alt="弥生系" height="130" loading="lazy" src="images/yayoi_female_03.webp" width="130"/>
-<span class="summary-image-text">弥生系<br/>祖先</span>
-</div>
-<div class="summary-image">
-<img alt="黄河の参照集団" height="130" loading="lazy" src="images/henan_female.webp" width="130"/>
-<span class="summary-image-text">黄河<br/>参照</span>
-</div>
-<div class="summary-image">
-<img alt="縄文系" height="130" loading="lazy" src="images/jomon_female.webp" width="130"/>
-<span class="summary-image-text">縄文系<br/>祖先</span>
-</div>
-<div class="summary-image">
-<img alt="ネアンデルタール人" height="130" loading="lazy" src="images/neanderthal_female.webp" width="130"/>
-<span class="summary-image-text">ネアンデルタール系<br/>祖先</span>
-</div>
-<div class="summary-image">
-<img alt="デニソワ人" height="130" loading="lazy" src="images/denisovan_female.webp" width="130"/>
-<span class="summary-image-text">デニソワ系<br/>祖先</span>
-</div>
-<span class="era-dot era-dot--special"></span>
-</div>
-<!-- images end -->
-<div class="dual-marker">
-<div class="marker-left" style="top:5.5%;"></div><span style="top:0%;">時間<br/>↓</span></div>
-<div class="dual-marker">
-<div class="marker-left" style="top:5.5%;"></div>
-<span style="top:5.5%;">現在</span>
-</div>
-<div class="dual-marker">
-<div class="marker-left" style="top:13%;"></div>
-<span style="top:13%;">西暦約250〜538年</span>
-</div>
-<div class="dual-marker">
-<div class="marker-left" style="top:19.5%;"></div>
-<span style="top:19.5%;">紀元前約300年〜西暦300年</span>
-</div>
-<div class="dual-marker">
-<div class="marker-bc" style="top:27.75%;"></div>
-<div class="marker-bc" style="top:29.25%;"></div>
-<span style="top:28.5%;">~</span>
-</div>
-<div class="dual-marker">
-<div class="marker-left" style="top:34.5%;"></div><span style="top:34.5%;">約5000年前</span></div>
-<div class="dual-marker">
-<div class="marker-left" style="top:51.5%;"></div><span style="top:51.5%;">約1万6000年前</span></div>
-<div class="dual-marker">
-<div class="marker-left" style="top:69.5%;"></div><span style="top:69.5%;">約5万〜6万年前</span></div>
-<div class="dual-marker">
-<div class="marker-left" style="top:82.5%;"></div><span style="top:82.5%;">約6万〜7万年前</span></div>
-<div class="dual-shared band-deep" style="top:69.50%;">
-<div class="band-label"><strong>ネアンデルタール人との混血</strong>
-<span>約5万〜6万年前 · レバント／南西アジア · ゲノムの約1〜2%</span><span class="band-epoch">混血イベントの時期：約5万〜6万年前</span>
-</div>
-<div class="dual-shared-gap"></div>
-<div class="deep-note">アフリカ以外にルーツを持つほぼすべての人に共通するシグナルであり、このゲノムに特有の分析結果ではありません。アイについては測定していません。</div>
-</div>
-<div class="dual-shared band-deep2" style="top:82.50%;">
-<div class="band-label"><strong>デニソワ人関連のシグナル</strong>
-<span>約6万〜7万年前 · ゲノムの1%を大きく下回る痕跡で、東アジアの集団に見られる · 深い祖先、ここでは年代を特定せず</span><span class="band-epoch">深い祖先 · アイでは未測定</span>
-</div>
-<div class="dual-shared-gap"></div>
-<div class="deep-note">東アジアの集団に共通するごくわずかな痕跡として予想されます。アイの結果には、それを測定するものも、否定するものもありません。</div>
-</div>
-<div class="dual-col dual-col--p" style="--hg-w:15px;">
-<div class="dual-rail">
-<div class="strata-zone strata-zone--modern" style="top:0.00%;height:13.00%;" title="東アジアの現代連続体 · 連続体の形成：紀元前約300年〜現在"></div>
-<div class="strata-zone strata-zone--kofun" style="top:11.00%;height:4.00%;" title="古墳時代の大陸系の層 · 韓国チャンハン · 古墳時代：西暦約250〜538年"></div>
-<div class="strata-zone strata-zone--yayoi" style="top:15.00%;height:8.00%;" title="弥生の大陸系の層 · 韓国チャンハン · 弥生時代：紀元前約300年〜西暦300年"></div>
-<div class="strata-zone strata-zone--jomon" style="top:23.00%;height:4.75%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
-<div class="strata-zone strata-zone--jomon" style="top:29.25%;height:40.25%;" title="縄文狩猟採集民 · 縄文時代：約1万6000〜2300年前"></div>
-<div class="strata-zone strata-zone--deep" style="top:69.50%;height:13.00%;" title="ネアンデルタール人との混血 · 約5万〜6万年前"></div>
-<div class="strata-zone strata-zone--deep2" style="top:82.50%;height:18.00%;" title="デニソワ人関連のシグナル · 深い祖先、未測定"></div>
-</div>
-<div class="strata-tick" style="top:34.50%; left:auto; right:-4px; z-index:11;" title="China YR LN · 比較用の参照集団のみ"></div>
-<div class="dual-card band-modern" style="top:5.50%; right:80%; width:70%;">
-<div class="band-label"><strong>日本人・現代の基準点</strong>
-<span>最も近い現代集団 · 日本人、次いで韓国人。漢族は明らかに遠い · G25 = 遺伝的距離（小さいほど近い）</span><span class="band-epoch">連続体の形成：紀元前約300年〜現在</span>
-</div>
-<div class="band-distance">G25: 0.025 / 0.028（模擬）</div>
-</div>
-<div class="dual-card band-kofun" style="top:12.50%; right:100%; width:70%;">
-<div class="band-label"><strong>古墳時代の本州</strong>
-<span>古墳の時代 · 縄文層と弥生層の上に重なった東アジア系の到来</span><span class="band-epoch">古墳時代：西暦約250〜538年</span>
-</div>
-<div class="band-distance">G25: 0.022 Kofun.SG（模擬）</div>
-</div>
-<div class="dual-card band-yayoi" style="top:20.00%; right:120%; width:70%;">
-<div class="band-label"><strong>弥生の層・北西九州</strong>
-<span>約2300年前 · 列島に到達した大陸系の稲作民 · 北西九州の弥生人2名を通じて測定</span><span class="band-epoch">弥生時代：紀元前約300年〜西暦300年</span>
-</div>
-<div class="band-distance">G25: 0.063 Shomura / 0.090 Neshiko11（模擬）</div>
-</div>
-<div class="dual-card band-comparative" style="top:34.50%; right:100%; width:70%;">
-<div class="band-label"><strong>中国・黄河流域の後期新石器時代</strong>
-<span>東アジアの地図上の目印 · 龍山文化期の8個体</span><span class="band-epoch">後期新石器時代：約4500年前</span>
-</div>
-<div class="band-distance">G25: 0.055 China_YR_LN（模擬）</div>
-</div>
-<div class="dual-card band-jomon" style="top:51.50%; right:120%; width:70%;">
-<div class="band-label"><strong>縄文狩猟採集民</strong>
-<span>列島で最も古くから知られる集団 · 日本人祖先の深い基層と考えられる</span><span class="band-epoch">縄文時代：約1万6000〜2300年前</span>
-</div>
-<div class="band-distance">G25: 0.167–0.173（模擬）</div>
-</div>
-</div> <!-- end dual-col -->
-</div> <!-- end dual-field -->
-</div> <!-- end strat-map-wrap -->
-</section>
+
 <div class="curious"><p class="curious-label">発掘</p>
 <div class="curious-body">
 <h3 class="sub-heading" style="margin-top:.2rem">発掘全体が示すもの</h3>
