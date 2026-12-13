@@ -416,7 +416,7 @@
               <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:47.1%;color:var(--blue)" title="without the strongest locus: z -0.17"></span><span class="zstrip-dot" style="left:21.3%;background:var(--blue)" title="z -1.73"></span></div>
               <span class="zrow-z">-1.73</span>
             </div>
-            <p class="zchart-note">Each dot is your score for one condition against a Japanese reference, where zero is typical and the shaded band is the typical range (within one standard deviation). A hollow ring shows the score without its strongest single locus: when the ring and dot disagree, the score rests on one locus and deserves less weight. Triglycerides, LDL cholesterol and BMI come from the KoGES-BBJ meta-analysis and rest on roughly a third to a half of the independent signals that exist (Quality note 5); the other scores are carried over from the 14 November guide.</p>
+            <p class="zchart-note">Each dot is your score for one condition against a Japanese reference, where zero is typical and the shaded band is the typical range (within one standard deviation). A hollow ring shows the score without its strongest single locus: when the ring and dot disagree, the score rests on one locus and deserves less weight. Triglycerides, LDL cholesterol and BMI come from the KoGES-BBJ meta-analysis and rest on roughly 40 to 50% of the independent signals that exist (Quality note 5); the other scores are carried over from the 14 November guide.</p>
             <div class="zstrip-scale">
               <span>lower than typical</span>
               <span>typical Japanese range</span>
@@ -1168,7 +1168,7 @@
                         <span class="marker-tag-weight">Nearby APOA5/ZPR1 signal</span>
                       </div>
                     </div>
-                    <div class="marker-tag marker-tag--secondary" title="Raises triglycerides and fatty-liver risk, lowers fasting glucose.">
+                    <div class="marker-tag marker-tag--secondary" title="From the literature: raises triglycerides and fatty-liver risk, lowers fasting glucose. The catalog rows checked were lipoprotein-size traits.">
                       <span class="marker-tag-dot" style="background:var(--cat-d)"></span>
                       <div class="marker-tag-main">
                         <span class="marker-tag-gene">GCKR</span>
@@ -1221,7 +1221,7 @@
                 <div class="narrative-unit narrative-unit--deep">
                   <div class="narrative-kicker">Interpretation &amp; Limits</div>
                   <div class="narrative-text">
-                    <p>A fasting lipid panel is the real test. The score is a position in a Japanese reference, not a predicted triglyceride level, and a partial one: it covers about a third of the independent signals.</p>
+                    <p>A fasting lipid panel is the real test. The score is a position in a Japanese reference, not a predicted triglyceride level, and a partial one: it covers 89 of 217 independent signals, about a third of the summed effect size.</p>
                     <p><strong>Evidence:</strong> APOA5, GCKR and LPL allele definitions; genotypes from the raw file; centred score from the KoGES-BBJ meta-analysis with LD clumping (Quality note 5).</p>
                   </div>
                 </div>
@@ -3769,7 +3769,7 @@
                 </tr>
                 <tr>
                   <td>Strand</td>
-                  <td>807 A/T or C/G (palindromic) heterozygous calls exist in the file, so the strand is reported consistently; palindromic homozygous calls cannot be strand-checked from the genotype alone.</td>
+                  <td>The file states that genotypes are reported on the forward (+) strand of build 37. Strand was checked against reference alleles at every locus that can be checked (1,405 of 1,405 concordant in the 14 November version). Palindromic A/T and C/G variants cannot be strand-checked from the genotype alone, and the file contains 807 heterozygous calls of that kind.</td>
                 </tr>
                 <tr>
                   <td>Limits</td>
@@ -3839,7 +3839,7 @@
               <tbody>
                 <tr>
                   <td>Genotypes on the BMI, LDL and triglyceride cards</td>
-                  <td>All 17 listed genotypes (FTO, TMEM18, MC4R, APOE-region, SORT1, PCSK9, LPA, APOA5, GCKR) match the raw file.</td>
+                  <td>All 14 genotypes listed on these cards in the earlier version (FTO, TMEM18, MC4R, APOE, SORT1, PCSK9, LPA, APOA5, GCKR) match the raw file; 13 are on the file and rs429358 is not. The 8 markers added in this version were checked the same way.</td>
                 </tr>
                 <tr>
                   <td>APOE reading</td>
@@ -3975,7 +3975,7 @@
                 </tr>
                 <tr>
                   <td>Raw-file coverage</td>
-                  <td>Ai's 584,894 positions are all contained in the 593,341 positions of the reference file used for the same pipeline, so the unrepresented signals reflect the shared assay, not a parsing problem.</td>
+                  <td>Ai's 584,894 positions are all contained in the 593,341 positions of another person's raw file processed with the same pipeline, so the unrepresented signals reflect the shared assay, not a parsing problem.</td>
                 </tr>
                 <tr>
                   <td>Limit of open data</td>
