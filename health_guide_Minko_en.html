@@ -170,6 +170,12 @@
 .gstrip{margin:14px 0 4px}.gstrip-name{display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--ink-3);margin-bottom:6px}
 .gstrip-bar{display:flex;gap:3px;height:32px}.gstrip-seg{display:flex;align-items:center;justify-content:center;font-size:.72rem;background:rgba(128,128,128,.14);color:var(--ink-3);border-radius:4px;min-width:64px;overflow:hidden;white-space:nowrap}
 .gstrip-seg.you{color:#fff;font-weight:600}.gstrip-cap{font-size:.7rem;color:var(--ink-3);margin-top:5px}
+
+.q-h { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 26px 0 8px; }
+.audit-wrap { overflow-x: auto; margin: 8px 0 14px; }
+.audit-table { border-collapse: collapse; width: 100%; font-size: .84rem; line-height: 1.5; }
+.audit-table th, .audit-table td { text-align: left; vertical-align: top; padding: 6px 10px; border-bottom: 1px solid var(--rule, #e4e0d8); }
+.audit-table th { font-weight: 600; color: var(--ink-2, #555); white-space: nowrap; }
 </style>
   </head>
   <body>
@@ -207,10 +213,11 @@
         <a class="nav-link" href="#s_longevity">Longevity &amp; Aging</a>
         <a class="nav-link" href="#s_lifestyle">Lifestyle &amp; Nutrition</a>
         <a class="nav-link" href="#s_pharma">Drug Response</a>
+        <a class="nav-link" href="#s_quality">Quality &amp; Evidence</a>
       </nav>
       <div class="nav-score">
         <div class="ns"><span class="ns-val" style="color:#c0392b">3</span><span class="ns-lbl">Elevated</span></div>
-        <div class="ns"><span class="ns-val" style="color:#c97b2a">3</span><span class="ns-lbl">Moderate</span></div>
+        <div class="ns"><span class="ns-val" style="color:#c97b2a">4</span><span class="ns-lbl">Moderate</span></div>
         <div class="ns"><span class="ns-val" style="color:#2d7a4f">3</span><span class="ns-lbl">Favourable</span></div>
       </div>
       <div class="lang-bar"><a class="lang-btn" href="health_guide_Minko_en.html">EN</a> <a class="lang-btn" href="health_guide_Minko_bg.html">БГ</a> <a class="lang-btn" href="health_guide_Minko_ja.html">日本語</a></div>
@@ -223,33 +230,34 @@
         <div class="cs"><span class="cs-val">55</span><span class="cs-lbl">Traits analysed</span></div>
         <div class="cs"><span class="cs-val" style="color:#f87171">3</span><span class="cs-lbl">Elevated signals</span></div>
         <div class="cs"><span class="cs-val" style="color:#86efac">3</span><span class="cs-lbl">Favourable signals</span></div>
-        <div class="cs"><span class="cs-val">November 16, 2026</span><span class="cs-lbl">Generated</span></div>
+        <div class="cs"><span class="cs-val">December 22, 2026</span><span class="cs-lbl">Generated</span></div>
       </div>
     </div>
     <div class="main">
       <div class="main-inner">
-        <div class="disclaimer"><strong>Sources:</strong> GWAS Catalog scores from European-ancestry studies, centred on 1000 Genomes Tuscan (TSI) allele frequencies, plus hand-checked markers. Genotypes come from a MyHeritage low-pass sequencing file (imputed; not clinical grade). Balkan ancestry is not identical to the north-western European samples behind most studies, so read scores as rankings, not risks. Chromosome X is scored as a single copy (male).<br/><strong>Important:</strong> This guide is for personal educational purposes only - not a medical diagnosis. Never change a medicine because of this page. Generated November 16, 2026.</div>
+        <div class="disclaimer"><strong>Sources:</strong> GWAS Catalog scores from European-ancestry studies, centred on 1000 Genomes Tuscan (TSI) allele frequencies, plus hand-checked markers. Genotypes come from a MyHeritage low-pass sequencing file (imputed; not clinical grade). Balkan ancestry is not identical to the north-western European samples behind most studies, so read scores as rankings, not risks. Chromosome X is scored as a single copy (male).<br/><strong>Important:</strong> This guide is for personal educational purposes only - not a medical diagnosis. Never change a medicine because of this page. Generated December 22, 2026. Updated December 22, 2026: the LDL, triglyceride, BMI and height scores were recalculated from Pan-UKB European summary statistics against a pooled 1000 Genomes reference of Tuscan, Iberian and Utah-European panels (see Quality &amp; Evidence Notes).</div>
         <section class="report-section" id="s_synthesis">
           <h2 class="section-heading">Overview &amp; Master Synthesis</h2>
           <div class="narrative-body">
             <h2>Your Genetic Story - The Big Picture</h2>
-            <p>This guide reads your raw genome independently of the earlier automated report. Every polygenic score is <strong>centred on a Tuscan reference population</strong> (1000 Genomes TSI), so zero means typical for that group, and allele strand was verified at every locus that can be checked (2,036 of 2,036 concordant). Hand-checked markers sit alongside the scores. Bulgarian ancestry is not identical to the north-western European samples behind most studies, so scores are rankings, not risks.</p>
+            <p>This guide reads your raw genome independently of the earlier automated report. Most polygenic scores are centred on a Tuscan reference population (1000 Genomes TSI), so zero means typical for that group; the four quantitative scores (LDL, triglycerides, BMI and height) were recalculated against a pooled Tuscan, Iberian and Utah-European reference and are shown as bands with ranges (Quality notes 4 to 6), and allele strand was verified at every locus that can be checked (2,036 of 2,036 concordant). Hand-checked markers sit alongside the scores. Bulgarian ancestry is not identical to the north-western European samples behind most studies, so scores are rankings, not risks.</p>
             <p>No high-penetrance single-gene finding is visible on this file, and most traits sit close to the average. Where your genome does lean away from it, the pattern is coherent:</p>
             <ul>
               <li><strong>A pigmentation axis</strong> - light eyes (about 94% blue on the 2011 IrisPlex model), a mixed brown-or-blond hair picture and pale-skin markers, with a melanoma score pushed up mainly by those pigmentation genes. Sun protection and regular skin checks follow from it.</li>
               <li><strong>An autoimmune axis</strong> - two STAT4 risk copies lift lupus and thyroid-autoimmunity scores, while the HLA stand-ins for psoriasis, MS, ankylosing spondylitis and type 1 diabetes show no risk allele. You carry one DQ2.5-tagging allele for celiac disease, which is common and far from sufficient.</li>
               <li><strong>Favourable signals</strong> - male-pattern hair loss, Alzheimer's (polygenic part only), and ankylosing spondylitis. No Factor V Leiden, no prothrombin variant, no TREM2 R47H, and no NOD2 R702W.</li>
               <li><strong>One drug-gene finding</strong> - SLCO1B1 (two decreased-function copies) is worth mentioning to a prescriber if you take or may start a statin. It is not a reason to avoid statins.</li>
-              <li><strong>One standout trait</strong> - the height score is low (z -2.16); your measured height is far more informative.</li>
+              <li><strong>One standout trait</strong> - the height score is low, in the lowest few percent of the reference (z about -2.5; depending on the checks, from the lowest fraction of a percent to about the lowest 13%). It is not a prediction of your actual height: your measured height is far more informative.</li>
+              <li><strong>A higher LDL signal</strong> - the LDL score is in the high band, above the 90th percentile of the reference in every check. It is a genetic tendency, not your blood LDL level; a lipid panel measures that.</li>
             </ul>
             <p><strong>Not assessable on this file:</strong> APOE (rs429358 is missing), CYP2C19 *2, VKORC1, key G6PD and HFE C282Y variants, FOXO3, MC1R R151C, DPYD *2A, CYP2D6 copy number, HLA alleles themselves, and rare high-risk variants such as BRCA1/2, Lynch syndrome genes and LRRK2/GBA. A normal result on this page does not rule those out.</p>
             <p><strong>ClinVar check:</strong> Variants on your file were matched against ClinVar's pathogenic and likely pathogenic entries. Only two one-star (single-submitter) entries turned up, in CAV3 (rs1008642) and TG (rs2294024). Both are carried by about 33% and 48% of people in the Tuscan reference, far too common to cause disease, so they were set aside as annotation artefacts. The check covers only variants present on the file.</p>
             <p>Read this as a set of tendencies, not predictions. With about 40 scored traits, four or five scores are expected to reach |z| 1.64 by chance alone; here seven reach it (six disease scores and height), and only height passes |z| 2. Infection, lifestyle and screening usually matter more than genes.</p>
-            <p><strong>Robustness:</strong> the tiered scores and height were recomputed against an Iberian reference (1000 Genomes IBS). Eight of the nine tier assignments held. Psoriasis drops just below the moderate cut-offs (z +0.88 against +1.02), and two scores that are neutral here cross a threshold in the Iberian version: Parkinson's (z +1.01 against +0.96, moderate) and lung cancer (z -1.24 against -1.02, favourable). All three are borderline in either reference. Height stays low (z -1.98 against -2.16).</p>
+            <p><strong>Robustness:</strong> the tiered scores and height were recomputed against an Iberian reference (1000 Genomes IBS). Eight of the nine tier assignments held. Psoriasis drops just below the moderate cut-offs (z +0.88 against +1.02), and two scores that are neutral here cross a threshold in the Iberian version: Parkinson's (z +1.01 against +0.96, moderate) and lung cancer (z -1.24 against -1.02, favourable). All three are borderline in either reference. For the four quantitative scores the recalculation checked more: each chromosome left out in turn, five reference panels and a series of alternative scoring rules. LDL stays high in every check, height stays well below average in every check (though not always below the 10th percentile), triglycerides stay between typical and modestly above average, and BMI does not settle (about the 12th to the 48th percentile).</p>
           </div>
           <div class="zchart">
             <h3 class="zchart-title">Where your tiered scores fall</h3>
-            <p class="zchart-note">Each dot is your score for one trait against the Tuscan reference, where zero is typical and the shaded band is the typical range (within one standard deviation). A hollow ring shows the score without its strongest single locus; when ring and dot disagree, the score rests on one locus. Only traits with an elevated, moderate or favourable tier are shown. 27 traits sit in the typical range and are not plotted. The 8 traits with too few loci to rank are shown separately below the line.</p>
+            <p class="zchart-note">Each dot is your score for one trait against the Tuscan reference, where zero is typical and the shaded band is the typical range (within one standard deviation). A hollow ring shows the score without its strongest single locus; when ring and dot disagree, the score rests on one locus. Only traits with an elevated, moderate or favourable tier are shown. 26 traits sit in the typical range and are not plotted. The 8 traits with too few loci to rank are shown separately below the line. LDL and height are shown against the pooled European reference described in Quality note 5.</p>
             <div class="zrow">
               <span class="zrow-name">Gallstones <span style="color:var(--ink-3);font-size:.75em">(11 loci)</span></span>
               <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:74.2%;color:var(--risk-moderate)" title="without the strongest locus: z +1.45"></span><span class="zstrip-dot" style="left:77.8%;background:var(--risk-elevated)" title="z +1.67"></span></div>
@@ -264,6 +272,11 @@
               <span class="zrow-name">Bipolar disorder <span style="color:var(--ink-3);font-size:.75em">(19 loci)</span></span>
               <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:68.7%;color:var(--risk-moderate)" title="without the strongest locus: z +1.12"></span><span class="zstrip-dot" style="left:77.3%;background:var(--risk-elevated)" title="z +1.64"></span></div>
               <span class="zrow-z">+1.64</span>
+            </div>
+            <div class="zrow">
+              <span class="zrow-name">LDL cholesterol <span style="color:var(--ink-3);font-size:.75em">(389 loci)</span></span>
+              <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:72.7%;color:var(--risk-moderate)" title="without the strongest locus: z +1.36"></span><span class="zstrip-dot" style="left:75.5%;background:var(--risk-moderate)" title="z about +1.5"></span></div>
+              <span class="zrow-z">+1.5</span>
             </div>
             <div class="zrow">
               <span class="zrow-name">Lupus <span style="color:var(--ink-3);font-size:.75em">(44 loci)</span></span>
@@ -296,9 +309,9 @@
               <span class="zrow-z">-1.90</span>
             </div>
             <div class="zrow">
-              <span class="zrow-name">Height (below typical) <span style="color:var(--ink-3);font-size:.75em">(1507 loci)</span></span>
-              <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:17.8%;color:var(--risk-favourable)" title="without the strongest locus: z -1.93"></span><span class="zstrip-dot" style="left:14.0%;background:var(--blue)" title="z -2.16"></span></div>
-              <span class="zrow-z">-2.16</span>
+              <span class="zrow-name">Height (below typical) <span style="color:var(--ink-3);font-size:.75em">(3589 loci)</span></span>
+              <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:9.6%;color:var(--blue)" title="without the strongest locus: z -2.42"></span><span class="zstrip-dot" style="left:7.7%;background:var(--blue)" title="z about -2.5"></span></div>
+              <span class="zrow-z">-2.5</span>
             </div>
             <p class="zchart-note" style="margin-top:16px"><strong>Too few loci to rank</strong> (shown for completeness, no tier). The dot marks the score, but it rests on very few variants and should not be compared with the rows above.</p>
             <div class="zrow">
@@ -358,7 +371,13 @@
               <h3 class="trait-title">Eye Colour</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Eye colour is strongly heritable and driven mainly by a few loci, above all HERC2/OCA2.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> The strongest eye-colour marker, HERC2 rs12913832, is GG. In people of European ancestry that genotype goes with blue or light eyes in most cases. I am stating that from the literature: the catalog rows for this marker do not label the direction clearly, so it was not verified here.</p>
                     <p>A second marker in the same region, rs1667394, is TT. On the catalog's strand that is two copies of the A allele, the one linked to blue rather than brown eyes (odds ratio 29 in a study of 2,986 Icelanders; direction checked). Nothing in your markers points toward brown eyes.</p>
@@ -414,7 +433,20 @@
                     <p>Compare it with your actual eye colour. Green and hazel are in-between colours and can occur with the same HERC2 genotype, so a mismatch would not mean an error.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1667394 and SLC24A4 directions checked against catalog rows (Icelandic blue/green/brown eye studies); HERC2 rs12913832 direction from the literature; IrisPlex 2011 weights supplied by the user and spot-checked against a secondary source.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>A HERC2 variant lowers OCA2 activity, so the iris makes less melanin and looks lighter.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A probability, not an observation. Your actual eye colour settles it.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1667394 and SLC24A4 directions checked against catalog rows (Icelandic blue/green/brown eye studies); HERC2 rs12913832 direction from the literature; IrisPlex 2011 weights supplied by the user and spot-checked against a secondary source.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -427,7 +459,13 @@
               <h3 class="trait-title">Hair Colour</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Hair colour is highly heritable and shaped by many pigmentation genes, including MC1R, HERC2/OCA2, KITLG and IRF4.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> Several markers linked to blond rather than brown hair are present in one copy: KITLG rs12821256 (the rare C allele, carried by about 8% of people in the reference), TPCN2 rs35264875 (T), and SLC24A4 rs12896399 (T). HERC2 rs12913832 is GG, the lighter-pigment genotype. Two others are absent: you carry no T at OCA2 rs1800407 and no A at TPCN2 rs3829241.</p>
                     <p>The catalog confirms each of these alleles is linked to blond versus brown hair, but a net colour call needs the full HIrisPlex-S model. A hair-colour probability has not been computed here: 27 of the model's 41 markers are on your file, and the tool should be run on the official website, which adjusts for missing markers itself. Compare it with your natural hair colour, including as a child.</p>
@@ -477,7 +515,20 @@
                     <p>None of the eight MC1R red-hair variants on your file is present. Three of the eleven MC1R markers in the model, including the common R151C, are not on the file, so a small chance of a red-hair variant cannot be fully excluded.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Directions of KITLG, TPCN2, SLC24A4, OCA2 and the MC1R variants checked against catalog rows (blond/red/brown hair studies); no colour prediction computed (the official HIrisPlex-S tool has not been run).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>These genes set how much melanin hair follicles make and the balance of dark eumelanin and red-yellow pheomelanin.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Intermediate shades are predicted poorly, and hair often darkens with age.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Directions of KITLG, TPCN2, SLC24A4, OCA2 and the MC1R variants checked against catalog rows (blond/red/brown hair studies); no colour prediction computed (the official HIrisPlex-S tool has not been run).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -490,7 +541,13 @@
               <h3 class="trait-title">Skin, Tanning &amp; Sun Sensitivity</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Skin colour and tanning response involve many genes, including MC1R, SLC45A2, TYR and IRF4.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> The two best-known light-skin variants are the common European ones: SLC24A5 rs1426654 is AA and SLC45A2 rs16891982 is GG. Both are carried by almost everyone of European descent in the reference (frequencies 1.00 and 0.97), so they confirm ancestry more than they separate one European from another.</p>
                     <p>The markers that vary within Europeans lean slightly toward sun sensitivity. At IRF4 rs12203592 you carry one T allele, linked to a low tanning response (carried by about 17% of people in the reference). At TYR rs1393350 you carry one A, and at rs1042602 one C, which is linked to freckles in the catalog.</p>
@@ -541,7 +598,20 @@
                     <p>Your own experience (how you burn and tan) is a better guide to skin type than any set of markers.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Directions checked against catalog rows (tanning, sunburn, freckle, skin-pigmentation studies); MC1R R151C not on file; no HIrisPlex-S skin probabilities computed.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>They control melanin production and its response to ultraviolet light.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Markers cannot set a safe sun dose. Your own history of burning is the better guide.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Directions checked against catalog rows (tanning, sunburn, freckle, skin-pigmentation studies); MC1R R151C not on file; no HIrisPlex-S skin probabilities computed.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -554,7 +624,13 @@
               <h3 class="trait-title">Earwax &amp; Hair Shape</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Earwax type is essentially a single-gene trait (ABCC11); hair shape is influenced by several genes.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Earwax:</strong> ABCC11 rs17822931 is CC. In the literature the C allele gives the wet earwax type, which is the usual one in Europeans (frequency 0.88). The T allele, giving dry earwax, is common in East Asia. This is from the literature; the catalog has no relevant rows for it.</p>
                     <p><strong>Hair shape and thickness:</strong> EDAR rs3827760 is AA, the form carried by essentially everyone in Europe (frequency 1.00). The other allele, linked to thicker, straighter hair, is common in East Asia. From the literature, not verified here.</p>
@@ -578,7 +654,20 @@
                     <p>These are minor, low-stakes traits and both results are what is expected for someone of European descent. They are included for completeness only.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Literature-based; no catalog rows directly checked.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>ABCC11 moves compounds into glandular secretions; genes such as TCHH affect how the hair fibre forms.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>These are harmless traits that you can observe directly.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Literature-based; no catalog rows directly checked.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -591,7 +680,13 @@
               <h3 class="trait-title">Male-Pattern Hair Loss</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Male-pattern hair loss is strongly heritable, with the largest effect near the AR gene on the X chromosome.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -1.90, 3rd percentile, across 8 loci. You carry 6 risk alleles against 8.3 expected. Without the X-linked androgen receptor locus (AR/EDA2R) the score is z -0.99, so it still leans low, but that one locus does most of the work.</p>
                     <p>Men have a single X chromosome, so this locus counts one copy. Yours is the C allele, the lower-risk one. The T allele carries about double the odds (OR 2.2 in a European study of 3,891 cases) and is common in the reference population (frequency 0.82). A second locus on chromosome 20 (rs6047844) also shows no risk T allele.</p>
@@ -624,32 +719,50 @@
                     <p>Read the score as a tendency. Your actual hairline today is better evidence than any of this. A man's X chromosome comes from his mother, so the X-linked part is not passed on to a son, whose X comes from his mother.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog male-pattern baldness scores (8 loci, TSI-centred, X scored as one copy); rs2497938 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Androgens acting on susceptible follicles gradually shrink them.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>The score uses a limited set of loci and cannot predict timing or extent.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog male-pattern baldness scores (8 loci, TSI-centred, X scored as one copy); rs2497938 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
           <div class="trait-row" id="n_height">
             <div class="trait-spine" style="color:var(--blue)">
               <span class="spine-dot"></span><span class="spine-line"></span>
-              <span class="spine-risk">Score below typical</span>
+              <span class="spine-risk">Low band (z about -2.5); not a prediction of actual height</span>
             </div>
             <div class="trait-content">
               <h3 class="trait-title">Height</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+                  <div class="narrative-kicker">GWAS Summary</div>
                   <div class="narrative-text">
-                    <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -2.16, 2nd percentile, across 1,507 loci from a very large multi-ancestry height study (about 5.3 million people). Without its strongest locus the score is still low (z -1.93), so this is a broad pattern, not one gene.</p>
-                    <p>On the study's standardised scale your loci add up to about 0.7 units below the reference average (units are not centimetres). That is a genetic tendency toward being shorter than a typical Tuscan man, not a measurement: these common variants explain only part of height, and nutrition and childhood health count for a lot.</p>
+                    <p>Adult height is about 80% heritable in well-nourished populations and involves thousands of common variants of very small effect, so the score sums 3,589 of them instead of reading a few. <em>HMGA2</em> is one of the best-known single loci.</p>
                   </div>
                 </div>
-                <div class="zstrips">
-                  <div class="zstrip">
-                    <div class="zstrip-name"><span>Height</span><span>z -2.16 · 2nd percentile · 1507 loci</span></div>
-                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:17.8%;color:var(--blue)" title="without the strongest locus: z -1.93"></span><span class="zstrip-dot" style="left:14.0%;background:var(--blue)" title="z -2.16"></span></div>
+                <div class="zstrip">
+                    <div class="zstrip-name"><span>Height</span><span>z about -2.5 · low band · 3589 loci</span></div>
+                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:9.6%;color:var(--blue)" title="without the strongest locus: z -2.42"></span><span class="zstrip-dot" style="left:7.7%;background:var(--blue)" title="z about -2.5"></span></div>
                   </div>
-                  <div class="zstrip-scale"><span>lower than typical</span><span>typical Tuscan (TSI) range</span><span>higher than typical</span></div>
+                  <div class="zstrip-scale"><span>lower than typical</span><span>typical pooled-reference range</span><span>higher than typical</span></div>
                   <div class="zstrip-key">Filled dot: your score. Hollow ring: your score without its strongest single locus.</div>
+                
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
+                  <div class="narrative-text">
+                    <p><strong>Centred score (Pan-UKB European study, pooled Tuscan, Iberian and Utah-European reference):</strong> low band - z about -2.5, in the lowest few percent of the reference. Depending on the scoring rule and the reference panel, the estimate runs from the lowest fraction of a percent to about the lowest 13% (the strictest versions give the weakest result: about the lowest 5-8% with directly read markers and close stand-ins, and about the 13th percentile with directly read markers alone). Leaving out any one chromosome changes little, and the lean is spread across the genome (14 of 22 chromosomes lean low), not concentrated in one gene or region.</p>
+                    <p><strong>Coverage:</strong> the 3,589 scored loci capture roughly 36% of the signal we could find in the study; the rest had no usable marker or stand-in on your file, or would have double-counted a neighbouring signal. This is a partial, common-variant score (Quality notes 4 and 5).</p>
+                  </div>
                 </div>
                 <div class="marker-votes">
                   <div class="marker-tag-grid">
@@ -662,12 +775,25 @@
                 <div class="narrative-unit narrative-unit--deep">
                   <div class="narrative-kicker">Deeper Analysis</div>
                   <div class="narrative-text">
-                    <p>This is the most extreme of your eight quantitative scores, so treat it as a flag, not a verdict. Your measured height is far more informative than any score. Height genetics also differ between European regions, and the reference here is Tuscan, not Bulgarian, so part of any gap may be a poor match rather than biology.</p>
-                    <p>Re-centring on Iberian (IBS) frequencies instead of Tuscan ones gives z -1.98 (2nd percentile, -1.76 without the strongest locus), so the result does not depend on that choice of southern-European reference. There is no Bulgarian panel in the 1000 Genomes data.</p>
+                    <p>This is the most extreme of your quantitative scores, so treat it as a flag, not a verdict. Your measured height is far more informative than any score, and this score is not a prediction of your actual height. Height genetics also differ between European regions, and the study behind this score is mostly British while the reference panels are Tuscan, Iberian and Utah-European; there is no Bulgarian panel in the 1000 Genomes data. Our checks cannot exclude a diffuse mismatch between the study population, the reference panels and your ancestry, so part of the gap may be a poor match rather than biology.</p>
+                    <p>Re-centring on each of the five reference panels (pooled, Tuscan plus Iberian, Utah-European, Iberian only and Tuscan only) gives z between -2.3 and -2.9, all in the low band, and leaving out any one chromosome keeps the score low. The panels themselves differ by more than half a standard deviation in their average height score, which is one reason we do not quote a single percentile.</p>
                     <p>An earlier version of this guide treated the T allele at HMGA2 as the taller one. Birth-size studies in the catalog point the other way, and the published literature as I recall it has C raising height; the adult-height direction itself was not verified here.</p>
+                    <p>Compared with your brother, scored on exactly the same 3,589 loci, your raw height index is 0.20 units lower, about a quarter of a standard deviation (0.24) of the reference's spread. That is a modest difference between brothers; it says nothing about the larger gap to the reference panels, and it is a difference in genetic index, not in measured height.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Height score from study GCST90245848 (PubMed 36224396), 1,507 of 2,230 loci scored; HMGA2 direction checked against birth-size rows only.</p>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Biological Mechanisms</div>
+                  <div class="narrative-text">
+                    <p>Many height loci act on growth-plate cartilage and bone growth; <em>HMGA2</em> regulates cell growth and <em>GDF5</em> is a growth factor involved in cartilage and joint development.</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Interpretation &amp; Limits</div>
+                  <div class="narrative-text">
+                    <p>That is a genetic tendency toward being shorter than a typical person in the reference panels, not a measurement: these common variants explain only part of height, and nutrition and childhood health count for a lot. The index units are not centimetres and cannot be converted into centimetres; a score two to three standard deviations below the reference average does not mean a height two to three standard deviations below average. The visible trait itself is the better measurement.</p>
+                    <p><strong>Evidence:</strong> Height score from Pan-UKB (European, both sexes, phenotype 50), 3,589 loci scored (Quality notes 4 and 5); HMGA2 direction checked against birth-size rows only.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -675,28 +801,33 @@
         <section class="report-section" id="s_cardio">
           <h2 class="section-heading">Cardiovascular Health</h2>
           <div class="trait-row" id="n_ldl_apoe">
-            <div class="trait-spine" style="color:var(--blue)">
+            <div class="trait-spine" style="color:var(--risk-moderate)">
               <span class="spine-dot"></span><span class="spine-line"></span>
-              <span class="spine-risk">Not ε2; ε4 status unresolved</span>
+              <span class="spine-risk">Higher signal (high band, z about +1.5); not ε2, ε4 unresolved</span>
             </div>
             <div class="trait-content">
               <h3 class="trait-title">LDL Cholesterol &amp; APOE</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+                  <div class="narrative-kicker">GWAS Summary</div>
                   <div class="narrative-text">
-                    <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.04, 48th percentile, from 79 of the study's 210 LDL loci (the rest could not be scored: ambiguous strand or no frequency data). Without its strongest locus (APOA5) the score is z -0.34. Both sit inside the typical range.</p>
-                    <p><strong>APOE:</strong> rs7412 is CC, so you do not carry the ε2 allele. rs429358, the second APOE marker, is not on your file, so ε3 versus ε4 cannot be read directly. Two nearby stand-ins for ε4 (rs4420638 and rs2075650) are both AA, meaning neither carries the G allele that tends to travel with ε4 in Europeans. That is the common pattern and fits ε3/ε3, but a stand-in is not a determination.</p>
-                    <p>Whether to find out your APOE status is a personal choice. It is one risk factor among many: many people with ε4 never develop dementia, and many people with Alzheimer's disease do not carry it. If you ever want a definite answer, a clinical APOE test, ideally with counselling, is the way to get it.</p>
+                    <p>LDL cholesterol is 50-80% heritable. The <em>APOE</em> locus is the largest common effect, followed by <em>SORT1/CELSR2</em>, <em>PCSK9</em>, <em>LDLR</em> and <em>APOB</em>; <em>LPA</em> variants set lipoprotein(a) levels, an inherited and largely diet-independent risk factor.</p>
                   </div>
                 </div>
-                <div class="zstrips">
-                  <div class="zstrip">
-                    <div class="zstrip-name"><span>LDL cholesterol</span><span>z -0.04 · 48th percentile · 79 loci</span></div>
-                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:44.3%;color:var(--blue)" title="without the strongest locus: z -0.34"></span><span class="zstrip-dot" style="left:49.3%;background:var(--blue)" title="z -0.04"></span></div>
+                <div class="zstrip">
+                    <div class="zstrip-name"><span>LDL cholesterol</span><span>z about +1.5 · high band · 389 loci</span></div>
+                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:72.7%;color:var(--blue)" title="without the strongest locus: z +1.36"></span><span class="zstrip-dot" style="left:75.5%;background:var(--blue)" title="z about +1.5"></span></div>
                   </div>
-                  <div class="zstrip-scale"><span>lower than typical</span><span>typical Tuscan (TSI) range</span><span>higher than typical</span></div>
+                  <div class="zstrip-scale"><span>lower than typical</span><span>typical pooled-reference range</span><span>higher than typical</span></div>
                   <div class="zstrip-key">Filled dot: your score. Hollow ring: your score without its strongest single locus.</div>
+                
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
+                  <div class="narrative-text">
+                    <p><strong>Markers:</strong> <strong>APOE:</strong> rs7412 is CC, so you do not carry the ε2 allele. rs429358, the second APOE marker, is not on your file, so ε3 versus ε4 cannot be read directly. Two nearby stand-ins for ε4 (rs4420638 and rs2075650) are both AA, meaning neither carries the G allele that tends to travel with ε4 in Europeans. That is the common pattern and fits ε3/ε3, but a stand-in is not a determination.</p>
+                    <p><strong>Centred score (Pan-UKB European study, pooled Tuscan, Iberian and Utah-European reference):</strong> high band - above the 90th percentile of the reference in every check we ran (about the 91st to 97th percentile, z about +1.5), from 389 independent loci. Leaving out any single chromosome, using any of the five reference panels, or changing the scoring rules does not move it out of the high band, and counting LDL-raising alleles without weighting them points the same way. This is a genetic tendency toward a higher LDL level, not your current blood LDL.</p>
+                    <p><strong>Coverage:</strong> the 389 scored loci capture roughly 46% of the signal we could find in the study. The rest could not be scored: the lead variant and every close stand-in were missing from your file, or choosing them would have double-counted a neighbouring signal. This is therefore a partial, common-variant score (Quality notes 4 and 5).</p>
+                  </div>
                 </div>
                 <div class="marker-votes">
                   <div class="marker-tag-grid">
@@ -731,34 +862,55 @@
                   <div class="narrative-text">
                     <p>APOE alleles are defined by two SNPs. rs7412 T marks ε2, which clears LDL from blood more efficiently; rs429358 C marks ε4, which tends to raise LDL. Without ε2 your APOE signal for LDL is neutral to slightly higher, but with one marker missing this cannot be settled.</p>
                     <p>An earlier version of this guide read rs7412 CC as an "ε2 signal". That was backwards: CC is the common non-ε2 genotype. A lipid panel measures your actual LDL and outweighs everything on this card.</p>
+                    <p>Whether to find out your APOE status is a personal choice. It is one risk factor among many: many people with ε4 never develop dementia, and many people with Alzheimer's disease do not carry it. If you ever want a definite answer, a clinical APOE test, ideally with counselling, is the way to get it.</p>
+                    <p>An earlier version of this card, built from 79 of the study's 210 loci against a Tuscan-only reference, placed this score at z -0.04 (typical). The new analysis uses a larger European study, 389 loci and a pooled reference, and stays in the high band in every check. We did not isolate which of those changes explains the difference, so read the higher signal as the current best estimate rather than a settled fact. A high genetic tendency does not mean your blood LDL is high now: only a lipid panel shows that, and diet, weight, medicines and other genes all count. Percentiles here are relative to the reference panels and can be shifted by ancestry differences and by population structure in the study.</p>
+                    <p>Compared with your brother, scored on exactly the same 389 loci (all readable in both of you), your raw LDL index is 0.46 units higher. This is a difference in genetic index in the study's own units, not in measured LDL, and it has no percentile attached; brothers share about half of their variants, so some difference is expected.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> APOE allele definitions (rs7412, rs429358); LDL score from study GCST90019512 (PubMed 33462484), 79 loci scored; rs7412 direction checked against catalog lipid rows; PCSK9, APOC1 and TOMM40 directions checked against the catalog; the APOE-tagging and Lp(a) links are from the literature.</p>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Biological Mechanisms</div>
+                  <div class="narrative-text">
+                    <p><em>APOE</em> on lipoproteins is the ligand that lets the liver take up remnant particles through the LDL receptor; ε2 binds the receptor poorly yet is associated with lower LDL, ε4 binds well and is associated with higher LDL. <em>PCSK9</em> marks LDL receptors for destruction, so variants that reduce its activity lower LDL. Lp(a) is LDL with an extra apolipoprotein(a) tail whose level is set almost entirely by <em>LPA</em> variants.</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Interpretation &amp; Limits</div>
+                  <div class="narrative-text">
+                    <p>The centred score covers common variants only, captures part of the signal, and is a position in a pooled European reference, not a predicted LDL value. A lipid panel measures your actual LDL and outranks any genotype.</p>
+                    <p><strong>Evidence:</strong> APOE allele definitions (rs7412, rs429358); LDL score from Pan-UKB (European, both sexes, phenotype 30780), 389 loci scored (Quality notes 4 and 5); rs7412 direction checked against catalog lipid rows; PCSK9, APOC1 and TOMM40 directions checked against the catalog; the APOE-tagging and Lp(a) links are from the literature.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
           <div class="trait-row" id="n_tg">
             <div class="trait-spine" style="color:var(--blue)">
               <span class="spine-dot"></span><span class="spine-line"></span>
-              <span class="spine-risk">Typical range</span>
+              <span class="spine-risk">Typical to modestly above (z about +0.8); APOA5 marker CG</span>
             </div>
             <div class="trait-content">
               <h3 class="trait-title">Triglycerides</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+                  <div class="narrative-kicker">GWAS Summary</div>
                   <div class="narrative-text">
-                    <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.90, 82nd percentile, from 71 of the study's 172 triglyceride loci. Without its strongest locus (APOA5) the score is z +0.01, so the whole upward lean comes from that one region. Inside the typical range, but it deserves little weight.</p>
-                    <p>At the APOA5 marker rs964184 you carry one C and one G. The C allele lowers VLDL cholesterol in a large British study; G is the other, triglyceride-raising variant, with frequency 0.20 in the reference.</p>
+                    <p>Triglycerides are 40-60% heritable. <em>APOA5</em> is the dominant common locus, followed by <em>GCKR</em>, <em>APOC3</em>, <em>LPL</em> and <em>MLXIPL</em>. Diet, alcohol and body weight interact strongly with them.</p>
                   </div>
                 </div>
-                <div class="zstrips">
-                  <div class="zstrip">
-                    <div class="zstrip-name"><span>Triglycerides</span><span>z +0.90 · 82nd percentile · 71 loci</span></div>
-                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:50.2%;color:var(--blue)" title="without the strongest locus: z +0.01"></span><span class="zstrip-dot" style="left:65.0%;background:var(--blue)" title="z +0.90"></span></div>
+                <div class="zstrip">
+                    <div class="zstrip-name"><span>Triglycerides</span><span>z about +0.8 · typical to modestly above · 718 loci</span></div>
+                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:57.0%;color:var(--blue)" title="without the strongest locus: z +0.42"></span><span class="zstrip-dot" style="left:62.8%;background:var(--blue)" title="z about +0.8"></span></div>
                   </div>
-                  <div class="zstrip-scale"><span>lower than typical</span><span>typical Tuscan (TSI) range</span><span>higher than typical</span></div>
+                  <div class="zstrip-scale"><span>lower than typical</span><span>typical pooled-reference range</span><span>higher than typical</span></div>
                   <div class="zstrip-key">Filled dot: your score. Hollow ring: your score without its strongest single locus.</div>
+                
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
+                  <div class="narrative-text">
+                    <p><strong>Markers:</strong> At the APOA5 marker rs964184 you carry one C and one G. The C allele lowers VLDL cholesterol in a large British study; G is the other, triglyceride-raising variant, with frequency 0.20 in the reference.</p>
+                    <p><strong>Centred score (Pan-UKB European study, pooled Tuscan, Iberian and Utah-European reference):</strong> between typical and modestly above average, near the upper edge of the typical range (z about +0.8; the best estimate is in the above-average band, but the range across our checks runs from about the 60th to the 89th percentile with the pooled reference; the low end comes from leaving out markers whose strand is ambiguous). The lean comes from a small number of strong loci, not from a broad tilt: the 46 best-supported loci contribute more than the whole score, while counting triglyceride-raising alleles without weighting them gives a typical result.</p>
+                    <p><strong>Coverage:</strong> the 718 scored loci capture roughly 40% of the signal we could find in the study; the rest had no usable marker or stand-in on your file, or would have double-counted a neighbouring signal. This is a partial, common-variant score (Quality notes 4 and 5).</p>
+                  </div>
                 </div>
                 <div class="marker-votes">
                   <div class="marker-tag-grid">
@@ -771,11 +923,25 @@
                 <div class="narrative-unit narrative-unit--deep">
                   <div class="narrative-kicker">Deeper Analysis</div>
                   <div class="narrative-text">
-                    <p>Blood triglycerides depend heavily on weight, alcohol, refined carbohydrate and fitness, and a fasting lipid panel measures your real level. The gene score only shifts the starting point, and here it barely moves from typical.</p>
+                    <p>Blood triglycerides depend heavily on weight, alcohol, refined carbohydrate and fitness, and a fasting lipid panel measures your real level. The gene score only shifts the starting point, and here it sits between typical and modestly above.</p>
                     <p>Your HDL score is also typical (z +0.08). At the CETP marker rs5882 you are AG; the A allele lowers HDL in the catalog (checked) and is the common one here (frequency 0.66).</p>
+                    <p>An earlier version of this card (Tuscan reference, 71 loci) found z about +0.9 and also traced the lean to the APOA5 region, so the two analyses agree. Because the result rests on a few loci, we describe it as typical to modestly above average, not as a stable high percentile.</p>
+                    <p>Compared with your brother, scored on exactly the same 718 loci, your raw triglyceride index is 1.27 units higher. This is a difference in genetic index in the study's own units, not in measured triglycerides; raw differences cannot be compared between traits and have no percentile attached.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> Triglyceride score from study GCST90019523 (PubMed 33462484), 71 loci scored; APOA5 rs964184 and CETP rs5882 directions checked against catalog rows.</p>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Biological Mechanisms</div>
+                  <div class="narrative-text">
+                    <p><em>APOA5</em> sits in a gene cluster on chromosome 11 (with <em>APOC3</em>, <em>APOA4</em> and <em>APOA1</em>) that controls how quickly triglyceride-rich particles are cleared: APOA5 activates lipoprotein lipase, the enzyme that removes triglycerides from the blood, while APOC3 restrains it. <em>GCKR</em> P446L makes glucokinase regulatory protein less able to restrain hepatic glucose use, boosting fat synthesis in the liver.</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Interpretation &amp; Limits</div>
+                  <div class="narrative-text">
+                    <p>A fasting lipid panel is the real test. The score is a position in a pooled European reference, not a predicted triglyceride level, and a partial one that rests on a few strong loci.</p>
+                    <p><strong>Evidence:</strong> Triglyceride score from Pan-UKB (European, both sexes, phenotype 30870), 718 loci scored (Quality notes 4 and 5); APOA5 rs964184 and CETP rs5882 directions checked against catalog rows.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -788,7 +954,13 @@
               <h3 class="trait-title">Coronary Artery Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Coronary artery disease is moderately heritable and highly polygenic; 9p21 and lipid-related genes are well-known contributors.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.61, 27th percentile, across 83 loci. You carry 73 risk alleles against 79.4 expected. Without the strongest locus (LRP1) the score is z -0.46. No single locus dominates, and the whole picture sits in the typical range.</p>
                     <p>The best-known coronary locus, 9p21, is heterozygous in you (rs1333049 CG), so you carry one copy of the common risk allele at about the level expected for people of European descent.</p>
@@ -816,7 +988,20 @@
                     <p>Inherited risk is only part of coronary disease. Blood pressure, smoking, LDL, diabetes and activity usually matter more, and your LDL, HDL and triglyceride scores are all in the typical range. A normal genetic score is no reason to skip routine checks.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog coronary scores (83 loci, TSI-centred); 9p21 direction from the literature, not re-checked.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Cholesterol-carrying particles enter the artery wall and drive inflammation and plaque growth.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Blood pressure, LDL, smoking, diabetes and activity matter and can be changed.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog coronary scores (83 loci, TSI-centred); 9p21 direction from the literature, not re-checked.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -829,7 +1014,13 @@
               <h3 class="trait-title">Atrial Fibrillation</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Atrial fibrillation is polygenic, with the strongest common signal near PITX2.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.40, 66th percentile, across 75 loci. You carry 73 risk alleles against 62 expected, but two large loci offset them: you carry no risk T at KCNN3 (rs13376333, OR 1.52) and no risk allele at the 4q25 locus near PITX2 (rs6843082). Without KCNN3 the score is z +1.04.</p>
                     <p>So the score is more sensitive than it looks: many small risk alleles are being held down by two large protective findings. The KCNN3 result comes from a modest study (1,335 cases), which adds uncertainty.</p>
@@ -861,7 +1052,20 @@
                     <p>Atrial fibrillation becomes more likely with age, high blood pressure, sleep apnoea, heavy drinking and excess weight, and these outweigh the genetic part for most people. An irregular pulse, palpitations or unexplained breathlessness are worth a check whatever any score says.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog atrial fibrillation scores (75 loci, TSI-centred); KCNN3 direction checked against the catalog.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>PITX2 helps set the electrical identity of the atria; altered activity can favour an irregular rhythm.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A score does not detect an arrhythmia. Palpitations or an irregular pulse need an ECG.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog atrial fibrillation scores (75 loci, TSI-centred); KCNN3 direction checked against the catalog.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -874,7 +1078,13 @@
               <h3 class="trait-title">Stroke</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Stroke has a modest genetic component and covers several different diseases.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.29, 39th percentile, across 15 loci. You carry 8 risk alleles against 10.5 expected. Without the strongest locus (SERPINA1) the score is z -0.66. No locus stands out, and the score is slightly low.</p>
                     <p>You carry no risk T allele at the 4q25 locus (rs2200733), which also affects atrial fibrillation, a leading cause of stroke.</p>
@@ -902,7 +1112,20 @@
                     <p>Stroke risk is dominated by blood pressure, atrial fibrillation, smoking and diabetes. Fifteen loci is a thin base for a polygenic score, so treat it as a rough ranking.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog stroke scores (15 loci, TSI-centred).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Most strokes are clots linked to atherosclerosis, small-vessel disease or the heart; others are bleeds.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Blood pressure control is far more informative than this score.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog stroke scores (15 loci, TSI-centred).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -915,7 +1138,13 @@
               <h3 class="trait-title">Blood Clots (Venous Thrombosis)</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Venous thrombosis is heritable; Factor V Leiden, prothrombin G20210A and ABO blood group are known factors.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.34, 37th percentile, across 12 loci. You carry 7 risk alleles against 6.4 expected. Without the strongest locus (ABO) the score is z +0.21, so it is effectively typical.</p>
                     <p>The two best-known inherited clotting variants are absent. Factor V Leiden (rs6025) is CC, so you have no copy of the T allele, which raises venous clot risk in the catalog and is very rare in the reference (frequency 0.00). The prothrombin variant (rs1799963) is GG, the common genotype.</p>
@@ -955,7 +1184,20 @@
                     <p>Most blood clots are driven by circumstances such as surgery, long immobility, injury, cancer, hormones and age. A negative result for the two major variants lowers the genetic part, but a low-pass sequencing file is not a clinical test, so a prior clot or a close relative with one is a reason to ask about proper testing.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog VTE scores (12 loci, TSI-centred); rs6025 direction checked against the catalog; prothrombin direction from the literature.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>These variants shift the balance of clotting proteins towards clot formation.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Rare deficiencies are not assessed. Tell a doctor about family or personal clot history.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog VTE scores (12 loci, TSI-centred); rs6025 direction checked against the catalog; prothrombin direction from the literature.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -971,7 +1213,13 @@
               <h3 class="trait-title">Type 2 Diabetes</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Type 2 diabetes is polygenic, with TCF7L2 the best-known common locus.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.03, 49th percentile, across 129 loci. You carry 132 risk alleles against 128.5 expected. Without the strongest locus (PTH1R) the score is z +0.53, so it is typical either way.</p>
                     <p>The single best-known diabetes gene, TCF7L2 (rs7903146), is heterozygous: you carry one copy of the T risk allele, about 1.36 times the odds per copy in a study of 61,714 European cases. The reference frequency is 0.37, so one copy is close to what is expected.</p>
@@ -1003,32 +1251,51 @@
                     <p>Type 2 diabetes is shaped far more by weight, waist size, activity, diet and age than by genes. A typical score does not lower the value of a fasting glucose or HbA1c check, which is the real test.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog type 2 diabetes scores (129 loci, TSI-centred, complication studies removed); rs7903146 direction checked against the catalog.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Many risk variants impair insulin secretion; others act through insulin resistance.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Fasting glucose or HbA1c measures your current state. Weight and activity strongly change risk.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog type 2 diabetes scores (129 loci, TSI-centred, complication studies removed); rs7903146 direction checked against the catalog.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
           <div class="trait-row" id="n_bmi">
             <div class="trait-spine" style="color:var(--blue)">
               <span class="spine-dot"></span><span class="spine-line"></span>
-              <span class="spine-risk">Typical range</span>
+              <span class="spine-risk">Broadly average, method-sensitive; one FTO risk copy</span>
             </div>
             <div class="trait-content">
               <h3 class="trait-title">Body Mass Index &amp; Weight Tendency</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+                  <div class="narrative-kicker">GWAS Summary</div>
                   <div class="narrative-text">
-                    <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.15, 44th percentile, across 366 of the study's 443 loci. Without its strongest locus the score is z +0.04. This is a typical profile.</p>
-                    <p>At FTO (rs9939609) you carry one copy of the BMI-raising A allele, worth about 0.33 BMI units per copy in a study of 32,387 Europeans. That is exactly what is expected at a frequency of 0.46, and it is a small effect, around a kilogram or so in body weight for an average-height adult.</p>
+                    <p>BMI is 40-70% heritable. <em>FTO</em> and <em>MC4R</em> are the strongest common loci in Europeans, and their effects are modifiable by physical activity.</p>
                   </div>
                 </div>
-                <div class="zstrips">
-                  <div class="zstrip">
-                    <div class="zstrip-name"><span>Body mass index</span><span>z -0.15 · 44th percentile · 366 loci</span></div>
-                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:50.7%;color:var(--blue)" title="without the strongest locus: z +0.04"></span><span class="zstrip-dot" style="left:47.5%;background:var(--blue)" title="z -0.15"></span></div>
+                <div class="zstrip">
+                    <div class="zstrip-name"><span>Body mass index</span><span>z about 0 · broadly average, not settled · 940 loci</span></div>
+                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:52.3%;color:var(--blue)" title="without the strongest locus: z +0.14"></span><span class="zstrip-dot" style="left:49.3%;background:var(--blue)" title="z about 0"></span></div>
                   </div>
-                  <div class="zstrip-scale"><span>lower than typical</span><span>typical Tuscan (TSI) range</span><span>higher than typical</span></div>
+                  <div class="zstrip-scale"><span>lower than typical</span><span>typical pooled-reference range</span><span>higher than typical</span></div>
                   <div class="zstrip-key">Filled dot: your score. Hollow ring: your score without its strongest single locus.</div>
+                
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
+                  <div class="narrative-text">
+                    <p><strong>Markers:</strong> At FTO (rs9939609) you carry one copy of the BMI-raising A allele, worth about 0.33 BMI units per copy in a study of 32,387 Europeans. That is exactly what is expected at a frequency of 0.46, and it is a small effect, around a kilogram or so in body weight for an average-height adult.</p>
+                    <p><strong>Centred score (Pan-UKB European study, pooled Tuscan, Iberian and Utah-European reference):</strong> broadly average at our best estimate (z about 0), but not settled, so we give no percentile band. The result is the net of two groups of loci pulling in opposite directions: the best-supported group (544 loci read directly or closely stood in for) leans below average, while the 396 looser stand-in loci lean above it. Depending on how looser stand-ins are treated, the estimate ranges from about the 12th to about the 48th percentile of the reference. No single chromosome drives it.</p>
+                    <p><strong>Coverage:</strong> the 940 scored loci capture roughly 54% of the signal we could find in the study; the rest had no usable marker or stand-in on your file, or would have double-counted a neighbouring signal. This is a partial, common-variant score (Quality notes 4 and 5).</p>
+                  </div>
                 </div>
                 <div class="marker-votes">
                   <div class="marker-tag-grid">
@@ -1045,10 +1312,24 @@
                 <div class="narrative-unit narrative-unit--deep">
                   <div class="narrative-kicker">Deeper Analysis</div>
                   <div class="narrative-text">
-                    <p>Gene scores explain only a modest share of differences in body weight. Food environment, sleep, activity and medicines count for much more, and a typical score means your genes are not pushing hard in either direction.</p>
+                    <p>Gene scores explain only a modest share of differences in body weight. Food environment, sleep, activity and medicines count for much more, and this score does not show your genes pushing clearly in either direction.</p>
+                    <p>An earlier version of this card (Tuscan reference, 366 loci) put the score at z -0.15, in the typical range. The new analysis agrees on the middle but shows that it depends on how looser stand-in loci are treated, so we no longer present BMI as a firm typical result.</p>
+                    <p>Compared with your brother, scored on exactly the same 940 loci, your raw BMI index is 0.10 units lower. This is a difference in genetic index in the study's own units, not in measured weight or BMI; raw differences cannot be compared between traits and have no percentile attached.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> BMI score from study GCST90255621 (PubMed 36581621), 366 loci scored; FTO direction checked against the catalog; MC4R direction from the literature.</p>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Biological Mechanisms</div>
+                  <div class="narrative-text">
+                    <p><em>FTO</em> variants alter the expression of <em>IRX3</em> and <em>IRX5</em> in fat precursor cells, shifting how fat cells store energy; <em>MC4R</em> is a hypothalamic receptor that controls appetite.</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">Interpretation &amp; Limits</div>
+                  <div class="narrative-text">
+                    <p>The centred score covers common variants only and is a position in a pooled European reference, not a predicted BMI; here it does not even settle which side of average it lies on. Waist circumference and weight over time are better guides than genetics.</p>
+                    <p><strong>Evidence:</strong> BMI score from Pan-UKB (European, both sexes, phenotype 21001), 940 loci scored (Quality notes 4 and 5); FTO direction checked against the catalog; MC4R direction from the literature.</p>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -1061,7 +1342,13 @@
               <h3 class="trait-title">Gout</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Blood urate and gout are strongly influenced by urate transporter genes such as SLC2A9 and ABCG2.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.72, 24th percentile, across 64 loci. You carry 47 risk alleles against 50.5 expected. Without the strongest locus (SLC22A11) the score is z -0.28. It leans a little low but stays inside the typical range.</p>
                     <p>You carry no risk allele at SLC22A11 or GCKR, the two largest contributions. At SLC2A9 you carry one copy of the A allele, which lowers gout risk (OR 0.71).</p>
@@ -1097,7 +1384,20 @@
                     <p>Gout depends heavily on uric acid, which rises with alcohol (beer especially), sugary drinks, weight, some diuretics and reduced kidney function. A serum uric acid test is the direct measure; the gene score only nudges the starting point.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog gout scores (64 loci, TSI-centred).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>These transporters govern how much urate the kidneys and gut remove.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A blood urate test and symptoms matter more than the score.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog gout scores (64 loci, TSI-centred).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1110,7 +1410,13 @@
               <h3 class="trait-title">Fatty Liver</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Fatty liver is influenced by variants in PNPLA3 and TM6SF2 among others.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.59 across only 3 loci, so no tier is given. The score is too thin to rank.</p>
                     <p>The best-known fatty liver gene, PNPLA3, is covered by a nearby marker (rs2896019), where you are TT and carry no risk G allele. That marker raises fatty liver risk in Japanese studies and cirrhosis in Europeans in the catalog (both checked). At GCKR you carry no risk T allele, and at TM6SF2 you carry no risk T allele either.</p>
@@ -1142,7 +1448,20 @@
                     <p>Weight, waist size, diabetes and alcohol drive fatty liver far more than genes. The reassuring genotypes above cannot replace a liver blood test or ultrasound if your doctor suggests one.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog fatty liver scores (3 loci); PNPLA3 proxy direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>These variants affect how liver cells release stored fat.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Weight, alcohol and metabolic health dominate; liver tests or ultrasound assess the liver itself.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog fatty liver scores (3 loci); PNPLA3 proxy direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1155,7 +1474,13 @@
               <h3 class="trait-title">Chronic Kidney Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Kidney function is polygenic; UMOD is a well-known locus.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -1.04 across only 7 loci, so no tier is given. Without the strongest locus (UMOD) it is z -0.42.</p>
                     <p>At UMOD you carry one copy of the common risk G allele (frequency 0.84), which is typical. You carry no risk allele at PRKAG2 or at the uric-acid transporter gene ABCG2.</p>
@@ -1187,7 +1512,20 @@
                     <p>Kidney health is best tracked with blood creatinine (eGFR) and a urine albumin test, especially if you have high blood pressure or diabetes. Seven loci is too few for a meaningful polygenic score.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog chronic kidney disease scores (7 loci).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>UMOD encodes uromodulin, made in the kidney tubules and linked to salt handling.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Creatinine-based eGFR and urine albumin are the actual tests.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog chronic kidney disease scores (7 loci).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1200,7 +1538,13 @@
               <h3 class="trait-title">Folate &amp; Homocysteine (MTHFR)</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>MTHFR variants such as C677T are common and modestly affect homocysteine.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> rs1801133 (MTHFR C677T) is GA, so you carry one copy of the A allele, which raises homocysteine in the blood. In 44,147 Europeans the effect was about 0.16 units per copy. The A allele has frequency 0.47 in the reference, so one copy is close to the middle of the range.</p>
                     <p>This is a very common variant and the heterozygous effect is small. The only way to know your homocysteine is a blood test.</p>
@@ -1229,7 +1573,20 @@
                     <p>Heterozygous MTHFR is not a reason to change your diet or take supplements by itself. Homocysteine depends on folate, B12 and B6 intake, kidney function and age. If a test ever showed a high level, your doctor would look at those first.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1801133 direction checked against the catalog (homocysteine, European study).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>A less heat-stable enzyme converts folate more slowly, mainly when folate intake is low.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Common variants are not a diagnosis; routine MTHFR testing is generally not advised.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1801133 direction checked against the catalog (homocysteine, European study).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1242,7 +1599,13 @@
               <h3 class="trait-title">Gallstones</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Gallstones are heritable, with ABCG8 the strongest common locus.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +1.67, 95th percentile, across 11 loci, and still z +1.45 without the strongest locus. The score is made of many tiny contributions, none above about +0.16, so it is a modest lean, not a strong signal.</p>
                     <p>The largest piece is ABCG8 (rs4245791), where you carry two copies of the risk T allele (OR 1.28, a common variant with frequency 0.68). Several other contributions come from not carrying the rarer, slightly protective alleles.</p>
@@ -1278,7 +1641,20 @@
                     <p>Gallstones are driven mostly by age, sex (more common in women), obesity, rapid weight loss and family history. A modest genetic lean changes little. Sudden severe pain under the right ribs, especially after a fatty meal, or fever with jaundice, needs medical attention whatever the score.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog gallstone scores (11 loci, TSI-centred); not individually re-checked against catalog rows beyond the score table.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>ABCG5/G8 pumps cholesterol into bile; excess cholesterol can crystallise into stones.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Weight, rapid weight loss, age and diet also matter. Few loci are scored.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog gallstone scores (11 loci, TSI-centred); not individually re-checked against catalog rows beyond the score table.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1294,7 +1670,13 @@
               <h3 class="trait-title">Alzheimer's Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Late-onset Alzheimer's disease is heritable, with APOE the largest common factor.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -1.68, 5th percentile, across 33 loci, and still z -2.12 without its strongest locus. The pull is broad: the three largest single contributions are all small (about -0.13 to -0.19). A low score here means fewer common risk variants than a typical person, not protection.</p>
                     <p>This score does <em>not</em> include APOE itself, because rs429358 is missing from your file (see the LDL &amp; APOE card for how that was handled). The rare TREM2 R47H variant, which roughly doubles risk, is absent.</p>
@@ -1339,7 +1721,20 @@
                     <p>Whether to learn more about APOE is your own decision; this guide does not push either way.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog Alzheimer scores (33 loci, TSI-centred); TREM2, CR1, PICALM, SORL1 and TOMM40 directions checked against catalog rows; APOE itself not assessable (rs429358 missing).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Pathways include amyloid handling, immune cells in the brain (TREM2) and lipid transport.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>APOE status is unresolved here, so a polygenic score without it says little about overall risk.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog Alzheimer scores (33 loci, TSI-centred); TREM2, CR1, PICALM, SORL1 and TOMM40 directions checked against catalog rows; APOE itself not assessable (rs429358 missing).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1352,7 +1747,13 @@
               <h3 class="trait-title">Parkinson's Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Parkinson's disease is mostly multifactorial; SNCA, LRRK2 and GBA1 are important genes.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.96, 83rd percentile, across 22 loci (you carry 22 risk alleles against 19 expected). Without the strongest locus the score is z +1.56, so it is stronger without it, because the strongest locus is protective for you.</p>
                     <p>At SNCA (rs356182) you are AA and carry no risk G allele (OR 1.33 in a 20,184-case study). Against that, the 17q21 region (near MAPT and CRHR1) shows risk alleles carried twice at two nearby markers. Variants in that region travel together, so the score may count that one signal twice.</p>
@@ -1393,7 +1794,20 @@
                     <p>The risk alleles in the 17q21 region are the common version in Europeans, so carrying them says little. Parkinson's is mostly sporadic, and the rare high-risk variants (LRRK2, GBA) that matter most in families with several cases cannot be assessed from this file. If a close relative had early-onset Parkinson's, ask about proper testing.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog Parkinson scores (22 loci, TSI-centred); SNCA direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Alpha-synuclein build-up and impaired cellular waste clearance damage dopamine neurons.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Key rare variants are not assessed, so this cannot exclude genetic risk.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog Parkinson scores (22 loci, TSI-centred); SNCA direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1406,7 +1820,13 @@
               <h3 class="trait-title">Depression</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Depression is moderately heritable and involves very many variants of tiny effect.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.41, 34th percentile, across 12 loci. Without the strongest locus the score is z -0.86. Nothing stands out, and the score sits inside the typical range.</p>
                     <p>The 12 loci come from several overlapping psychiatric studies (depression, bipolar and related conditions), so this is a loose ranking at best.</p>
@@ -1426,7 +1846,20 @@
                     <p>Genetic scores for depression have very little predictive power, and life events, sleep, health, relationships and circumstances matter far more. If you ever feel low for weeks, a doctor or counsellor is the right place to start, whatever any score says.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog depression scores (12 loci, TSI-centred).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Implicated genes act mainly in brain synapses and development.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Scores have little predictive value for a person. Mood symptoms deserve care whatever the score.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog depression scores (12 loci, TSI-centred).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1439,7 +1872,13 @@
               <h3 class="trait-title">Bipolar Disorder</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Bipolar disorder is highly heritable and highly polygenic.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +1.64, 95th percentile, across 19 loci. Without the strongest locus it is z +1.12. That makes it one of the higher scores in this guide, but it comes from many small effects, none above about +0.12.</p>
                     <p>The main contributions are lacking the common, slightly protective C allele at KDM3B (OR 0.92), and one risk allele each at TENM4 and MAD1L1.</p>
@@ -1459,7 +1898,20 @@
                     <p>Bipolar disorder is strongly heritable, but a polygenic score over 19 loci cannot diagnose or forecast it. Most people with a similar score never develop it, and many people who do have an unremarkable score. If you or a relative noticed marked mood swings, sleeplessness with high energy, or depression that alternates with it, a doctor is the person to talk to.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog bipolar scores (19 loci, TSI-centred); this tier rests on small contributions across many loci.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Signals include genes for neuronal calcium channels and synaptic signalling.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A score cannot diagnose or rule out the disorder; most people with a high score never develop it.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog bipolar scores (19 loci, TSI-centred); this tier rests on small contributions across many loci.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1472,7 +1924,13 @@
               <h3 class="trait-title">Schizophrenia</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Schizophrenia is highly heritable and highly polygenic.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.86, 81st percentile, across 112 loci. Without the strongest locus it is z +0.65. Inside the typical range, spread over many tiny effects.</p>
                   </div>
@@ -1491,7 +1949,20 @@
                     <p>Schizophrenia genetics is very polygenic, and a score like this has little power to say anything about one person. Early signs matter more than any genetic result.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog schizophrenia scores (112 loci, TSI-centred, European studies of 3,000+ people).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Signals point to synaptic function and immune-related regions including the MHC.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A score has no diagnostic value on its own.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog schizophrenia scores (112 loci, TSI-centred, European studies of 3,000+ people).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1504,7 +1975,13 @@
               <h3 class="trait-title">Migraine</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Migraine is common, heritable and polygenic.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.08, 47th percentile, across 24 loci. The score is right in the middle.</p>
                   </div>
@@ -1523,7 +2000,20 @@
                     <p>Migraine has a clear genetic component, but triggers such as sleep, stress, hormones, alcohol and skipped meals decide most attacks. Your score does not point either way.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog migraine scores (24 loci, TSI-centred).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Both blood vessel and nerve signalling pathways are involved.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Diagnosis rests on symptoms; triggers vary between people.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog migraine scores (24 loci, TSI-centred).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1536,7 +2026,13 @@
               <h3 class="trait-title">Restless Legs</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Restless legs syndrome has well-replicated loci including MEIS1 and BTBD9.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.78 across only 3 loci, so no tier is given. Two of the three, however, are the best-known restless-legs genes and both carry risk alleles in you.</p>
                     <p>You carry two risk A alleles at BTBD9 (OR 1.55, the common form with frequency 0.70) and one risk C at MEIS1 (OR 1.60, frequency 0.29). At PTPRD you carry none.</p>
@@ -1572,7 +2068,20 @@
                     <p>Restless legs often relates to low iron stores, certain medicines, pregnancy and kidney problems, so a doctor will usually check iron if it is troublesome. Three loci cannot give a reliable ranking, but the BTBD9 and MEIS1 results would fit a tendency if you have symptoms.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog restless-legs scores (3 loci); no direction labels were re-checked beyond the score table.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Brain iron handling and dopamine signalling are thought to be involved.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Very few loci are scored. Ferritin is worth checking if symptoms occur.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog restless-legs scores (3 loci); no direction labels were re-checked beyond the score table.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1582,7 +2091,13 @@
               <h3 class="trait-title">Amyotrophic Lateral Sclerosis</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>ALS has rare high-impact variants and a smaller common-variant component, including C9orf72 and UNC13A.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.67 across only 6 loci, so no tier is given. Without the strongest locus (rs3849942) the score is z +0.20, so most of the positive tilt comes from that one locus. The Iberian reference gives z +0.72 (without top locus +0.11).</p>
                     <p>At the strongest locus, rs3849942 in the C9orf72 region, you carry one risk T (OR 2.16, frequency 0.27). You carry two risk C at UNC13A and two risk T at CAMK1G, and none at SUSD2, TIAM1 or KRT18P55.</p>
@@ -1630,7 +2145,20 @@
                     <p>ALS (amyotrophic lateral sclerosis) is rare, and a six-SNP common-variant score only shows where you sit against a reference population: it is not a diagnosis and cannot rule anything out. A consumer genotyping file cannot read the C9orf72 repeat expansion (rs3849942 only tags the background haplotype) or rare high-impact variants in SOD1, TARDBP, FUS, NEK1 and TBK1. If a close relative has had ALS or frontotemporal dementia, clinical genetic counselling is the right next step, whatever this score says.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog ALS scores (6 loci, strand concordance checked, HLA excluded); no direction labels were re-checked beyond the score table.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Motor neurons are damaged through problems with RNA processing and protein clearance.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>The absolute risk is low, and this file cannot detect the C9orf72 repeat expansion.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog ALS scores (6 loci, strand concordance checked, HLA excluded); no direction labels were re-checked beyond the score table.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1646,7 +2174,13 @@
               <h3 class="trait-title">Age-Related Macular Degeneration</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Macular degeneration is strongly influenced by CFH and ARMS2/HTRA1.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.63, 27th percentile, across 16 loci. Without the strongest locus (HTRA1) the score is z -0.25. Typical.</p>
                     <p>At the HTRA1-region variant rs3793917 you carry no copy of the risk G allele (OR 3.4, frequency 0.17), the largest single contribution and a protective one for you. At CFHR5 and CFH you carry one risk copy each where roughly 1.5 to 1.8 are typical, which pulls the score down slightly.</p>
@@ -1682,7 +2216,20 @@
                     <p>Smoking is the main modifiable factor; regular eye checks after 50 are the best protection. The 10q26 region (ARMS2/HTRA1), a strong AMD signal, enters the score through a single HTRA1-region variant (rs3793917), where no risk allele is carried.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog AMD scores (16 loci, TSI-centred); HTRA1 and CFHR5 directions checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Complement activation and ageing damage the tissue supporting the central retina.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Not smoking and regular eye checks later in life are what you can act on.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog AMD scores (16 loci, TSI-centred); HTRA1 and CFHR5 directions checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1695,7 +2242,13 @@
               <h3 class="trait-title">Glaucoma</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Glaucoma is heritable and polygenic.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.01, 50th percentile, across 21 loci. An earlier version was inflated by a pigmentary-glaucoma row, which has been removed. Typical.</p>
                   </div>
@@ -1714,7 +2267,20 @@
                     <p>Glaucoma has few early symptoms, so regular eye pressure checks matter, especially with a family history or age over 40.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog glaucoma scores (21 loci after removing a pigmentary-glaucoma row, TSI-centred).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Damage to the optic nerve is often linked to raised eye pressure.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>It can be silent, so eye examinations matter more than the score.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog glaucoma scores (21 loci after removing a pigmentary-glaucoma row, TSI-centred).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1730,7 +2296,13 @@
               <h3 class="trait-title">Prostate Cancer</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Prostate cancer is among the more heritable cancers.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.54, 29th percentile, across 115 loci (6 on chromosome X, scored as a single copy). You carry 107 risk alleles against 109 expected. Without the strongest locus (8q24) the score is z -0.25. The score is typical and slightly low.</p>
                     <p>The largest single signals mostly come out in your favour: you carry no risk allele at the main 8q24 markers (rs6983267, rs1447295, rs16901979) or at the NKX3-1 and HNF1B markers (rs1512268, rs4430796). Against that, you carry the common risk alleles at THADA and PEX14 twice.</p>
@@ -1778,7 +2350,20 @@
                     <p>Family history (a father or brother with prostate cancer) and age matter far more than this score. Rare high-risk variants such as those in BRCA2 or HOXB13 cannot be assessed from this file. Decisions about PSA testing are for you and your doctor, and a typical score does not replace ordinary age-based advice.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog prostate scores (115 loci, TSI-centred, X scored as one copy); directions for 8q24, HNF1B and KLK3 checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Variants include the 8q24 region and genes affecting cell growth and hormone signalling.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Rare BRCA2 and HOXB13 variants are not assessed. Discuss screening with a doctor, considering family history.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog prostate scores (115 loci, TSI-centred, X scored as one copy); directions for 8q24, HNF1B and KLK3 checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1791,7 +2376,13 @@
               <h3 class="trait-title">Colorectal Cancer</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Colorectal cancer has a polygenic part and rare high-risk syndromes.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.70, 76th percentile, across 44 loci. Without the strongest locus (EIF3H) the score is z +0.24. It leans slightly high but stays inside the typical range.</p>
                     <p>You carry one copy of the risk C allele at EIF3H (rs16892766, OR 1.26, a variant carried by about 15% of people) and two copies of the common risk A allele at SMAD7. At the 8q24 marker rs6983267 you are TT, which is the lower-risk form for colorectal cancer.</p>
@@ -1835,7 +2426,20 @@
                     <p>Screening by colonoscopy or stool testing at the ages your national programme recommends is the most effective step for everyone, whatever the score. Inherited syndromes such as Lynch syndrome cannot be assessed from this file, so a family history of bowel or womb cancer at young ages is a reason to ask about proper testing.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog colorectal scores (44 loci, TSI-centred); SMAD7, 8q24, 11q23 and GREM1 directions checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Variants affect growth signalling in the bowel lining, such as the TGF-beta and Wnt pathways.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Lynch syndrome is not assessed. Follow recommended screening regardless of the score.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog colorectal scores (44 loci, TSI-centred); SMAD7, 8q24, 11q23 and GREM1 directions checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1848,7 +2452,13 @@
               <h3 class="trait-title">Lung Cancer</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Lung cancer risk is mostly environmental, with a modest genetic part (for example CHRNA5).</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -1.02, 15th percentile, across 13 loci. Without the strongest locus (TERT) the score is z -0.54. It is typical to slightly low.</p>
                     <p>You carry one copy of the risk A allele at the CHRNA5 and CHRNA3 locus on chromosome 15 (rs16969968 and rs1051730, the same signal). It raises lung cancer risk and makes heavy smoking more likely. At TERT you carry two copies of the lower-risk A allele.</p>
@@ -1885,7 +2495,20 @@
                     <p>With Iberian frequencies instead of Tuscan ones the score is z -1.24 (-0.74 without TERT), which would reach the favourable tier, so the Tuscan result sits just short of it.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog lung cancer scores (13 loci, TSI-centred); CHRNA5 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>CHRNA5 influences nicotine dependence and so smoking intensity.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Not smoking outweighs any genetic result.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog lung cancer scores (13 loci, TSI-centred); CHRNA5 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1898,7 +2521,13 @@
               <h3 class="trait-title">Melanoma (Skin Cancer)</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Melanoma risk involves pigmentation genes and genes for cell-cycle control.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +1.66, 95th percentile, across 27 loci, and still z +1.37 without the strongest locus. Many small contributions add up, and the largest ones are pigmentation genes.</p>
                     <p>The score is mainly capturing lighter pigmentation: HERC2 GG (OR 1.13), one risk A at TYR (OR 1.29), one risk T at STN1-SLK, and one low-tan T at IRF4. None of the seven MC1R red-hair variants on your file is present, but R151C is not on the file, so that part is incomplete.</p>
@@ -1943,7 +2572,20 @@
                     <p>High-risk melanoma genes such as CDKN2A cannot be assessed from this file.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog melanoma scores (27 loci, TSI-centred); TYR, ASIP and IRF4 directions checked against catalog rows; MC1R R151C not on file.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Less protective pigment allows more ultraviolet damage to DNA.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Rare CDKN2A variants are not assessed. Have changing moles examined.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog melanoma scores (27 loci, TSI-centred); TYR, ASIP and IRF4 directions checked against catalog rows; MC1R R151C not on file.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1956,7 +2598,13 @@
               <h3 class="trait-title">Gastric (Stomach) Cancer</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Common-variant risk for stomach cancer is modest and population-dependent.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> only one locus passes the European-study filters, so no score or tier is given. That locus is HNF1B (rs17138478), where you carry two copies of the common risk C allele (OR 1.44 for the intestinal type, frequency 0.88).</p>
                     <p>At PSCA (rs2294008) you are TT. The T allele is linked to gastric cancer in Japanese studies and to bladder cancer in Europeans, so its meaning for you is less certain.</p>
@@ -1980,7 +2628,20 @@
                     <p>Stomach cancer is driven mostly by long-term Helicobacter pylori infection, diet, smoking and age. One or two markers cannot rank anyone. Persistent indigestion, unexplained weight loss or black stools are reasons to see a doctor whatever your genes say.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog gastric cancer scores (1 locus passes filters); PSCA direction checked against catalog rows from Japanese and European studies.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Variants in genes such as PSCA affect the stomach lining; H. pylori is a major cause.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Only very few loci are scored. Testing for H. pylori matters when symptoms or family history exist.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog gastric cancer scores (1 locus passes filters); PSCA direction checked against catalog rows from Japanese and European studies.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -1993,7 +2654,13 @@
               <h3 class="trait-title">Thyroid Cancer</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Thyroid cancer has a notable heritable component.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.76 across only 6 loci, so no tier is given. You carry one copy of the risk allele at the two largest loci, STN1-SLK and FOXE1.</p>
                   </div>
@@ -2028,7 +2695,20 @@
                     <p>Thyroid cancer is uncommon and usually found as a painless neck lump, which is a reason to see a doctor whatever your genes. Six loci are too few to rank, so these results are shown as markers only.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog thyroid cancer scores (6 loci); FOXE1 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Loci near thyroid development genes such as FOXE1 are implicated.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Few loci are scored; a neck lump needs examination.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog thyroid cancer scores (6 loci); FOXE1 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2044,7 +2724,13 @@
               <h3 class="trait-title">Crohn's Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Crohn's disease is heritable, with NOD2 and IL23R prominent.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.04, 52nd percentile, across 123 loci. Without the strongest locus the score is z +0.35. It is right in the middle.</p>
                     <p>The big signals pull both ways. You carry one copy of the NOD2 risk allele at rs2076756 (OR 1.53) and two risk copies at IL23R rs7517847, but none at several other major loci (IPMK, ZMIZ1, and the ATG16L1 risk allele at rs2241880). The rare NOD2 R702W variant (rs2066844) is absent.</p>
@@ -2088,7 +2774,20 @@
                     <p>Smoking is a strong modifiable risk factor for Crohn's. Two other NOD2 variants (rs2066845 and rs2066847, which carry the highest risk) are not on your file, so a normal result here does not exclude NOD2-related disease. Persistent diarrhoea, blood in stool or weight loss are reasons to see a doctor whatever the score.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog Crohn's scores (123 loci, TSI-centred); ATG16L1 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Altered sensing of gut bacteria and immune signalling favour chronic inflammation.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Most carriers of risk variants stay healthy.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog Crohn's scores (123 loci, TSI-centred); ATG16L1 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2101,7 +2800,13 @@
               <h3 class="trait-title">Ulcerative Colitis &amp; Inflammatory Bowel Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Inflammatory bowel disease is polygenic, sharing many loci between its two forms.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.17, 57th percentile, across 164 loci. Without the strongest locus it is z -0.11. Typical.</p>
                     <p>The score mixes ulcerative colitis and general inflammatory bowel disease studies. You carry one copy of the NOD2 risk T at rs5743289 (OR 1.46) and two risk copies at RNF186, offset by no risk alleles at ZFP90 and FCGR2A.</p>
@@ -2141,7 +2846,20 @@
                     <p>Genes explain only part of IBD. Gut infection, antibiotics, smoking and diet also play a role. A typical score does not change the need to see a doctor about persistent bowel symptoms.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog IBD/ulcerative colitis scores (164 loci, TSI-centred).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>The gut barrier and immune regulation are central.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Persistent bowel symptoms need medical tests, whatever the score.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog IBD/ulcerative colitis scores (164 loci, TSI-centred).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2154,7 +2872,13 @@
               <h3 class="trait-title">Celiac Disease</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Celiac disease depends strongly on HLA-DQ2 and DQ8.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.32, 63rd percentile, across 18 loci. The score leaves out the HLA region, which is by far the most important part of celiac genetics, so the HLA stand-in markers below matter more.</p>
                     <p>At the DQ2.5-tagging marker rs2187668 you carry one copy of the tagging allele (the catalog links it to celiac disease, OR 6.2 in 4,533 cases). The DQ8-tagging marker rs7454108 shows none. Roughly a third of Europeans carry DQ2 or DQ8, and only a small share of them ever develop celiac disease.</p>
@@ -2190,7 +2914,20 @@
                     <p>Celiac disease needs DQ2 or DQ8, so people without either almost never get it; carrying one is common and far from sufficient. If you ever have symptoms, ask for celiac blood tests <em>before</em> cutting gluten, since going gluten-free first can hide the result. HLA stand-ins from a low-pass file are not a clinical HLA typing.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog celiac scores (18 loci, HLA excluded); rs2187668 direction checked against catalog rows; HLA tagging links from the literature.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>These HLA molecules present gluten fragments to immune cells.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Tagging markers are not HLA typing. Antibody tests while eating gluten are the next step if symptoms occur.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog celiac scores (18 loci, HLA excluded); rs2187668 direction checked against catalog rows; HLA tagging links from the literature.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2203,7 +2940,13 @@
               <h3 class="trait-title">Type 1 Diabetes</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Type 1 diabetes is strongly influenced by HLA, with INS and PTPN22 also important.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.06, 48th percentile, across 39 loci. An early version of this score was inflated by one locus (ABO) taken from a study of stomach autoantibodies in people who already have type 1 diabetes. That row has been removed, and the score is now typical.</p>
                     <p>The HLA stand-in marker rs9273363 shows no risk allele (CC), and at INS-IGF2 (rs1004446) you carry none of the risk G alleles (OR 1.40).</p>
@@ -2239,7 +2982,20 @@
                     <p>Type 1 diabetes usually appears in childhood or young adulthood and depends largely on HLA genes and immune triggers, so a typical adult score has little to tell. The usual signs (great thirst, weight loss, frequent urination) are worth a prompt visit to a doctor at any age.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog type 1 diabetes scores (39 loci after removing one autoantibody-level row; TSI-centred); the INS locus is represented by rs1004446, because the alternative marker rs689 is a strand-ambiguous A/T SNP whose direction could not be resolved safely; HLA stand-in direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>The immune system destroys the insulin-producing cells.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>The score uses stand-in markers and is not a screening test.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog type 1 diabetes scores (39 loci after removing one autoantibody-level row; TSI-centred); the INS locus is represented by rs1004446, because the alternative marker rs689 is a strand-ambiguous A/T SNP whose direction could not be resolved safely; HLA stand-in direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2252,7 +3008,13 @@
               <h3 class="trait-title">Rheumatoid Arthritis</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Rheumatoid arthritis involves HLA-DRB1 and PTPN22.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.30, 38th percentile, across 82 loci. Without the strongest locus the score is z +0.03. Typical.</p>
                     <p>The HLA stand-in marker rs6457617 is TT, two copies of the allele linked to rheumatoid arthritis (OR 2.36 in 1,860 cases), but it is the common version in Europeans (frequency 0.53). You carry no risk allele at TRAF1 or at the PTPN22 R620W variant (rs2476601), and two risk copies at STAT4.</p>
@@ -2292,7 +3054,20 @@
                     <p>Smoking is the best-known modifiable risk factor for rheumatoid arthritis. Persistent morning stiffness and swollen small joints are reasons to see a doctor early, because treatment works best when started soon.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog rheumatoid arthritis scores (82 loci, TSI-centred); rs2476601 and STAT4 directions checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Immune responses against modified proteins inflame the joints.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Diagnosis rests on symptoms, examination and antibodies.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog rheumatoid arthritis scores (82 loci, TSI-centred); rs2476601 and STAT4 directions checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2305,7 +3080,13 @@
               <h3 class="trait-title">Systemic Lupus Erythematosus</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Lupus is polygenic, with STAT4, IRF5 and HLA among known loci.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +1.49, 93rd percentile, across 44 loci, and z +0.67 without the strongest locus (STAT4). That makes it a moderate, somewhat fragile score driven by three loci.</p>
                     <p>You are TT at STAT4 (rs11889341), homozygous for the risk allele (OR 1.73 in 5,201 European cases; about 1 in 20 people share this genotype). You also carry one risk copy each at IRF5 (rs10488631, OR 1.92) and C1orf21 (rs10911628, OR 1.95, from a small study of 725 cases).</p>
@@ -2341,7 +3122,20 @@
                     <p>Lupus is about nine times more common in women than in men, so the practical chance for you is low even with an above-average score. Unexplained fever, joint pain with a facial rash, or sun-triggered rashes are the symptoms that would warrant a doctor's visit.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog lupus scores (44 loci, TSI-centred, multi-disease rows included); STAT4, IRF5 and C1orf21 directions checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Overactive interferon signalling and antibodies against the body's own material.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Much more common in women; a raised score in a man still means low absolute risk.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog lupus scores (44 loci, TSI-centred, multi-disease rows included); STAT4, IRF5 and C1orf21 directions checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2354,7 +3148,13 @@
               <h3 class="trait-title">Psoriasis</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Psoriasis is strongly heritable, with HLA-C the main locus.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +1.02, 85th percentile, across 43 loci, and z +0.65 without the strongest locus. That is a borderline moderate score: it only just clears the cut-offs (z 1.0, and 0.6 without the strongest locus), so read it as mildly above typical.</p>
                     <p>The score leaves out the HLA region, where the strongest psoriasis gene (HLA-C*06) sits. Its stand-in marker, rs10484554, shows no risk T allele (CC), which points the other way. Taken together, your real risk may be lower than the score suggests.</p>
@@ -2391,7 +3191,20 @@
                     <p>With Iberian frequencies instead of Tuscan ones the score is z +0.88 (+0.57 without the strongest locus), just under the moderate cut-offs, so treat the tier as borderline.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog psoriasis scores (43 loci, HLA excluded); rs10484554 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>IL-23 and Th17 immune signalling speed skin cell turnover.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>HLA itself is not typed here.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog psoriasis scores (43 loci, HLA excluded); rs10484554 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2404,7 +3217,13 @@
               <h3 class="trait-title">Multiple Sclerosis</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Multiple sclerosis involves HLA-DRB1 and many immune genes.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.83, 80th percentile, across 92 loci. Typical, spread across many tiny effects.</p>
                     <p>The score excludes the HLA region, home of the strongest MS gene (HLA-DRB1*15:01). Its stand-in marker, rs3135388, shows no risk A allele (GG; OR 2.75 in 2,624 cases), so that major risk factor looks absent.</p>
@@ -2436,7 +3255,20 @@
                     <p>MS risk also depends on vitamin D status, smoking, Epstein-Barr infection and where you grew up. Persistent numbness, vision loss in one eye or balance problems should be checked promptly.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog MS scores (92 loci, HLA excluded); rs3135388 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Immune cells attack the myelin around nerve fibres.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Low absolute risk; infections and vitamin D also play a part.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog MS scores (92 loci, HLA excluded); rs3135388 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2449,7 +3281,13 @@
               <h3 class="trait-title">Asthma &amp; Allergy</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Asthma and allergy are heritable and polygenic; the 17q21 region is prominent.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -0.53, 30th percentile, across 56 loci. Without the strongest locus it is z -0.12. Typical.</p>
                     <p>You carry one risk T at the ORMDL3/GSDMB locus (rs7216389, OR 1.45, from a small study) and none of the risk alleles at IL33 (rs1342326) or CDHR3. The score includes some allergic-disease studies (asthma, hay fever, eczema).</p>
@@ -2485,7 +3323,20 @@
                     <p>Asthma and allergies depend heavily on childhood exposures, smoking and air quality. A typical genetic score says little about how your own airways behave.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog asthma scores (56 loci, TSI-centred); IL33 direction checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Airway lining signals such as IL33 steer allergic immune responses.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Symptoms and lung function tests decide the diagnosis.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog asthma scores (56 loci, TSI-centred); IL33 direction checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2498,7 +3349,13 @@
               <h3 class="trait-title">Thyroid Autoimmunity (Hypothyroidism)</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Autoimmune hypothyroidism involves genes such as PTPN22, CTLA4 and HLA.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +1.27, 90th percentile, across 28 loci, and z +0.72 without the strongest locus (STAT4). A moderate score, again driven by your two STAT4 risk copies.</p>
                     <p>You are TT at STAT4 (rs7574865), which raises hypothyroidism risk in a study of 221,596 cases. Against that, you carry no PTPN22 R620W variant and one copy each of the protective C at SH2B3 and the A at FOXE1.</p>
@@ -2542,7 +3399,20 @@
                     <p>Hypothyroidism is common and easy to detect with a TSH blood test, especially with fatigue, weight gain, cold intolerance or a family history. Graves' disease (an overactive thyroid) has only one locus on file (PTPN22, no risk allele), too little for its own card.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog hypothyroidism scores (28 loci, TSI-centred); STAT4, SH2B3, FOXE1 and PTPN22 directions checked against catalog rows.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Immune attack on the thyroid lowers hormone production.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A TSH blood test shows whether the thyroid is working.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog hypothyroidism scores (28 loci, TSI-centred); STAT4, SH2B3, FOXE1 and PTPN22 directions checked against catalog rows.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2555,7 +3425,13 @@
               <h3 class="trait-title">Ankylosing Spondylitis</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Ankylosing spondylitis depends heavily on HLA-B27, with ERAP1 also involved.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z -1.67, 5th percentile, across 10 loci, and z -1.18 without the strongest locus (IL6R). You carry 4 risk alleles against 10 expected.</p>
                     <p>The score leaves out the HLA region, the biggest factor (HLA-B*27). The B27 stand-in marker, rs4349859, shows no risk A allele (GG), which fits a B27-negative genotype and makes the disease much less likely.</p>
@@ -2591,7 +3467,20 @@
                     <p>Ankylosing spondylitis is more common in men and mostly shows up as inflammatory back pain before age 45. A B27-tag result from a low-pass file is not an HLA test, so persistent early-morning back stiffness that eases with movement still deserves a doctor's visit.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog ankylosing spondylitis scores (10 loci, HLA excluded); rs4349859 direction checked against catalog rows; HLA-B27 tagging from the literature.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Antigen processing and IL-23 signalling drive inflammation of the spine.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>HLA-B27 is not directly typed here.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog ankylosing spondylitis scores (10 loci, HLA excluded); rs4349859 direction checked against catalog rows; HLA-B27 tagging from the literature.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2607,7 +3496,13 @@
               <h3 class="trait-title">Lifespan Genetics</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Lifespan is only modestly heritable.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.25 across only 3 loci, so no tier is given. In the study's own units your score is worth about one month (0.08 years) above the reference average, which is essentially nothing.</p>
                     <p>Two things the file cannot show: the best-known longevity gene markers in FOXO3 (rs2802292, rs2764264, rs13217795) are not on your file, and APOE ε4 status cannot be determined (see the LDL &amp; APOE card).</p>
@@ -2635,7 +3530,20 @@
                     <p>Only a small part of how long people live is inherited. Smoking, weight, blood pressure, activity, social connection and healthcare matter far more, and these are the things you can change.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog parental-lifespan scores (3 loci in a 500,193-person European study); not enough loci for a tier.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>The few robust loci act through heart, lipid and brain health.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>This cannot predict how long you will live.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog parental-lifespan scores (3 loci in a 500,193-person European study); not enough loci for a tier.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2648,7 +3556,13 @@
               <h3 class="trait-title">Telomere Length</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Telomere length is partly heritable, involving telomerase genes such as TERT and TERC.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.96 across only 4 loci, so no tier is given. The pull is toward slightly longer telomeres than typical, but it is based on very few markers.</p>
                     <p>At STN1 (rs9419958) you carry one copy of the C allele, which shortens telomeres, where about 1.7 copies are typical, so you lean longer. At TERT (rs7705526) you carry one copy of the A allele, which lengthens telomeres, where 0.6 is typical, so you lean longer again. At POT1 (rs59294613) you carry one telomere-shortening A where 0.7 is typical, so that locus leans slightly shorter.</p>
@@ -2684,7 +3598,20 @@
                     <p>Telomere length is a popular but weak marker of ageing. It is not used clinically and differs more between people than between most genotypes. A longer-than-average genetic score does not predict a longer life.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog telomere-length scores (4 loci from European studies, one of them recovered by palindromic-SNP matching; TSI-centred); directions taken from the catalog's stated increase or decrease.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Telomeres protect chromosome ends and shorten as cells divide.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Very few loci are scored, and this is not a measure of biological age.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> GWAS Catalog telomere-length scores (4 loci from European studies, one of them recovered by palindromic-SNP matching; TSI-centred); directions taken from the catalog's stated increase or decrease.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2697,7 +3624,13 @@
               <h3 class="trait-title">HDL Cholesterol &amp; CETP</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Score &amp; Markers</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>HDL cholesterol is heritable, with CETP a major locus.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Centred score (GWAS Catalog, Tuscan reference):</strong> z +0.08, 53rd percentile, from 87 loci. Without the strongest locus (CETP) the score is z -0.55. Typical.</p>
                     <p>At CETP rs5882 you are AG: the A allele lowers HDL cholesterol (checked in 313,372 Europeans) and is the common one (frequency 0.66), and you carry one copy of the other allele, G. Some studies have linked the G version of CETP to higher HDL and to longevity, but those results are mixed and I could not verify them here.</p>
@@ -2725,7 +3658,20 @@
                     <p>HDL is far less protective than once believed, and raising it with drugs has not reduced heart attacks. Your actual lipid panel (LDL, non-HDL and triglycerides) says more than this score.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> HDL score from study GCST90019510 (PubMed 33462484), 87 loci scored; CETP direction checked against catalog rows; longevity association from the literature.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>CETP exchanges fats between HDL and other particles; lower activity raises HDL.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>A lipid panel measures HDL. Raising HDL with drugs has not reliably prevented heart disease.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> HDL score from study GCST90019510 (PubMed 33462484), 87 loci scored; CETP direction checked against catalog rows; longevity association from the literature.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2741,7 +3687,13 @@
               <h3 class="trait-title">Lactose Tolerance (Lactase Persistence)</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Lactase persistence is mainly controlled by variants near LCT, in MCM6.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> LCT/MCM6 rs4988235 is AG, so you carry one copy of the A allele, which keeps the lactase enzyme switched on in adulthood (it raises lactase levels in 10,708 Europeans; checked). The A allele is uncommon in Tuscany (frequency 0.09 in the reference), where about 1 person in 6 shares your genotype.</p>
                     <p>People with one persistence allele usually keep enough lactase to digest milk (literature, not verified here). The second European marker, rs182549, is not on your file.</p>
@@ -2770,7 +3722,20 @@
                     <p>This says whether the enzyme is likely to persist, not whether you feel fine after milk. Symptoms depend on how much you drink and on gut health, and other genes or conditions can add intolerance. If dairy bothers you, your experience is the better guide.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs4988235 direction checked against catalog rows (lactase-phlorizin hydrolase levels); clinical interpretation from the literature.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>They keep the lactase gene active into adulthood.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Symptoms are the practical test, and other variants exist.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs4988235 direction checked against catalog rows (lactase-phlorizin hydrolase levels); clinical interpretation from the literature.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2783,7 +3748,13 @@
               <h3 class="trait-title">Alcohol Metabolism</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Alcohol handling varies with ADH1B and ALDH2.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> At ADH1B (rs1229984) you are CC, the usual European form, linked in the catalog to slightly more drinks per week per copy (about 2.9 million people; checked). At ALDH2 (rs671) you are GG, so you do not carry the East Asian "flush" variant (frequency 1.00 for G in the reference).</p>
                   </div>
@@ -2815,7 +3786,20 @@
                     <p>These genes only nudge how much people drink. They say nothing about the health effects of alcohol, which depend on how much you drink and not on genotype.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1229984 and rs671 directions checked against catalog rows (drinks-per-week studies).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>ADH turns alcohol into acetaldehyde, and ALDH2 clears it.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>No genotype makes drinking safe.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1229984 and rs671 directions checked against catalog rows (drinks-per-week studies).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2828,7 +3812,13 @@
               <h3 class="trait-title">Vitamin D</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Vitamin D levels are influenced by GC, CYP2R1 and DHCR7.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> At GC (rs2282679) you are TT and carry no copy of the G allele, which raises the odds of vitamin D insufficiency by about 1.5 times (35,079 cases; checked). At CYP2R1 (rs10741657) you carry one copy of the A allele, which raises vitamin D levels (79,366 Europeans; checked).</p>
                   </div>
@@ -2860,7 +3850,20 @@
                     <p>Sun exposure, season, skin tone, diet and supplements affect vitamin D far more than these genes. A blood test (25-hydroxyvitamin D) is the only way to know your level.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs2282679 and rs10741657 directions checked against catalog rows (vitamin D level and insufficiency studies).</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>These genes affect transport, activation and skin supply of vitamin D.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>Sunlight, season and intake matter; a blood test gives your level.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs2282679 and rs10741657 directions checked against catalog rows (vitamin D level and insufficiency studies).</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -2873,7 +3876,13 @@
               <h3 class="trait-title">Iron Overload (HFE)</h3>
               <div class="trait-narrative">
                 <div class="narrative-unit narrative-unit--gwas">
-                  <div class="narrative-kicker">Markers (no centred score)</div>
+<div class="narrative-kicker">GWAS Summary</div>
+<div class="narrative-text">
+<p>Hereditary iron overload is mostly linked to HFE C282Y, with H63D milder.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">Genetic Prediction</div>
                   <div class="narrative-text">
                     <p><strong>Genotype:</strong> The main hereditary iron-overload variant, C282Y (rs1800562), is not on your file, so this cannot be assessed. The milder H63D variant (rs1799945) is CC, meaning you carry no copy of it (frequency 0.18 for the G allele in the reference).</p>
                   </div>
@@ -2896,7 +3905,20 @@
                     <p>A raised ferritin or transferrin saturation on a blood test would be the reason to look further, since this file cannot exclude C282Y.</p>
                   </div>
                 </div>
-                <p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1799945 direction checked against catalog rows; C282Y missing.</p>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Biological Mechanisms</div>
+<div class="narrative-text">
+<p>Reduced hepcidin signalling lets the gut absorb too much iron.</p>
+</div>
+</div>
+<div class="narrative-unit narrative-unit--deep">
+<div class="narrative-kicker">Interpretation &amp; Limits</div>
+<div class="narrative-text">
+<p>C282Y is not on your file, so overload risk cannot be ruled out. Ferritin and transferrin saturation test iron status.</p>
+<p style="font-size:.78rem;color:var(--ink-3);margin-top:10px"><strong>Evidence:</strong> rs1799945 direction checked against catalog rows; C282Y missing.</p>
+</div>
+</div>
+                
               </div>
             </div>
           </div>
@@ -3018,6 +4040,120 @@
               </div>
             </div>
           </div>
+        </section>
+
+        <section class="report-section" id="s_quality">
+        <h2 class="section-heading">Quality &amp; Evidence Notes</h2>
+        <p class="pharma-intro">How this version of the guide was checked, what was recalculated for the December 2026 update, and what is carried over unchanged from the 16 November 2026 version.</p>
+        <h3 class="q-h">1. The raw data file</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Item</th><th>Finding</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Source and format</strong></td><td>MyHeritage low-pass whole-genome sequencing, format MHv1.0, genotypes reported on the forward strand of the human reference build 37 (GRCh37); file dated 13 June 2026 (UTC).</td></tr>
+        <tr><td><strong>Contents</strong></td><td>584,898 genotype rows at 584,894 distinct positions (four positions appear twice); 24,045 rows on the X chromosome; none on Y or the mitochondrial genome.</td></tr>
+        <tr><td><strong>Sex check</strong></td><td>No heterozygous calls on the X chromosome, as expected for a male.</td></tr>
+        <tr><td><strong>Completeness</strong></td><td>No missing calls. About 18.7% of autosomal calls are heterozygous.</td></tr>
+        <tr><td><strong>Allele orientation</strong></td><td>Alleles were compared with the study alleles at every checkable locus in the 16 November version (2,036 of 2,036 concordant). A/T and C/G variants cannot be strand-checked from the letters alone, so in the recalculated scores they are kept only when their allele frequency agrees with the reference panels (note 5).</td></tr>
+        <tr><td><strong>Limit</strong></td><td>The file is a low-pass sequencing product, not a genotyping array, and individual calls carry no quality scores. A family trio check (note 3) found no inconsistency at the most influential loci; this is a genotype-quality check, not proof that every call is correct.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">2. What was recalculated and what is carried over</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Part of the guide</th><th>Status</th><th>Basis</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL cholesterol, triglycerides, BMI, height</strong></td><td>Recalculated (December 2026)</td><td>Pan-UKB European study, LD-clumped, scored against a pooled European reference; audited in notes 3 to 6.</td></tr>
+        <tr><td><strong>All other trait and disease cards</strong></td><td>Carried over</td><td>Scores and genotypes as in the 16 November version (GWAS Catalog loci centred on Tuscan allele frequencies). They have not been re-run with the audit described here.</td></tr>
+        <tr><td><strong>HDL score (triglyceride card), APOE markers, drug-gene findings, ClinVar screen, lifestyle markers</strong></td><td>Carried over</td><td>Unchanged from the 16 November version.</td></tr>
+        <tr><td><strong>Eye, hair and skin colour (IrisPlex 2011 model)</strong></td><td>Carried over; update pending</td><td>The official HIrisPlex-S run has not yet been completed.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">3. Audit of the 16 November version and family checks</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Check</th><th>Result</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL card</strong></td><td>Changed: from typical (z -0.04, 79 loci, Tuscan-only reference) to the high band (z about +1.5, 389 loci, pooled reference). The cause was not isolated (note 4).</td></tr>
+        <tr><td><strong>Triglyceride, BMI and height cards</strong></td><td>Directions agree with the November version (z +0.90, -0.15 and -2.16 then; about +0.8, about 0 and about -2.5 now). Triglycerides rest on a few loci, BMI no longer settles, and height is described as a low band with a range, not a single percentile.</td></tr>
+        <tr><td><strong>Genotype consistency</strong></td><td>All 5,636 scored locus calls (389 + 718 + 940 + 3,589) are present in the file; none is missing or incompatible with the study alleles, and the scoring-file dosages equal the raw genotypes (0 discrepancies).</td></tr>
+        <tr><td><strong>Family trio check</strong></td><td>For each trait the 32 most influential loci (largest change in z when the locus is left out) were checked in a parent-child trio: 125 unique loci, all callable in all three people, 0 Mendelian conflicts.</td></tr>
+        <tr><td><strong>Sibling comparison</strong></td><td>Scored on the same loci with the same effect alleles, all 5,636 calls were readable in both brothers, with no missing or incompatible calls. Raw index differences are shown below.</td></tr>
+        </tbody>
+        </table></div>
+        <div class="audit-wrap"><p style="font-size:.84rem;margin:6px 0">Raw beta-weighted index difference, you minus your brother (positive = higher index for you). These are raw units of each trait's own scoring model, not percentiles, measurements or clinical outcomes, and they cannot be compared between traits.</p></div><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Trait</th><th>Loci</th><th>You minus your brother (raw units)</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL cholesterol</strong></td><td>389</td><td>+0.464</td></tr>
+        <tr><td><strong>Triglycerides</strong></td><td>718</td><td>+1.265</td></tr>
+        <tr><td><strong>BMI</strong></td><td>940</td><td>-0.096</td></tr>
+        <tr><td><strong>Height</strong></td><td>3,589</td><td>-0.203 (about -0.24 pooled-reference SD)</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">4. Robustness of the four recalculated scores</h3><p style="font-size:.9rem">The scores were re-computed under every alternative scoring rule, against each reference panel, and with each chromosome left out in turn. Cells show z (number of loci). The percentile range quoted on the cards comes from these checks.</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Trait</th><th>Primary</th><th>Strict stand-ins (r&sup2; &ge; 0.8)</th><th>r&sup2; &ge; 0.6</th><th>Loosest (r&sup2; &ge; 0.3)</th><th>Pooled-panel r&sup2; only</th><th>No cross-locus pruning</th><th>No frequency check</th><th>Earlier hard rule (both panels)</th><th>Earlier hard rule (pooled)</th><th>Leads on file only</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL cholesterol</strong></td><td>+1.53 (389)</td><td>+1.39 (260)</td><td>+1.40 (352)</td><td>+1.31 (493)</td><td>+1.60 (400)</td><td>+1.60 (439)</td><td>+1.53 (390)</td><td>+1.52 (280)</td><td>+1.51 (292)</td><td>+1.69 (97)</td></tr>
+        <tr><td><strong>Triglycerides</strong></td><td>+0.77 (718)</td><td>+0.84 (461)</td><td>+0.68 (626)</td><td>+0.86 (916)</td><td>+0.89 (745)</td><td>+0.79 (799)</td><td>+0.79 (719)</td><td>+1.09 (491)</td><td>+1.21 (513)</td><td>+1.02 (151)</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.04 (940)</td><td>-0.96 (551)</td><td>-0.37 (814)</td><td>-0.48 (1,148)</td><td>-0.14 (958)</td><td>-0.09 (976)</td><td>-0.04 (940)</td><td>-1.17 (566)</td><td>-0.77 (586)</td><td>-0.16 (135)</td></tr>
+        <tr><td><strong>Height</strong></td><td>-2.54 (3,589)</td><td>-1.42 (2,212)</td><td>-2.25 (3,159)</td><td>-2.19 (4,648)</td><td>-2.51 (3,699)</td><td>-2.60 (3,926)</td><td>-2.54 (3,589)</td><td>-1.54 (2,335)</td><td>-1.59 (2,433)</td><td>-1.14 (684)</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>Against each reference panel</strong> (primary scoring rule, z):</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Trait</th><th>Pooled (313)</th><th>Tuscan + Iberian</th><th>Utah-European</th><th>Iberian</th><th>Tuscan</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL cholesterol</strong></td><td>+1.53</td><td>+1.55</td><td>+1.50</td><td>+1.52</td><td>+1.66</td></tr>
+        <tr><td><strong>Triglycerides</strong></td><td>+0.77</td><td>+0.73</td><td>+0.84</td><td>+0.84</td><td>+0.63</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.04</td><td>+0.00</td><td>-0.17</td><td>+0.06</td><td>-0.04</td></tr>
+        <tr><td><strong>Height</strong></td><td>-2.54</td><td>-2.44</td><td>-2.88</td><td>-2.31</td><td>-2.51</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>Leaving out each chromosome in turn</strong> (pooled reference). Chromosome-concentration tests compare your per-chromosome scores with the reference model itself; a small p would mean one chromosome dominates.</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Trait</th><th>z range over the leave-one-chromosome-out scores</th><th>Chromosomes leaning negative</th><th>Concentration test p</th><th>Largest chromosome |z| (p)</th><th>Unweighted effect-allele count z</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL cholesterol</strong></td><td>+1.29 to +1.69</td><td>7 of 21</td><td>0.56</td><td>2.04 (p 0.60)</td><td>+2.11</td></tr>
+        <tr><td><strong>Triglycerides</strong></td><td>+0.37 to +1.11</td><td>10 of 22</td><td>0.51</td><td>2.13 (p 0.55)</td><td>+0.13</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.36 to +0.36</td><td>10 of 22</td><td>0.93</td><td>2.04 (p 0.60)</td><td>-0.41</td></tr>
+        <tr><td><strong>Height</strong></td><td>-2.77 to -2.11</td><td>14 of 22</td><td>0.45</td><td>1.85 (p 0.77)</td><td>-1.99</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>Stand-alone score by evidence quality</strong> (z, loci): loci whose lead variant is on your file, then loci represented by a close stand-in, then looser stand-ins.</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Trait</th><th>Read directly</th><th>Stand-in r&sup2; &ge; 0.8</th><th>Stand-in r&sup2; 0.65-0.8</th><th>Stand-in r&sup2; 0.5-0.65</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL cholesterol</strong></td><td>+1.69 (97)</td><td>+0.33 (150)</td><td>+1.31 (74)</td><td>+0.14 (68)</td></tr>
+        <tr><td><strong>Triglycerides</strong></td><td>+1.02 (151)</td><td>+0.06 (292)</td><td>-1.11 (126)</td><td>+1.55 (149)</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.16 (135)</td><td>-1.24 (409)</td><td>+1.44 (190)</td><td>+0.91 (206)</td></tr>
+        <tr><td><strong>Height</strong></td><td>-1.14 (684)</td><td>-0.99 (1,483)</td><td>-2.00 (716)</td><td>-2.63 (706)</td></tr>
+        </tbody>
+        </table></div><p style="font-size:.9rem"><strong>Reading the checks.</strong> LDL stays in the high band and height well below average (below the 10th percentile with the main rules, about the 13th with directly read markers alone) in every check; triglycerides stay between typical and modestly above average; BMI does not settle because its best-supported loci lean below average while its looser stand-ins lean above. For height no chromosome or evidence group removes the lean. It is spread across the genome, which is what a genuinely low genetic tendency would produce, and also what a systematic offset between the study population, the reference panels and your ancestry would produce; these checks cannot tell the two apart. They are consistency diagnostics, not proof that a score is unbiased.</p>
+        <h3 class="q-h">5. Method of the recalculated scores (centred scores)</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Step</th><th>What was done</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Source</strong></td><td>Pan-UKB European-ancestry results, both sexes, inverse-rank-normalised traits: LDL cholesterol (phenotype 30780), triglycerides (30870), BMI (21001) and height (50). Effect sizes are per copy of the alternative allele.</td></tr>
+        <tr><td><strong>Selection</strong></td><td>Variants at genome-wide significance (p &le; 5e-8), low-confidence study rows excluded: 42,735 (LDL), 76,593 (triglycerides), 79,322 (BMI) and 354,358 (height); single-nucleotide variants only were clumped.</td></tr>
+        <tr><td><strong>Eligibility on your file</strong></td><td>About 500,000 of the 584,898 file rows were eligible: X-chromosome rows, indels, multi-allelic sites whose genotype could not be resolved, study rows flagged low-confidence and A/T or C/G variants with an allele frequency between 0.40 and 0.60 were excluded.</td></tr>
+        <tr><td><strong>Clumping</strong></td><td>Greedy by significance in the pooled 313-person reference: a lead variant removes all variants within 1 Mb with r&sup2; &ge; 0.1.</td></tr>
+        <tr><td><strong>Representing a locus</strong></td><td>The lead variant if it is on your file and eligible; otherwise the on-file variant within 250 kb with the highest r&sup2; to the lead in both the pooled panel and the Tuscan + Iberian panels (the lower of the two), at least 0.5, using that variant's own effect size.</td></tr>
+        <tr><td><strong>Avoiding double counting</strong></td><td>A representative is kept only if its r&sup2; with every kept neighbour within 1 Mb is below 0.1 in both panels; where r&sup2; could not be computed in either panel the pair is treated as not independent. A final check stops the run if any pair fails.</td></tr>
+        <tr><td><strong>Frequency check</strong></td><td>A variant whose allele frequency differs from the pooled reference by more than 0.10 is flagged; it is excluded only if the Utah-European panel also differs by more than 0.10. Frequency-consistent A/T and C/G variants are kept and labelled.</td></tr>
+        <tr><td><strong>Centring</strong></td><td>Your score is compared with 10,000 simulated people built by pairing phased reference haplotypes chromosome by chromosome (313 people: 99 Utah-European, 107 Iberian, 107 Tuscan). Positions are empirical percentiles in that simulation; z is shown for orientation.</td></tr>
+        <tr><td><strong>Bands and uncertainty</strong></td><td>Bands: low (below the 10th percentile), below average (10th-25th), about average (25th-75th), above average (75th-90th), high (above the 90th). A bootstrap that resamples the 313 reference people gives a 95% band for each score; it covers reference sampling only, not study error or ancestry mismatch. Bootstrap bands: LDL ; triglycerides ; BMI ; height .</td></tr>
+        <tr><td><strong>Coverage</strong></td><td>Signal captured (variance-weighted): LDL 46%, triglycerides 40%, BMI 54%, height 36%. Loci with no usable marker or stand-in on the file, and rare variants, are the main gaps. These are partial indices.</td></tr>
+        <tr><td><strong>Reproducibility</strong></td><td>The leave-one-chromosome-out analysis reproduced each headline score exactly, for all five reference panels. The scoring and validation programs passed their self-tests before use.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">6. Reference coverage and frequency resources</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Reference people</strong></td><td>Pooled 1000 Genomes panel of 313 people: 99 Utah-European (CEU), 107 Iberian (IBS) and 107 Tuscan (TSI).</td></tr>
+        <tr><td><strong>Ancestry match</strong></td><td>There is no Bulgarian panel in the 1000 Genomes data. The panels differ in their average height score by more than half a standard deviation, so a position in the reference depends on which panel is used.</td></tr>
+        <tr><td><strong>Study population</strong></td><td>The Pan-UKB European results come mostly from British participants; effect sizes and allele frequencies may transfer imperfectly to south-eastern European ancestry.</td></tr>
+        <tr><td><strong>Not yet used</strong></td><td>Frequency data from a Bulgarian subgroup (gnomAD v2.1, frequencies only) are a possible further check on the reference; this has not been done.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">7. Resources and versions</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Resource</th><th>Use</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Pan-UKB European summary statistics</strong></td><td>LDL, triglyceride, BMI and height scores (phenotypes 30780, 30870, 21001, 50).</td></tr>
+        <tr><td><strong>1000 Genomes Phase 3 (GRCh37), 313-person subset</strong></td><td>Linkage disequilibrium, stand-in selection, allele frequencies and the simulated reference.</td></tr>
+        <tr><td><strong>GWAS Catalog, ClinVar and literature checks</strong></td><td>All other cards, as described in the Sources note near the top of the guide (scores and genotypes unchanged from 16 November; GWAS Summary, Biological Mechanisms and Interpretation &amp; Limits text added 22 December from general background knowledge, not checked against sources).</td></tr>
+        <tr><td><strong>Analysis programs</strong></td><td>Pan-UKB scorer v2, leave-one-chromosome-out validation v1, trio and sibling comparison scripts (kept with the analysis files).</td></tr>
+        </tbody>
+        </table></div>
         </section>
       </div>
     </div>
