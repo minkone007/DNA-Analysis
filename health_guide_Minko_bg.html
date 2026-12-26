@@ -170,6 +170,11 @@
 .gstrip{margin:14px 0 4px}.gstrip-name{display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--ink-3);margin-bottom:6px}
 .gstrip-bar{display:flex;gap:3px;height:32px}.gstrip-seg{display:flex;align-items:center;justify-content:center;font-size:.72rem;background:rgba(128,128,128,.14);color:var(--ink-3);border-radius:4px;min-width:64px;overflow:hidden;white-space:nowrap}
 .gstrip-seg.you{color:#fff;font-weight:600}.gstrip-cap{font-size:.7rem;color:var(--ink-3);margin-top:5px}
+.q-h { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 26px 0 8px; }
+.audit-wrap { overflow-x: auto; margin: 8px 0 14px; }
+.audit-table { border-collapse: collapse; width: 100%; font-size: .84rem; line-height: 1.5; }
+.audit-table th, .audit-table td { text-align: left; vertical-align: top; padding: 6px 10px; border-bottom: 1px solid var(--rule, #e4e0d8); }
+.audit-table th { font-weight: 600; color: var(--ink-2, #555); white-space: nowrap; }
 </style>
   </head>
   <body>
@@ -207,16 +212,14 @@
         <a class="nav-link" href="#s_longevity">Дълголетие и стареене</a>
         <a class="nav-link" href="#s_lifestyle">Начин на живот и хранене</a>
         <a class="nav-link" href="#s_pharma">Фармакогеномика</a>
+<a class="nav-link" href="#s_quality">Качество и доказателства</a>
       </nav>
       <div class="nav-score">
         <div class="ns"><span class="ns-val" style="color:#c0392b">3</span><span class="ns-lbl">Повишени</span></div>
         <div class="ns"><span class="ns-val" style="color:#c97b2a">4</span><span class="ns-lbl">Умерени</span></div>
         <div class="ns"><span class="ns-val" style="color:#2d7a4f">3</span><span class="ns-lbl">Благоприятни</span></div>
       </div>
-      <div class="lang-bar">
-        <a class="lang-btn" href="health_guide_Minko_en.html">EN</a> 
-        <a class="lang-btn" href="health_guide_Minko_bg.html">БГ</a> 
-        <a class="lang-btn" href="health_guide_Minko_ja.html">日本語</a></div>
+      <div class="lang-bar"><a class="lang-btn" href="health_guide_Minko_en.html">EN</a> <a class="lang-btn" href="health_guide_Minko_bg.html">БГ</a> <a class="lang-btn" href="health_guide_Minko_ja.html">日本語</a></div>
     </aside>
     <div class="cover">
       <p class="cover-eyebrow">Персонален геномен доклад</p>
@@ -370,7 +373,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Цветът на очите е силно наследствен, главно чрез HERC2/OCA2.</p>
+<p>Цветът на очите е силно наследствен. При хора от европейски произход по-голямата част от разликата между синьо и кафяво идва от къс участък на хромозома 15, който съдържа <em>HERC2</em> и <em>OCA2</em>. Един-единствен регулаторен вариант в <em>HERC2</em> (rs12913832) обяснява голяма част от нея (Sturm и др., 2008; Eiberg и др., 2008). По-малки ефекти идват от <em>SLC24A4</em>, <em>TYR</em>, <em>IRF4</em>, <em>SLC45A2</em> и други гени, а междинните цветове (зелено, лешниково) са най-трудни за предвиждане.</p>
+<p>Системата IrisPlex предвижда цвета на очите по шест маркера.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -433,7 +437,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Вариант в HERC2 намалява активността на OCA2 и меланина в ириса.</p>
+<p><strong>Установено:</strong> цветът на очите зависи от количеството меланин в стромата на ириса. Сините очи съдържат малко меланин, а цветът идва от разсейването на светлината в стромата. <em>OCA2</em> кодира протеина P, който помага на меланозомите (отделенията, в които се прави меланин) да работят правилно. Вариантът в <em>HERC2</em> е в регулаторна област и намалява активността на <em>OCA2</em> в клетките на ириса, което намалява меланина.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> как всеки от второстепенните гени настройва крайния нюанс. Ефектите им са малки, а механизмите им са по-слабо изяснени.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -458,7 +463,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Цветът на косата зависи от MC1R, HERC2/OCA2, KITLG, IRF4 и други гени.</p>
+<p>Цветът на косата е сред най-наследствените видими белези. Открити са много локуси: MC1R е водещ за червената коса, а HERC2/OCA2, IRF4, KITLG, SLC45A2 и TYR определят гамата от руса до черна. Червеният и черният цвят се прогнозират по-добре от междинните.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -515,7 +520,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Гените определят количеството и вида меланин.</p>
+<p>Пигментните клетки във фоликула образуват два вида меланин: тъмен еумеланин и червено-жълт феомеланин. Рецепторът MC1R насочва производството към еумеланин. Други гени управляват клетките, химията в меланозомите и пренасянето на пигмент в косъма.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -540,7 +545,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Цветът на кожата и тенът зависят от много гени.</p>
+<p>Цветът на косата и кожата е силно наследствен. <em>MC1R</em> е основният ген за червената коса, светлата кожа и лунички; <em>KITLG</em> допринася за русата коса; <em>TYR</em> и <em>IRF4</em> влияят на косата, кожата и загара; а <em>SLC24A5</em> и <em>SLC45A2</em> носят варианти, които са почти универсални при светлокожите европейци.</p>
+<p>Системата HIrisPlex-S предвижда цвета на косата, очите и кожата по 41 маркера.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -598,7 +604,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Те управляват меланина и отговора към UV лъчи.</p>
+<p><strong>Установено:</strong> меланоцитите произвеждат два пигмента: еумеланин (кафяво-черен) и феомеланин (червено-жълт). <em>MC1R</em>, рецептор на повърхността на меланоцита, измества производството към еумеланин, когато е активен. Вариантите със загуба на функция изместват производството към феомеланин, което дава червена коса, бледа кожа и склонност към изгаряне. Регулаторен вариант близо до <em>KITLG</em> намалява активността му във фоликулите на косата и е най-добре проученият механизъм за честата руса коса при европейците (Guenther и др., 2014). <em>SLC24A5</em> и <em>SLC45A2</em> кодират транспортери в мембраната на меланозомата, които влияят на количеството произведен пигмент.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> точната роля на <em>IRF4</em>, който изглежда регулира ензимите за пигмент заедно с други транскрипционни фактори.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -623,7 +630,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Типът ушна кал зависи главно от ABCC11; формата на косъма – от няколко гена.</p>
+<p>Типът ушна кал е почти едногенен белег, определян главно от вариант в ABCC11; сухият тип е чест в Източна Азия и рядък в Европа. Формата на косъма е по-сложна: TCHH и други гени влияят на къдравостта, а произходът има голямо значение.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -654,7 +661,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>ABCC11 пренася вещества в жлезистия секрет; TCHH влияе върху косъма.</p>
+<p>ABCC11 е транспортен белтък в апокринните жлези; загубата на функцията му дава суха ушна кал и по-слаба телесна миризма. Трихохиалинът, кодиран от TCHH, помага за омрежването на белтъците, които оформят растящия косъм.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -679,7 +686,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Андрогенният косопад е силно наследствен, с водещ локус при гена AR.</p>
+<p>Мъжкият тип косопад е силно наследствен - близнашките проучвания дават наследяемост около 80% - и силно полигенен. Най-големите проучвания на целия геном при мъже са открили няколкостотин локуса (Hagenaars и др., 2017; Yap и др., 2018). Най-силният единичен сигнал е на Х хромозомата близо до гена на андрогенния рецептор <em>AR</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -719,7 +726,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Андрогените постепенно свиват чувствителните фоликули.</p>
+<p><strong>Установено:</strong> косопадът при мъжете зависи от андрогените, действащи върху фоликулите на скалпа. Тестостеронът се превръща в дихидротестостерон (DHT) чрез 5-алфа-редуктаза, а DHT се свързва с андрогенния рецептор в дермалната папила, което постепенно смалява (миниатюризира) чувствителните фоликули. Лекарствата, които блокират 5-алфа-редуктазата, действат на тази стъпка. Вариантите близо до <em>AR</em> и <em>EDA2R</em> на Х хромозомата са най-силният често срещан генетичен сигнал.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> принос от WNT сигнализацията и други пътища, набелязани от автозомните локуси. Няколко от тях не са проследени до механизъм.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -744,7 +752,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Ръстът е силно наследствен и зависи от хиляди варианти.</p>
+<p>Ръстът при възрастните е сред най-наследствените признаци: близнашки и семейни проучвания дават наследяемост около 80% при добре хранени популации. Най-голямото проучване, на 5.4 милиона души, е открило 12 111 независими често срещани варианта, които обясняват почти цялата наследяемост от чести варианти. Те обясняват около 40% от разликите в ръста при групи с европейски произход, но само около 10–20% при други произходи.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -782,7 +790,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Много гени действат в растежния хрущял.</p>
+<p><strong>Установено:</strong> регионите, свързани с ръста, са обогатени с гени, действащи в растежната пластинка - хрущяла в краищата на растящите кости, където костта се удължава - и по-общо в развитието на скелета. Регионите с много независими сигнали са обогатени с биологично подходящи гени. Отделните чести варианти обикновено променят ръста на възрастния с много по-малко от сантиметър; хилядите от тях се натрупват.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> че хормоналната сигнализация (растежен хормон и IGF-1) и гените за клетъчен растеж обясняват голяма част от останалия сигнал. Анализите на пътищата подкрепят тези теми, но повечето единични сигнали не са проследени до механизъм.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -800,7 +809,7 @@
         <section class="report-section" id="s_cardio">
           <h2 class="section-heading">Сърдечно-съдово здраве</h2>
           <div class="trait-row" id="n_ldl_apoe">
-            <div class="trait-spine" style="color:var(--blue)">
+            <div class="trait-spine" style="color:var(--risk-moderate)">
               <span class="spine-dot"></span><span class="spine-line"></span>
               <span class="spine-risk">По-висок сигнал; не е ε2, ε4 неизяснено</span>
             </div>
@@ -810,7 +819,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>LDL холестеролът е наследствен и полигенен; важни са APOE, PCSK9, LDLR, APOB и SORT1.</p>
+<p>LDL холестеролът („лошият“ холестерол, пренасян в кръвта) се влияе силно от наследствени варианти. Най-голямото проучване на липидите досега, на Global Lipids Genetics Consortium, е обединило 1.65 милиона души от 201 проучвания и е открило 923 геномни области, свързани с поне един кръвен липид.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -824,7 +833,7 @@
                 <div class="zstrips">
                   <div class="zstrip">
                     <div class="zstrip-name"><span>LDL холестерол</span><span>z около +1.5 · висока категория · 389 локуса</span></div>
-                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:72.7%;color:var(--blue)" title="без най-силния локус: z +1.36"></span><span class="zstrip-dot" style="left:75.5%;background:var(--blue)" title="z около +1.5"></span></div>
+                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:72.7%;color:var(--risk-moderate)" title="без най-силния локус: z +1.36"></span><span class="zstrip-dot" style="left:75.5%;background:var(--risk-moderate)" title="z около +1.5"></span></div>
                   </div>
                   <div class="zstrip-scale"><span>по-ниско от типичното</span><span>типичен диапазон на обединената референция</span><span>по-високо от типичното</span></div>
                   <div class="zstrip-key">Пълна точка: резултатът. Празният кръг е резултатът без най-силния локус.</div>
@@ -869,7 +878,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Тези гени управляват образуването и изчистването на LDL от кръвта.</p>
+<p><strong>Установено:</strong> по-голямата част от LDL холестерола напуска кръвта през LDL рецептора на чернодробните клетки (генът <em>LDLR</em>). Рециклирането на рецептора се ограничава от PCSK9, а образуването на частиците зависи от аполипопротеин B (<em>APOB</em>). Гените <em>ABCG5</em> и <em>ABCG8</em> кодират помпа, която връща холестерол и растителни стероли от клетките на червата и черния дроб в червата и жлъчката, така че честите варианти там променят колко холестерол се усвоява. <em>HMGCR</em>, ензимът, блокиран от статините, също е липиден локус. <em>APOE</em> помага на черния дроб да изчиства остатъчните частици, а формите му ε2 и ε4 изместват LDL в противоположни посоки.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> повечето от стотиците други чести сигнали са регулаторни варианти с много малки ефекти. Много от тях вероятно действат чрез активността на гени в черния дроб, но за повечето сигнали отговорният ген не е доказан.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -894,7 +904,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Триглицеридите зависят от APOA5, GCKR, LPL и много други локуси.</p>
+<p>Триглицеридите в кръвта (мазнините, пренасяни главно в хиломикроните и липопротеините с много ниска плътност) са умерено наследствени и полигенни. Големите липидни проучвания изброяват десетки до стотици локуси, сред които клъстерът <em>APOA1–APOC3–APOA4–APOA5</em>, <em>LPL</em>, <em>GCKR</em>, <em>TRIB1</em>, <em>MLXIPL</em>, <em>ANGPTL3</em> и клъстерът <em>FADS</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -932,7 +942,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Гените влияят на разграждането и производството на мазнини в черния дроб.</p>
+<p><strong>Установено:</strong> след хранене червата опаковат мазнините от храната в хиломикрони, а черният дроб опакова мазнините, които произвежда, в липопротеини с много ниска плътност (VLDL). Липопротеин липазата (<em>LPL</em>), закрепена към стените на кръвоносните съдове от <em>GPIHBP1</em> и узряваща с помощта на <em>LMF1</em>, изрязва триглицерида от тези частици. <em>APOC2</em> и <em>APOA5</em> й помагат; <em>APOC3</em> и ангиопоетин-подобните протеини <em>ANGPTL3</em>, <em>ANGPTL4</em> и <em>ANGPTL8</em> я задържат. Редки варианти, които я изключват, в тези гени причиняват много високи триглицериди. Чести варианти с малък ефект в същите гени, плюс <em>GCKR</em> и други, създават обичайния разброс между хората.</p>
+<p><strong>Спорно:</strong> дали самите триглицериди вредят на артериите, или просто бележат частици, които вредят. Генетичните проучвания свързват коронарния риск с броя на частиците с аполипопротеин B, пренасящи холестерол, а не с нивото на триглицеридите като такова.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -957,7 +968,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Коронарната болест е силно полигенна; известни са 9p21 и липидни гени.</p>
+<p>Коронарната болест е умерено наследствена (около 40–60% в семейни проучвания) и силно полигенна, със стотици локуси, сред които 9p21, LPA, LDLR, PCSK9 и SORT1. Здравословният начин на живот намалява риска при всяко генетично ниво.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -992,7 +1003,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Холестеролни частици навлизат в артериалната стена и образуват плаки.</p>
+<p>Частици LDL и липопротеин(а) проникват в артериалната стена, променят се и привличат имунни клетки. Плаката расте с десетилетия, а разкъсването ѝ може да предизвика тромб. Гените действат чрез липиди, кръвно налягане, възпаление и съдовата стена, често по неизяснен начин.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1017,7 +1028,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Предсърдното мъждене е полигенно, с водещ сигнал при PITX2.</p>
+<p>Предсърдното мъждене е най-честото трайно ритъмно нарушение. То е умерено наследствено, с над сто локуса; най-силният сигнал е при PITX2. Възрастта, кръвното налягане, теглото и алкохолът имат голямо значение.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1056,7 +1067,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>PITX2 участва в електричните свойства на предсърдията.</p>
+<p>Нормално предсърдията се съкращават по един координиран сигнал. Промени в йонни канали, клетъчни връзки или белези позволяват хаотични вълни. PITX2 поддържа електричните свойства на лявото предсърдие. Неравномерният кръвоток улеснява образуването на тромби и повишава риска от инсулт.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1081,7 +1092,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Инсултът има умерен генетичен компонент.</p>
+<p>Инсултът включва исхемични и хеморагични събития с различни причини, затова генетиката е смесена, а всеки чест вариант има малък ефект. Много от локусите са общи с кръвното налягане, предсърдното мъждене и артериалната болест.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1116,7 +1127,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Повечето инсулти са от съсиреци, други – от кръвоизлив.</p>
+<p>Исхемичният инсулт настъпва, когато тромб или стеснен съд спре кръвта към част от мозъка; източникът може да е голяма артерия, малък дълбок съд или сърцето. Хеморагичният е кръвоизлив, за който високото кръвно е водеща причина.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1141,7 +1152,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Венозната тромбоза зависи от Фактор V Лайден, протромбин и кръвна група.</p>
+<p>Венозната тромбоза (съсиреци в дълбоките вени на краката или в белите дробове) е умерено наследствена. Двата най-известни често срещани варианта са факторът V Лайден (rs6025 в <em>F5</em>), открит през 1994 г., и вариантът G20210A на протромбина (rs1799963 в <em>F2</em>). Проучванията на целия геном добавят шепа други локуси, включително областта на кръвногрупата <em>ABO</em>, <em>F11</em> и <em>FGG</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1188,7 +1199,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Вариантите изместват баланса към съсирване.</p>
+<p><strong>Установено:</strong> след нараняване тромбинът превръща фибриногена във фибрин, за да се образува съсирек, а активираният протеин C изключва процеса, като разцепва активирания фактор V (фактор Va). Факторът V Лайден заменя аргинин 506 с глутамин - мястото, където протеин C реже, - така че факторът Va се инактивира бавно и съсирването продължава по-дълго (Bertina и др., 1994). Вариантът на протромбина повишава нивата на протромбин.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> приносът на другите локуси, които главно променят нивата на съсирващите фактори, тромбоцитите или антигените на кръвните групи.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1216,7 +1228,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Диабет тип 2 е полигенен, с водещ локус TCF7L2.</p>
+<p>Големите проучвания на целия геном са открили стотици независими сигнала; мета-анализ от 2018 г. на около 900 000 европейци е отчел 243 локуса (Mahajan и др., 2018).</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1255,7 +1267,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Нарушават се секрецията на инсулин и чувствителността към него.</p>
+<p><strong>Установено:</strong> повечето локуси за диабет тип 2 засягат бета-клетката на панкреаса - колко инсулин произвежда и отделя или как се развива; по-малко локуси действат чрез инсулинова резистентност в мускулите, черния дроб и мазнините. Примери са <em>TCF7L2</em> и <em>MTNR1B</em> (секреция на инсулин и отговорът на бета-клетката към мелатонина) и <em>PPARG</em> (мастни клетки и чувствителност към инсулин). Вариацията близо до <em>MTNR1B</em> повишава кръвната захар на гладно при хората, носещи рисковия алел.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> за повечето от стотиците сигнали отговорният ген и типът клетка все още не са доказани.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1280,7 +1293,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>ИТМ зависи от много варианти; сред водещите са FTO и MC4R.</p>
+<p>Индексът на телесната маса (теглото, разделено на ръста на квадрат) е наследствен и полигенен. По-късно проучване на около 700 000 души с европейски произход е открило 941 почти независими варианта, които обясняват около 6% от вариацията в ИТМ в независима извадка.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1321,7 +1334,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Много от тях действат чрез мозъчната регулация на апетита.</p>
+<p><strong>Подкрепено от анализи на пътищата:</strong> локусите, свързани с ИТМ, са обогатени с гени, активни в централната нервна система, особено в мозъчните области, които контролират апетита и енергийния баланс. Анализите на генни набори сочат и към функцията на синапсите, глутаматната сигнализация, секрецията и действието на инсулина, енергийния метаболизъм, липидната биология и развитието на мастните клетки. При хора с рядко тежко затлъстяване варианти, които изключват функцията на пътя лептин–меланокортин (например <em>MC4R</em>), са най-добре разбраната причина.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> че повечето чести варианти за ИТМ действат главно чрез апетита и храненето и по-малко чрез начина, по който тъканите изгарят енергия. Доказателствата клонят натам, но отделните сигнали рядко са проследени до механизъм.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1346,7 +1360,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Пикочната киселина зависи от SLC2A9 и ABCG2.</p>
+<p>Подаграта се предизвиква от високо ниво на пикочна киселина (урат) в кръвта. Серумният урат е наследствен на около 40–60%, а най-големите генетични проучвания са открили доста над сто локуса (Tin и др., 2019). Най-силните чести сигнали са в гени, които движат урата навътре и навън от тялото: <em>SLC2A9</em>, <em>ABCG2</em>, <em>SLC22A12</em>, <em>SLC17A1</em> и <em>SLC22A11</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1389,7 +1403,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Транспортери управляват отделянето на урати.</p>
+<p><strong>Установено:</strong> бъбреците отделят около две трети от урата, която тялото произвежда, чрез транспортери в клетките на тубулите. Вариантите, които намаляват отделянето (в <em>SLC2A9</em>, <em>ABCG2</em> и други), повишават урата в кръвта. Когато урата остава висока, в ставите могат да се образуват кристали на мононатриев урат, а NLRP3 инфламазомата на имунната система отговаря с внезапна болезнена атака на възпаление.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> ролята на отделянето през червата чрез <em>ABCG2</em> и гените зад многото по-малки сигнали.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1414,7 +1429,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Мастният черен дроб зависи от PNPLA3, TM6SF2 и други.</p>
+<p>Метаболитно свързаният мастен черен дроб има ясен наследствен компонент. Най-утвърден е вариантът в PNPLA3, следван от TM6SF2; съобщени са и GCKR и MBOAT7. Теглото, инсулиновата резистентност и алкохолът силно влияят дали склонността ще се прояви.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1453,7 +1468,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Влияят на освобождаването на мазнини от черния дроб.</p>
+<p>Мазнини се натрупват, когато черният дроб приема или произвежда повече, отколкото изгаря или изнася. Вариантът в PNPLA3 затруднява разграждането на мастните капки, а TM6SF2 намалява износа чрез липопротеини. С времето може да има възпаление и фиброза.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1478,7 +1493,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Бъбречната функция е полигенна; известен локус е UMOD.</p>
+<p>Бъбречната функция е умерено наследствена и полигенна, с няколко стотин локуса за гломерулната филтрация, сред най-силните UMOD. Диабетът и високото кръвно са водещи причини за хронично бъбречно заболяване; някои случаи са едногенни.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1517,7 +1532,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Уромодулинът участва в обмяната на соли.</p>
+<p>Бъбреците филтрират кръвта чрез около милион малки единици всеки. Високото налягане и глюкозата увреждат филтрите, а загубените не се възстановяват. Уромодулинът, образуван в тубулите, влияе върху обмяната на соли и кръвното налягане.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1542,7 +1557,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Вариантите в MTHFR са чести и с малък ефект.</p>
+<p>Често срещаният вариант C677T (rs1801133) е най-известното генетично влияние върху хомоцистеина в кръвта (Frosst и др., 1995), а големи европейски генетични проучвания поставят <em>MTHFR</em> сред водещите локуси за хомоцистеин. Втори чест вариант, A1298C (rs1801131), има по-слаб ефект.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1578,7 +1593,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Ензимът преработва фолата по-бавно.</p>
+<p><strong>Установено:</strong> ензимът MTHFR произвежда 5-метилтетрахидрофолат - формата на фолата, която дава метилна група, за да превърне хомоцистеина обратно в метионин (стъпка, която изисква и витамин B12). Вариантът C677T (Ala222Val) прави ензима чувствителен към топлина и намалява активността му - приблизително с една трета при хора с едно копие и с около две трети при хора с две (Frosst и др., 1995). Ниският фолат усилва ефекта.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> всеки клиничен ефект на варианта A1298C самостоятелно, който проучванията не са показали последователно.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1603,7 +1619,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Жлъчните камъни са наследствени, с водещ локус ABCG8.</p>
+<p>Жлъчнокаменната болест е умерено наследствена. Най-силният често срещан сигнал е в <em>ABCG8</em> (вариантът D19H и близки варианти като rs4245791), а проучване на целия геном на исландски и други европейски кохорти е открило общо 21 локуса (Ferkingstad и др., 2018). Гените за обработката на жлъчни киселини и холестерол са видни.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1646,7 +1662,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Излишният холестерол в жлъчката кристализира.</p>
+<p><strong>Установено:</strong> повечето жлъчни камъни са изградени от холестерол. <em>ABCG5</em> и <em>ABCG8</em> кодират помпа, която премества холестерол от чернодробните клетки в жлъчката. Честият вариант <em>ABCG8</em> D19H повишава активността на помпата, което прави жлъчката по-богата на холестерол и по-склонна да кристализира в камъни.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> ролите на другите локуси, които влияят на синтеза на жлъчни киселини и изпразването на жлъчния мехур.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1674,7 +1691,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Късната болест на Алцхаймер е наследствена, с най-голяма роля на APOE.</p>
+<p>Болестта на Алцхаймер с късно начало е силно наследствена (около 60–80%). Най-голямото проучване е обединило 111 326 клинично диагностицирани или проксирани случаи със 677 663 контроли и е открило 75 рискови локуса (Bellenguez и др., 2022).</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1726,7 +1743,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Участват амилоид, TREM2 и обмяна на липиди.</p>
+<p><strong>Установено:</strong> анализите на пътищата на свързаните локуси потвърждават участието на обработката на амилоид-бета и тау и сочат силно към микроглията - имунните клетки на мозъка (Bellenguez и др., 2022). <em>APOE</em> влияе на изчистването на амилоида и на обработката на холестерола в мозъка; други локуси действат в ендоцитозата, имунната сигнализация (<em>TREM2</em>, <em>CR1</em>) и липидния метаболизъм.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> че пътят на тумор-некрозис фактора, открит в проучването от 2022 г., е причинен. Генетичните доказателства го подкрепят, но ролята му в болестта все още се проверява.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1751,7 +1769,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Паркинсоновата болест е многофакторна; важни са SNCA, LRRK2 и GBA1.</p>
+<p>Паркинсоновата болест е предимно спорадична, с умерен наследствен дял. Открити са десетки локуси, включително SNCA, MAPT, LRRK2 и GBA1; някои редки варианти имат много по-голям ефект. Възрастта е най-силният рисков фактор.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1799,7 +1817,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Натрупва се алфа-синуклеин и загиват допаминови неврони.</p>
+<p>Постепенно загиват допаминовите неврони в substantia nigra, което нарушава контрола на движенията. В клетките се натрупва алфа-синуклеин. Рисковите гени сочат към лизозомите, митохондриите и рециклирането на увредени белтъци.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1824,7 +1842,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Депресията е умерено наследствена и много полигенна.</p>
+<p>Голямата депресия е умерено наследствена (около 30–40% при близнаци) и изключително полигенна, със стотици локуси с много малък ефект. Житейските събития, здравето, сънят и социалната среда имат голямо значение.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1851,7 +1869,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Гените действат главно в синапсите.</p>
+<p>Свързаните гени действат главно в мозъчните клетки и участват в образуването на синапси и предаването между невроните. Изучават се и стресовите хормони и имунитетът. Депресията не се обяснява с един химичен дисбаланс.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1876,7 +1894,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Биполярното разстройство е силно наследствено.</p>
+<p>Биполярното разстройство е сред най-наследствените психични състояния (около 60–80% при близнаци). То е силно полигенно и се припокрива с шизофренията и депресията. CACNA1C и ANK3 са отдавна установени.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1903,7 +1921,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Участват калциеви канали и синаптично предаване.</p>
+<p>Засегнатите гени влияят на калциевите канали, възбудимостта на невроните и синаптичното предаване. Как това води до епизоди не е изяснено. Нарушеният сън и денонощен ритъм могат да бъдат отключващи фактори.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1928,7 +1946,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Шизофренията е силно наследствена и полигенна.</p>
+<p>Най-голямото проучване на целия геном е сравнило 76 755 души с шизофрения с 243 649 контроли и е открило 287 свързани области (Trubetskoy и др., 2022). Свързаните гени са съсредоточени във възбудни и инхибиторни неврони и в биологията на синапсите.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1954,7 +1972,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Сигнали в синаптични и имунни гени.</p>
+<p><strong>Установено:</strong> свързаните гени се групират в невроните, особено във функцията на синапсите (връзките между нервните клетки) и в глутаматната и GABA сигнализацията; генът на допаминовия D2 рецептор (<em>DRD2</em>), мишена на антипсихотиците, е един от локусите (Trubetskoy и др., 2022).</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> имунните и развитийните пътища. Добре познат сигнал в главния комплекс на хистосъвместимост включва комплементния ген <em>C4</em>, а предложеният механизъм е прекомерно „подрязване“ на синапсите по време на юношеството (Sekar и др., 2016), но колко общо е това обяснение за разстройството, все още се проучва.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1979,7 +1998,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Мигрената е честа и полигенна.</p>
+<p>Мигрената е умерено наследствена (около 40–50% при близнашки проучвания). Проучванията на целия геном са открили над сто рискови локуса (Gormley и др., 2016; Hautakangas и др., 2022), разпределени между биологията на кръвоносните съдове и на нервните клетки.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2005,7 +2024,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Участват съдови и нервни механизми.</p>
+<p><strong>Установено:</strong> свързаните локуси са обогатени с гени, активни в гладката мускулатура на съдовете и в невроните, което подкрепя комбинация от съдови и невронни механизми (Gormley и др., 2016). Пристъпът включва разпространяващи се вълни на намалена активност на нервните клетки през кората (кортикална разпространяваща се депресия), активиране на тригеминалния път на болката и освобождаване на невропептида CGRP; лекарства, които блокират CGRP, вече се използват за превенция.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> как действат повечето отделни рискови локуси и дали съдовите сигнали са причина или последица от пристъпите.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2030,7 +2050,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Известни локуси са MEIS1 и BTBD9.</p>
+<p>Синдромът на неспокойните крака е чест при хора с европейски произход и често е фамилен. Известни са редица локуси, най-силен MEIS1, добре потвърден и BTBD9. Ниските запаси от желязо, бременността и бъбречните болести могат да предизвикат симптоми.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2073,7 +2093,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Предполага се роля на желязото и допамина.</p>
+<p>Състоянието се свързва с ниска наличност на желязо в мозъка дори при нормална кръвна картина и с променен допаминов сигнал. MEIS1 участва в развитието на нервната система. Симптомите обикновено се засилват вечер и в покой.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2095,7 +2115,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>АЛС има редки силни и чести слаби варианти.</p>
+<p>Амиотрофичната латерална склероза (АЛС) е рядко, прогресиращо заболяване на моторните неврони. Около един на десет случая е фамилен, често чрез редки варианти с голямо въздействие (например в <em>SOD1</em>, <em>TARDBP</em>, <em>FUS</em> и разширението на повторенията в <em>C9orf72</em>). Най-голямото проучване на целия геном е обединило чести и редки варианти и е открило 15 рискови локуса (van Rheenen и др., 2021).</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2150,7 +2170,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Увреждат се двигателните неврони.</p>
+<p><strong>Установено:</strong> моторните неврони дегенерират и в около 97% от случаите протеин, наречен TDP-43, напуска ядрото и се натрупва на бучки в цитоплазмата (Neumann и др., 2006). Гените на болестта се групират в обработката на РНК, изчистването на протеини и транспорта на материали по дългите аксони на моторните неврони.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> конкретният принос на всеки локус с чести варианти; ефектът на всеки е малък и повечето не са проследени до механизъм.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2178,7 +2199,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Макулната дегенерация зависи силно от CFH и ARMS2/HTRA1.</p>
+<p>Свързаната с възрастта макулна дегенерация е силно наследствена за късна болест. Вариантите в CFH и ARMS2/HTRA1 имат необичайно голям ефект. Тютюнопушенето силно повишава риска.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2221,7 +2242,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Комплементът и стареенето увреждат ретината.</p>
+<p>Под ретината се натрупват отлагания (друзи). Свръхактивният комплемент добавя възпаление и уврежда пигментния слой, който поддържа светлочувствителните клетки. При някои очи тъканта бавно се губи, при други растат крехки нови съдове.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2246,7 +2267,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Глаукомата е наследствена и полигенна.</p>
+<p>Най-голямото проучване на целия геном е открило 127 локуса (Gharahkhani и др., 2021) в гени, влияещи на очното налягане, структурата на зрителния нерв и кръвоснабдяването, включително <em>MYOC</em>, <em>CDKN2B-AS1</em>, <em>TMCO1</em>, <em>CAV1/CAV2</em> и <em>SIX6</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2272,7 +2293,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Уврежда се зрителният нерв, често при високо очно налягане.</p>
+<p><strong>Установено:</strong> вътреочната течност (воднистата течност вътре в окото) се оттича през трабекуларната мрежа. Ако оттичането е нарушено, очното налягане се повишава, което с времето уврежда ганглиозните клетки на ретината, чиито влакна образуват зрителния нерв. Много от свързаните локуси влияят на очното налягане или на структурата на зрителния нерв.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> съдови и невродегенеративни приноси (локусите включват гени, активни в кръвоносните съдове и в главата на зрителния нерв) и описаната по-горе връзка с пигментацията.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2300,7 +2322,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Ракът на простатата е силно наследствен.</p>
+<p>Ракът на простатата е сред най-наследствените често срещани ракови заболявания, като близнашките проучвания дават наследяемост около 40–60%. Проучвания на целия геном, включително голям мета-анализ на различни произходи (Conti и др., 2021), са открили стотици рискови локуса. Те включват областта 8q24 (близо до <em>MYC</em>), <em>HNF1B</em>, <em>NKX3-1</em> и гена <em>KLK3</em> за PSA.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2355,7 +2377,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Важни са областта 8q24 и растежни гени.</p>
+<p><strong>Установено:</strong> свързаните локуси са обогатени в области, които регулират гени, активни в простатата, особено в пътя на андрогенния рецептор и развитието на простатата. Вариантите в 8q24 действат чрез отдалечени усилватели на <em>MYC</em>, а <em>HNF1B</em> и <em>NKX3-1</em> са транскрипционни фактори, които контролират диференциацията на простатните клетки.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> как повечето от останалите сигнали оформят начина, по който простатата реагира на андрогени.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2380,7 +2403,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Колоректалният рак има полигенен компонент.</p>
+<p>Колоректалният рак е умерено наследствен (около 12–35% при близнашки и семейни проучвания) и има както редки причини с висок риск, като синдрома на Линч и вариантите на <em>APC</em>, така и много чести варианти с нисък риск. Голямо проучване на целия геном е определило доста над сто често срещани локуса (Huyghe и др., 2019), включително 8q24, <em>SMAD7</em> и гени от пътя на <em>BMP</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2431,7 +2454,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Засягат се растежни сигнали в лигавицата.</p>
+<p><strong>Установено:</strong> колоректалният рак възниква от полипи в лигавицата на червата. Много рискови локуси лежат в пътищата на Wnt, TGF-бета и BMP, които контролират как клетките в лигавицата на червата се делят и диференцират; областта 8q24 съдържа усилватели, регулиращи <em>MYC</em>. Промените в сигналите за растеж в червата позволяват на клетките да се делят без ограничение.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> приносът на имунните и възпалителните пътища и как повечето чести локуси променят риска.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2456,7 +2480,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Рискът е предимно от средата.</p>
+<p>Ракът на белия дроб се причинява главно от тютюнопушене и други експозиции като радон и замърсен въздух. Наследственият дял е скромен; потвърдени локуси са CHRNA5-A3, TERT и HLA.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2500,7 +2524,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>CHRNA5 влияе на никотиновата зависимост.</p>
+<p>Канцерогените увреждат ДНК в дихателните пътища и мутациите се натрупват. CHRNA5 променя отговора към никотина, така че носителите пушат повече. TERT влияе върху краищата на хромозомите и деленето на клетките.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2525,7 +2549,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Участват пигментни гени и гени на клетъчния цикъл.</p>
+<p>Рискът от меланом съчетава слънчева експозиция и наследственост. Честите варианти са в пигментни гени (MC1R, TYR, SLC45A2) и гени за бенки, поправка на ДНК и теломери. Редки варианти в CDKN2A имат много по-голям ефект в някои семейства.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2577,7 +2601,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>По-слабата пигментна защита позволява UV увреждане.</p>
+<p>Ултравиолетовите лъчи увреждат ДНК в меланоцитите. По-малкото еумеланин означава по-слаба защита. Когато мутации изключат спирачките на растежа, клонинг може да нарасне и да нахлуе. Многото бенки показват склонност към растеж на меланоцити.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2602,7 +2626,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Генетичният риск от чести варианти е умерен.</p>
+<p>Ракът на стомаха зависи силно от средата, преди всичко от трайна инфекция с Helicobacter pylori, както и от тютюна и храненето. Вариантите в PSCA и MUC1 имат скромен ефект; редки варианти в CDH1 причиняват наследствена дифузна форма.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2633,7 +2657,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Водеща причина е H. pylori.</p>
+<p>Трайната инфекция възпалява лигавицата с десетилетия. При някои хора следват загуба на жлези, чревна метаплазия и рак. PSCA и MUC1 влияят върху защитата и обновяването на лигавицата.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2658,7 +2682,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Ракът на щитовидната жлеза има заметна наследственост.</p>
+<p>Честите форми на рак на щитовидната жлеза имат значителен фамилен компонент. Сочат се локуси близо до FOXE1 и NKX2-1, управляващи развитието на жлезата. Облъчването в детска възраст е най-ясната външна причина.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2700,7 +2724,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Участват гени на развитието, като FOXE1.</p>
+<p>Повечето тумори произлизат от хормонообразуващите фоликуларни клетки и носят промени, поддържащи сигнала за растеж. Варианти близо до регулатори на развитието може да влияят на диференциацията. Много малки тумори растат много бавно.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2728,7 +2752,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Болестта на Крон е наследствена; важни са NOD2 и IL23R.</p>
+<p>Болестта на Крон е наследствена; за възпалителните чревни болести са открити над двеста локуса. При Крон изпъкват NOD2, IL23R и ATG16L1. Тютюнопушенето приблизително удвоява риска.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2779,7 +2803,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Нарушен имунен отговор към чревните бактерии.</p>
+<p>NOD2 помага на имунните клетки да разпознават части от бактериалната стена, а ATG16L1 – да разграждат уловени микроби. Слабост в тези функции и свръхактивен IL-23 поддържат възпаление навсякъде по червото, често в дълбочина.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2804,7 +2828,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Възпалителните чревни болести са полигенни.</p>
+<p>Възпалителните чревни болести включват болестта на Крон и улцерозния колит. Много локуси са общи и участват и в други имунни болести, други се различават. Значение имат произходът, микробиомът и средата.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2851,7 +2875,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Водещи са чревната бариера и имунитетът.</p>
+<p>Червото трябва да търпи огромен брой микроби, но да спира нашествениците. Дефекти в бариерата, слузта или имунната регулация нарушават равновесието. Крон засяга всеки участък през цялата стена, а колитът – вътрешната лигавица на дебелото черво.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2876,7 +2900,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Цьолиакията зависи силно от HLA-DQ2 и DQ8.</p>
+<p>Цьолиакията е имунна реакция към глутена с наследяемост около 75% при близнаци. Почти всеки, който я има, носи HLA-DQ2 или HLA-DQ8, което обяснява около 40% от наследяемостта; проучване на целия геном е открило още 39 локуса извън областта на HLA (Trynka и др., 2011).</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2919,7 +2943,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Те представят глутенови фрагменти на имунните клетки.</p>
+<p><strong>Установено:</strong> ензимът тъканна трансглутаминаза променя пептидите на глутена, които след това се свързват плътно с HLA-DQ2 или HLA-DQ8 върху антиген-представящите клетки. Това активира T клетки, които атакуват лигавицата на тънкото черво и сплескват нейните власинки, нарушавайки усвояването. Няколко локуса извън HLA действат в сигнализацията на T клетките и цитокините.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> защо само малцинство от хората с DQ2 или DQ8 развиват болестта. Подозират се инфекциите, чревните бактерии и времето на въвеждане на глутена.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2944,7 +2969,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Диабет тип 1 зависи от HLA, INS и PTPN22.</p>
+<p>Диабет тип 1 зависи силно от областта HLA, която носи най-голямата част от познатия генетичен риск. INS, PTPN22, IL2RA и много по-малки локуси добавят към него. Може да започне на всяка възраст.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2987,7 +3012,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Имунната система унищожава бета-клетките.</p>
+<p>Имунни клетки атакуват произвеждащите инсулин бета-клетки, обикновено в продължение на месеци или години. Автоантителата се появяват преди симптомите. Когато останат твърде малко клетки, кръвната захар се повишава и е нужен инсулин.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3012,7 +3037,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Участват HLA-DRB1 и PTPN22.</p>
+<p>Ревматоидният артрит (РА) е автоимунно заболяване на ставите с наследяемост около 50–60%. Голямо проучване на целия геном е определило 101 локуса (Okada и др., 2014). Най-силният е „споделеният епитоп“ на HLA-DRB1; други включват <em>PTPN22</em>, <em>PADI4</em>, <em>CTLA4</em> и <em>STAT4</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3059,7 +3084,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Имунна реакция възпалява ставите.</p>
+<p><strong>Установено:</strong> при РА имунната система напада обвивката на ставите. Споделеният епитоп на HLA-DRB1 улеснява представянето на цитрулинирани пептиди на T клетките; <em>PADI4</em> кодира ензим, който образува цитрулинирани протеини; а <em>CTLA4</em> и <em>CD28</em> регулират активирането на T клетките. Няколко рискови гена са мишени на одобрени лекарства за РА.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> начинът, по който тютюнопушенето, чревните и устните микроби и инфекциите задействат автоимунния отговор при хора с генетичната основа.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3084,7 +3110,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Лупусът е полигенен; известни са STAT4, IRF5 и HLA.</p>
+<p>Системният лупус еритематозус (СЛЕ) е автоимунно заболяване с висока наследяемост (оценявана около 40–65%). Проучвания на целия геном са открили десетки локуси при хора с европейски произход (Bentham и др., 2015) и още в по-късни анализи, съсредоточени в гени на имунната система като <em>HLA</em>, <em>IRF5</em>, <em>STAT4</em>, <em>ITGAM</em> и <em>TYK2</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3127,7 +3153,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Свръхактивен интерферон и автоантитела.</p>
+<p><strong>Установено:</strong> имунната система произвежда антитела срещу собствения ядрен материал на клетката. Локусите сочат към пътя на интерферон тип I (<em>IRF5</em>, <em>STAT4</em>, <em>TYK2</em>), към изчистването на отломки от мъртви клетки (комплементни гени и <em>ITGAM</em>) и към сигнализацията в B и T клетките. Нарушеното отстраняване на апоптотични клетки излага ядрени антигени на имунната система.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> ролята на средови провокатори като ултравиолетовата светлина и вирусните инфекции, които вероятно взаимодействат с тази основа.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3152,7 +3179,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Псориазисът зависи силно от HLA-C.</p>
+<p>Псориазисът е силно наследствен. HLA-C*06:02 е най-силният фактор, а IL23R, IL12B, TNIP1 и много други добавят по-малки ефекти. Инфекции, стрес, тегло и някои лекарства могат да отключат обостряне.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3196,7 +3223,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>IL-23 и Th17 ускоряват обновяването на кожата.</p>
+<p>Активирани имунни клетки отделят IL-23, IL-17 и TNF, които карат кожните клетки да се делят много по-бързо и да образуват дебели лющещи се плаки. Същото възпаление може да засегне ставите и е свързано с метаболитен и сърдечен риск.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3221,7 +3248,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Участват HLA-DRB1 и много имунни гени.</p>
+<p>Множествената склероза (МС) е автоимунно заболяване на мозъка и гръбначния мозък с наследяемост около 30%. Най-голямото проучване на целия геном е открило 233 локуса, включително 32 в областта на HLA (International Multiple Sclerosis Genetics Consortium, 2019). Най-силният единичен сигнал е <em>HLA-DRB1</em>*15:01.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3260,7 +3287,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Имунните клетки увреждат миелина.</p>
+<p><strong>Установено:</strong> при МС имунната система напада миелина - изолиращата обвивка около нервните влакна - причинявайки възпаление и увреждане на нервите. Свързаните локуси са обогатени в имунните клетки, особено T и B клетките, и в микроглията на мозъка; гените на <em>HLA</em> представят пептиди на T клетките.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> точният провокатор. Вирусът на Epstein–Barr е водещ кандидат, но само малка част от заразените развиват МС, така че трябва да действат и други фактори.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3285,7 +3313,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Астмата и алергиите са полигенни; известна е областта 17q21.</p>
+<p>Астмата е наследствена и разнородна по тип и начална възраст. Областта 17q21 (ORMDL3, GSDMB) е силно свързана с детската астма; други локуси са IL33, IL1RL1 и TSLP. Алергиите споделят голяма част от тази основа.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3328,7 +3356,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>IL33 насочва алергичен отговор.</p>
+<p>Раздразнената лигавица отделя алармени сигнали като IL-33 и TSLP, които задействат алергичен имунен отговор. Дихателните пътища се възпаляват, отделят повече слуз и лесно се стесняват.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3353,7 +3381,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Участват PTPN22, CTLA4 и HLA.</p>
+<p>Автоимунните болести на щитовидната жлеза са силно фамилни и по-чести при жените. Участват HLA, CTLA4, PTPN22 и специфични за жлезата гени. Йодният прием и някои лекарства също влияят.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3404,7 +3432,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Имунна атака понижава хормоните.</p>
+<p>Имунната система образува антитела срещу белтъци като тиреоидната пероксидаза и постепенно уврежда жлезата. Хормоните намаляват, а хипофизата повишава TSH, затова TSH е обичайният първи тест.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3429,7 +3457,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Зависи силно от HLA-B27 и ERAP1.</p>
+<p>Анкилозиращият спондилит (АС) е възпалителен артрит на гръбначния стълб и таза. Той е сред най-наследствените често срещани болести (над 90% при близнашки проучвания). Най-силният генетичен фактор е <em>HLA-B27</em>, носен от около 90% от европейските пациенти; проучванията на целия геном добавят локуси като <em>ERAP1</em>, <em>IL23R</em> и 2p15 (Cortes и др., 2013).</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3472,7 +3500,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Нарушено представяне на антигени и IL-23 сигнали.</p>
+<p><strong>Установено:</strong> HLA-B27 представя пептиди на имунните клетки, а ензимът <em>ERAP1</em> скъсява пептидите до подходяща дължина, преди да бъдат показани; вариантите в <em>ERAP1</em> имат значение само при хора, положителни за HLA-B27. Пътят на <em>IL23R</em> и IL-17 задвижва възпалението на местата, където сухожилията се прикрепват към костта, а лекарствата, които блокират IL-17 или TNF, са ефективно лечение.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> дали HLA-B27 действа чрез погрешно сгънат протеин, необичаен пептид или въздействие върху чревните бактерии; и трите остават хипотези.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3500,7 +3529,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Дълголетието е слабо наследствено.</p>
+<p>Продължителността на човешкия живот е само умерено наследствена: приблизително една четвърт от вариацията или по-малко при близнашки проучвания. Най-голямото генетично проучване на продължителността на живота е използвало продължителността на живота на около милион родители и е открило дузина локуси, включително <em>APOE</em>, <em>LPA</em>, <em>CHRNA3/5</em> и <em>CDKN2B</em> (Timmers и др., 2019). Дължината на левкоцитните теломери е по-наследствена, с над сто открити локуса (Codd и др., 2021), включително <em>TERT</em>, <em>TERC</em>, <em>OBFC1</em>, <em>NAF1</em> и <em>MYNN</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3535,7 +3564,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Локусите действат чрез сърцето и мозъка.</p>
+<p><strong>Установено:</strong> теломерите са повторения на ДНК в краищата на хромозомите, които се скъсяват при всяко клетъчно делене. Теломеразата (<em>TERT</em> и <em>TERC</em>) ги удължава, а протеините на CST комплекса (включително <em>OBFC1</em>) и на комплекса шелтерин ги защитават и регулират. Локусите за продължителност на живота действат най-вече чрез сърдечно-съдови болести и липиди (<em>APOE</em>, <em>LPA</em>) и поведението на тютюнопушене (<em>CHRNA3/5</em>) (Timmers и др., 2019).</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> че дължината на теломерите е двигател на стареенето, а не негов маркер. Това е спорно, а измерването на теломерите в кръвта не е валидиран предиктор на продължителността на живота за отделния човек.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3560,7 +3590,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Участват гени като TERT и TERC.</p>
+<p>Дължината на теломерите в левкоцитите е частично наследствена, с над сто локуса, включително TERT, TERC, RTEL1 и OBFC1. Влияят възрастта, полът, произходът и методът на измерване.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3603,7 +3633,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Теломерите пазят хромозомите и се скъсяват.</p>
+<p>Теломерите са повтарящи се ДНК последователности по краищата на хромозомите. Те се скъсяват при всяко делене, а теломеразата може да ги възстановява в някои клетки. И много късите, и много дългите са свързани с определени болести.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3628,7 +3658,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>HDL е наследствен; важен локус е CETP.</p>
+<p>HDL холестеролът („добрият“ холестерол) е силно наследствен. Проучването на Global Lipids Genetics Consortium на 1.65 милиона души е открило 923 области, свързани с поне един кръвен липид (Graham и др., 2021), сред тях гени като <em>CETP</em>, <em>LIPC</em>, <em>LPL</em>, <em>ABCA1</em> и <em>APOA1</em>.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3663,7 +3693,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>CETP обменя мазнини между липопротеините.</p>
+<p><strong>Установено:</strong> HDL частиците пренасят холестерол от тъканите обратно към черния дроб (обратен транспорт на холестерола) - процес, включващ <em>ABCA1</em>, <em>LCAT</em> и <em>CETP</em>, който разменя холестерол за триглицериди между HDL и другите липопротеини. Липопротеин липазата (<em>LPL</em>) разгражда богатите на триглицериди частици, което освобождава повърхностен материал, превръщащ се в HDL, така че повече активност на <em>LPL</em> върви с по-висок HDL и по-ниски триглицериди.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> че повишаването на самия HDL би защитило артериите. Изпитванията на лекарства, които повишават HDL, не са показали ясна полза, а функцията на HDL може да е по-важна от нивото му.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3691,7 +3722,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Лактазната персистенция се определя от варианти в MCM6.</p>
+<p>Лактазната персистенция - способността да се смила млечната захар като възрастен - е един от най-ясните примери за скорошна човешка еволюция. При европейците тя се определя главно от един-единствен вариант, −13910 C&gt;T (rs4988235), в гена <em>MCM6</em>, съседен на гена на лактазата <em>LCT</em> (Enattah и др., 2002). Алелът T (A на правата верига) поддържа лактазата включена в зряла възраст.</p>
+<p>Делът на хората, запазващи лактазата, пада от над 80% в северозападна Европа до доста под половината около Средиземноморието и в югоизточна Европа.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3727,7 +3759,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Те поддържат гена LCT активен.</p>
+<p><strong>Установено:</strong> лактазата е ензим в лигавицата на тънкото черво, който разгражда лактозата на глюкоза и галактоза. При повечето хора генът <em>LCT</em> се изключва след отбиването. Вариантът за персистенция е в регулаторна област в <em>MCM6</em> и поддържа <em>LCT</em> активен. Несмляната лактоза стига до дебелото черво, където бактериите я ферментират, причинявайки подуване, газове и редки изпражнения.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3752,7 +3784,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Обмяната на алкохол зависи от ADH1B и ALDH2.</p>
+<p>Употребата на алкохол е умерено наследствена, а генетиката влияе както на начина, по който тялото обработва алкохола, така и на това колко пият хората. Най-голямото проучване на пиенето, обхващащо до 1.2 милиона души, е открило около сто локуса за питиета на седмица (Liu и др., 2019). Двата най-известни варианта засягат ензимите, които разграждат алкохола: <em>ADH1B</em> (rs1229984) и <em>ALDH2</em> (rs671).</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3791,7 +3823,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>ADH образува ацеталдехид, ALDH2 го разгражда.</p>
+<p><strong>Установено:</strong> алкохолдехидрогеназата (<em>ADH1B</em>) превръща етанола в ацеталдехид - токсично съединение и известен канцероген. Алдехиддехидрогеназата (<em>ALDH2</em>) превръща ацеталдехида в безвреден ацетат. Бързият <em>ADH1B</em> или бавният <em>ALDH2</em> води до натрупване на ацеталдехид, което е неприятно и обезкуражава пиенето.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3816,7 +3848,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Влияят GC, CYP2R1 и DHCR7.</p>
+<p>Витамин D в кръвта (25-хидроксивитамин D) е отчасти наследствен. Проучвания на целия геном са открили варианти близо до <em>GC</em> (протеинът, свързващ витамин D), <em>CYP2R1</em> (чернодробният ензим, който образува 25-хидроксивитамин D) и <em>DHCR7</em> (прекурсорът в кожата) (Wang и др., 2010), а проучване на UK Biobank на над 400 000 души го е разширило до над сто локуса (Jiang и др., 2018). Заедно обаче честите варианти обясняват само малък дял от вариацията.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3855,7 +3887,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Гените засягат транспорта и активирането.</p>
+<p><strong>Установено:</strong> ултравиолетовата светлина B превръща 7-дехидрохолестерола в кожата във витамин D3. Черният дроб (<em>CYP2R1</em>) го превръща в 25-хидроксивитамин D - формата, която се измерва в кръвта, а бъбрекът го превръща в активния хормон 1,25-дихидроксивитамин D. Протеинът <em>GC</em> пренася тези форми в кръвта и влияе на колко е свободно за тъканите.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> многото други локуси, които действат главно върху липидния метаболизъм и кожата и не са проследени до механизъм.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3880,7 +3913,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">Обобщение на GWAS</div>
 <div class="narrative-text">
-<p>Претоварването с желязо е свързано главно с HFE C282Y.</p>
+<p>Наследствената хемохроматоза, при която тялото усвоява твърде много желязо, се причинява главно от един-единствен вариант в <em>HFE</em>, C282Y (rs1800562), открит през 1996 г. (Feder и др., 1996). Около 1 на 200 души от северноевропейски произход имат две копия; честотата е по-ниска в южна и източна Европа. Вторият вариант, H63D (rs1799945), е много по-чест и много по-маловажен.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3910,7 +3943,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">Биологични механизми</div>
 <div class="narrative-text">
-<p>Намаленият хепсидин увеличава усвояването.</p>
+<p><strong>Установено:</strong> черният дроб произвежда хепсидин - хормон, който ограничава усвояването на желязо в червата и освобождаването му от запасите. Протеинът <em>HFE</em> помага на черния дроб да усеща желязото и да произвежда хепсидин. Вариантът C282Y пречи на <em>HFE</em> да достигне повърхността на клетката, хепсидинът пада и твърде много желязо се усвоява и бавно се натрупва в черния дроб, сърцето, панкреаса и ставите.</p>
+<p><strong>Правдоподобно, но по-малко сигурно:</strong> защо някои хора с две копия на C282Y никога не развиват претоварване; участват други гени и фактори на начина на живот като алкохола.</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -4042,6 +4076,119 @@
               </div>
             </div>
           </div>
+        </section>
+<section class="report-section" id="s_quality">
+        <h2 class="section-heading">Бележки за качеството и доказателствата</h2>
+        <p class="pharma-intro">Как е проверена тази версия, какво е преизчислено за актуализацията от декември 2026 г. и какво е пренесено без промяна от версията от 16 ноември 2026 г.</p>
+        <h3 class="q-h">1. Файлът със суровите данни</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Позиция</th><th>Констатация</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Източник и формат</strong></td><td>Нископокривно цялогеномно секвениране на MyHeritage, формат MHv1.0, генотипове по правата верига на референтния геном build 37 (GRCh37); файлът е с дата 13 юни 2026 г. (UTC).</td></tr>
+        <tr><td><strong>Съдържание</strong></td><td>584 898 реда с генотипове на 584 894 различни позиции (четири позиции са повторени); 24 045 реда в X хромозомата; няма редове за Y или митохондриалния геном.</td></tr>
+        <tr><td><strong>Проверка на пола</strong></td><td>Няма хетерозиготни генотипове в X хромозомата, както се очаква при мъж.</td></tr>
+        <tr><td><strong>Пълнота</strong></td><td>Няма липсващи генотипове. Около 18.7% от автозомните генотипове са хетерозиготни.</td></tr>
+        <tr><td><strong>Ориентация на алелите</strong></td><td>Алелите са сравнени с тези в проучванията за всеки проверим локус във версията от 16 ноември (2036 от 2036 съвпадат). A/T и C/G варианти не могат да се проверят по верига само от буквите, затова в преизчислените оценки се запазват само при честота, съгласуваща се с референтните панели (бележка 5).</td></tr>
+        <tr><td><strong>Ограничение</strong></td><td>Файлът е от нископокривно секвениране, а не от генотипен чип, и отделните генотипове нямат оценка за качество. Проверката в трио (бележка 3) не открива несъответствия в най-влиятелните локуси; тя е проверка на качеството, а не доказателство за верността на всеки генотип.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">2. Какво е преизчислено и какво е пренесено</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Част от наръчника</th><th>Състояние</th><th>Основа</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL холестерол, триглицериди, ИТМ, ръст</strong></td><td>Преизчислено (декември 2026 г.)</td><td>Европейско проучване Pan-UKB, LD-групиране, обединена европейска референция; одит в бележки 3–6.</td></tr>
+        <tr><td><strong>Всички останали карти за признаци и заболявания</strong></td><td>Пренесено</td><td>Оценки и генотипове както във версията от 16 ноември (локуси от GWAS Catalog, центрирани спрямо тосканските честоти). Не са преизчислявани с описания тук одит.</td></tr>
+        <tr><td><strong>HDL оценка (карта за триглицериди), APOE маркери, лекарствено-генни находки, ClinVar скрининг, маркери за начин на живот</strong></td><td>Пренесено</td><td>Без промяна от версията от 16 ноември.</td></tr>
+        <tr><td><strong>Цвят на очи, коса и кожа (модел IrisPlex 2011)</strong></td><td>Пренесено; предстои актуализация</td><td>Официалният анализ с HIrisPlex-S още не е направен.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">3. Одит на версията от 16 ноември и семейни проверки</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Проверка</th><th>Резултат</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Карта за LDL</strong></td><td>Променена: от типична (z -0.04, 79 локуса, само тосканска референция) към висока категория (z около +1.5, 389 локуса, обединена референция). Причината не е изолирана (бележка 4).</td></tr>
+        <tr><td><strong>Карти за триглицериди, ИТМ и ръст</strong></td><td>Посоките съвпадат с ноемврийската версия (z тогава +0.90, -0.15 и -2.16; сега около +0.8, около 0 и около -2.5). Триглицеридите се опират на малко локуси, ИТМ остава неопределен, а ръстът се описва с ниска категория и диапазон, а не с един персентил.</td></tr>
+        <tr><td><strong>Съгласуваност на генотиповете</strong></td><td>Всички 5636 генотипа за оценките (389 + 718 + 940 + 3589) присъстват във файла; няма липсващи или несъвместими с алелите в проучването, а дозите съвпадат със суровите генотипове (0 разминавания).</td></tr>
+        <tr><td><strong>Проверка в трио</strong></td><td>За всеки признак 32-та най-влиятелни локуса са проверени в трио родител–дете: 125 уникални локуса, отчетени и при тримата, 0 менделови конфликта.</td></tr>
+        <tr><td><strong>Сравнение с брата</strong></td><td>При оценяване на същите локуси и алели всички 5636 генотипа са отчетени и при двамата братя. По-долу са суровите разлики в индекса.</td></tr>
+        </tbody>
+        </table></div>
+        <div class="audit-wrap"><p style="font-size:.84rem;margin:6px 0">Сурова претеглена разлика, изследваното лице минус брата (положително означава по-висок индекс при изследваното лице). Това са сурови единици на всеки модел, а не персентили, измервания или клинични резултати, и не се сравняват между признаците.</p></div><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Признак</th><th>Локуси</th><th>Разлика спрямо брата (сурови единици)</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL холестерол</strong></td><td>389</td><td>+0.464</td></tr>
+        <tr><td><strong>Триглицериди</strong></td><td>718</td><td>+1.265</td></tr>
+        <tr><td><strong>ИТМ</strong></td><td>940</td><td>-0.096</td></tr>
+        <tr><td><strong>Ръст</strong></td><td>3,589</td><td>-0.203 (около -0.24 SD на обединената референция)</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">4. Устойчивост на четирите преизчислени оценки</h3><p style="font-size:.9rem">Оценките са преизчислени с всяко алтернативно правило, спрямо всеки референтен панел и с поетапно изключване на всяка хромозома. Клетките показват z (брой локуси). Диапазонът от персентили в картите идва от тези проверки.</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Признак</th><th>Основно</th><th>Строги заместители (r² ≥ 0.8)</th><th>r&sup2; &ge; 0.6</th><th>Най-свободни (r² ≥ 0.3)</th><th>r² само от обединения панел</th><th>Без прореждане между локусите</th><th>Без проверка на честотата</th><th>Предишно строго правило (двата панела)</th><th>Предишно строго правило (обединен)</th><th>Само водещи от файла</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL холестерол</strong></td><td>+1.53 (389)</td><td>+1.39 (260)</td><td>+1.40 (352)</td><td>+1.31 (493)</td><td>+1.60 (400)</td><td>+1.60 (439)</td><td>+1.53 (390)</td><td>+1.52 (280)</td><td>+1.51 (292)</td><td>+1.69 (97)</td></tr>
+        <tr><td><strong>Триглицериди</strong></td><td>+0.77 (718)</td><td>+0.84 (461)</td><td>+0.68 (626)</td><td>+0.86 (916)</td><td>+0.89 (745)</td><td>+0.79 (799)</td><td>+0.79 (719)</td><td>+1.09 (491)</td><td>+1.21 (513)</td><td>+1.02 (151)</td></tr>
+        <tr><td><strong>ИТМ</strong></td><td>-0.04 (940)</td><td>-0.96 (551)</td><td>-0.37 (814)</td><td>-0.48 (1,148)</td><td>-0.14 (958)</td><td>-0.09 (976)</td><td>-0.04 (940)</td><td>-1.17 (566)</td><td>-0.77 (586)</td><td>-0.16 (135)</td></tr>
+        <tr><td><strong>Ръст</strong></td><td>-2.54 (3,589)</td><td>-1.42 (2,212)</td><td>-2.25 (3,159)</td><td>-2.19 (4,648)</td><td>-2.51 (3,699)</td><td>-2.60 (3,926)</td><td>-2.54 (3,589)</td><td>-1.54 (2,335)</td><td>-1.59 (2,433)</td><td>-1.14 (684)</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>Спрямо всеки референтен панел</strong> (основно правило, z):</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Признак</th><th>Обединен (313)</th><th>Тоскански + иберийски</th><th>Европейци от Юта</th><th>Иберийски</th><th>Тоскански</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL холестерол</strong></td><td>+1.53</td><td>+1.55</td><td>+1.50</td><td>+1.52</td><td>+1.66</td></tr>
+        <tr><td><strong>Триглицериди</strong></td><td>+0.77</td><td>+0.73</td><td>+0.84</td><td>+0.84</td><td>+0.63</td></tr>
+        <tr><td><strong>ИТМ</strong></td><td>-0.04</td><td>+0.00</td><td>-0.17</td><td>+0.06</td><td>-0.04</td></tr>
+        <tr><td><strong>Ръст</strong></td><td>-2.54</td><td>-2.44</td><td>-2.88</td><td>-2.31</td><td>-2.51</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>Изключване на всяка хромозома поотделно</strong> (обединена референция). Тестовете за концентрация сравняват оценките по хромозоми с референтния модел; малко p означава, че една хромозома доминира.</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Признак</th><th>Диапазон на z при изключване на хромозома</th><th>Хромозоми с отрицателен наклон</th><th>Тест за концентрация p</th><th>Най-голямо |z| на хромозома (p)</th><th>Непретеглен брой ефектни алели z</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL холестерол</strong></td><td>+1.29 to +1.69</td><td>7 of 21</td><td>0.56</td><td>2.04 (p 0.60)</td><td>+2.11</td></tr>
+        <tr><td><strong>Триглицериди</strong></td><td>+0.37 to +1.11</td><td>10 of 22</td><td>0.51</td><td>2.13 (p 0.55)</td><td>+0.13</td></tr>
+        <tr><td><strong>ИТМ</strong></td><td>-0.36 to +0.36</td><td>10 of 22</td><td>0.93</td><td>2.04 (p 0.60)</td><td>-0.41</td></tr>
+        <tr><td><strong>Ръст</strong></td><td>-2.77 to -2.11</td><td>14 of 22</td><td>0.45</td><td>1.85 (p 0.77)</td><td>-1.99</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>Самостоятелна оценка по качество на доказателството</strong> (z, локуси): локуси с водещ вариант във файла, после с близък заместител, после с по-слаби заместители.</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Признак</th><th>Отчетени директно</th><th>Заместител r² ≥ 0.8</th><th>Заместител r² 0.65-0.8</th><th>Заместител r² 0.5-0.65</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDL холестерол</strong></td><td>+1.69 (97)</td><td>+0.33 (150)</td><td>+1.31 (74)</td><td>+0.14 (68)</td></tr>
+        <tr><td><strong>Триглицериди</strong></td><td>+1.02 (151)</td><td>+0.06 (292)</td><td>-1.11 (126)</td><td>+1.55 (149)</td></tr>
+        <tr><td><strong>ИТМ</strong></td><td>-0.16 (135)</td><td>-1.24 (409)</td><td>+1.44 (190)</td><td>+0.91 (206)</td></tr>
+        <tr><td><strong>Ръст</strong></td><td>-1.14 (684)</td><td>-0.99 (1,483)</td><td>-2.00 (716)</td><td>-2.63 (706)</td></tr>
+        </tbody>
+        </table></div><p style="font-size:.9rem"><strong>Как се четат проверките.</strong> LDL остава във високата категория, а ръстът – доста под средното (под 10-ия персентил при основните правила, около 13-ия само с директно отчетени маркери) във всички проверки; триглицеридите остават между типични и умерено над средното; ИТМ не се установява, защото най-добре подкрепените локуси сочат под средното, а по-слабите заместители – над него. При ръста никоя хромозома или група не премахва наклона. Той е разпръснат в генома, което съответства както на действително ниска генетична склонност, така и на системно отместване между изследваната популация, референтните панели и произхода; тези проверки не могат да ги разграничат. Те са диагностика за съгласуваност, а не доказателство, че оценката е без отклонение.</p>
+        <h3 class="q-h">5. Метод на преизчислените (центрирани) оценки</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Стъпка</th><th>Какво е направено</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Източник</strong></td><td>Резултати от Pan-UKB за европейски произход, двата пола, рангово нормализирани признаци: LDL (фенотип 30780), триглицериди (30870), ИТМ (21001) и ръст (50). Ефектите са на копие от алтернативния алел.</td></tr>
+        <tr><td><strong>Подбор</strong></td><td>Варианти с геномна значимост (p ≤ 5e-8) без нискодостоверните редове: 42 735 (LDL), 76 593 (триглицериди), 79 322 (ИТМ) и 354 358 (ръст); групирани са само еднонуклеотидни варианти.</td></tr>
+        <tr><td><strong>Допустимост във файла</strong></td><td>Допустими са около 500 000 от 584 898 реда: изключени са X хромозомата, индели, неразрешими многоалелни позиции, нискодостоверни редове и A/T или C/G с честота 0.40–0.60.</td></tr>
+        <tr><td><strong>Групиране</strong></td><td>Поетапно по значимост в обединената референция от 313 души: водещият вариант премахва всички в рамките на 1 Mb с r² ≥ 0.1.</td></tr>
+        <tr><td><strong>Представяне на локус</strong></td><td>Водещият вариант, ако е във файла и е допустим; иначе вариантът във файла до 250 kb с най-висок r² към водещия (по-ниската стойност от обединения и тоскано-иберийския панел), поне 0.5, със собствения си ефект.</td></tr>
+        <tr><td><strong>Без двойно отчитане</strong></td><td>Заместител се запазва само ако r² с всеки запазен съсед до 1 Mb е под 0.1 в двата панела; ако r² не може да се изчисли, двойката се приема за зависима. Крайна проверка спира анализа при нарушение.</td></tr>
+        <tr><td><strong>Проверка на честотата</strong></td><td>Вариант с разлика в честотата над 0.10 спрямо обединената референция се маркира; изключва се само ако и панелът от Юта се различава с над 0.10. Съгласуваните по честота A/T и C/G се запазват с етикет.</td></tr>
+        <tr><td><strong>Центриране</strong></td><td>Оценката се сравнява с 10 000 симулирани души, съставени от фазирани референтни хаплотипи хромозома по хромозома (313 души: 99 от Юта, 107 иберийци, 107 тосканци). Позициите са емпирични персентили; z е за ориентация.</td></tr>
+        <tr><td><strong>Категории и несигурност</strong></td><td>Категории: ниска (под 10-ия персентил), под средната (10–25), около средната (25–75), над средната (75–90), висока (над 90). Бутстрап с преизбиране на 313-те референтни души дава 95% интервал; той отразява само референтната извадка, не грешката на проучването или разликата в произхода. Интервали (персентили): LDL 93.5–96.7; триглицериди 74.7–81.8; ИТМ 42.9–52.7; ръст 0.2–1.0.</td></tr>
+        <tr><td><strong>Покритие</strong></td><td>Уловен сигнал (претеглен по дисперсия): LDL 46%, триглицериди 40%, ИТМ 54%, ръст 36%. Основните пропуски са локуси без използваем маркер и редките варианти. Индексите са частични.</td></tr>
+        <tr><td><strong>Възпроизводимост</strong></td><td>Анализът с изключване на хромозоми възпроизведе точно всяка основна оценка за петте панела. Програмите преминаха собствените си тестове преди употреба.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">6. Референтно покритие и честотни ресурси</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Позиция</th><th>Подробности</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Референтни лица</strong></td><td>Обединен панел от 1000 Genomes с 313 души: 99 от Юта (CEU), 107 иберийци (IBS) и 107 тосканци (TSI).</td></tr>
+        <tr><td><strong>Съответствие по произход</strong></td><td>В 1000 Genomes няма български панел. Средната оценка за ръст се различава между панелите с над половин стандартно отклонение, затова позицията зависи от избрания панел.</td></tr>
+        <tr><td><strong>Изследвана популация</strong></td><td>Европейските резултати на Pan-UKB са предимно от британски участници; ефектите и честотите може да не се пренасят точно към Югоизточна Европа.</td></tr>
+        <tr><td><strong>Все още неизползвани</strong></td><td>Честоти за българска подгрупа (gnomAD v2.1) са възможна допълнителна проверка; тя не е направена.</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">7. Ресурси и версии</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>Ресурс</th><th>Употреба</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Обобщени статистики Pan-UKB за европейци</strong></td><td>Оценки за LDL, триглицериди, ИТМ и ръст (фенотипи 30780, 30870, 21001, 50).</td></tr>
+        <tr><td><strong>1000 Genomes Phase 3 (GRCh37), подмножество от 313 души</strong></td><td>LD, избор на заместители, алелни честоти и симулирана референция.</td></tr>
+        <tr><td><strong>GWAS Catalog, ClinVar и проверки в литературата</strong></td><td>Всички останали карти, както е описано в бележката за източниците (оценки и генотипове без промяна от 16 ноември). Разделите „Обобщение на GWAS“, „Биологични механизми“ и „Тълкуване и ограничения“ са добавени през декември; на 30 карти първите два са заменени с общия текст от наръчника на брата. Тези добавки не са проверени отново по източници. Разширеният текст за останалите 23 карти е по общи познания и също не е проверен по източници.</td></tr>
+        <tr><td><strong>Програми за анализ</strong></td><td>Pan-UKB scorer v2, проверка с изключване на хромозоми v1, скриптове за трио и сравнение с брата (съхранявани с файловете от анализа).</td></tr>
+        </tbody>
+        </table></div>
         </section>
       </div>
     </div>
