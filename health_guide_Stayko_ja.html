@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-    <title>Stayko Nenov - Genetic Health Guide</title>
+    <title>ネノフ・スタイコ - 遺伝的健康ガイド</title>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
     <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -170,7 +170,14 @@
 .gstrip{margin:14px 0 4px}.gstrip-name{display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--ink-3);margin-bottom:6px}
 .gstrip-bar{display:flex;gap:3px;height:32px}.gstrip-seg{display:flex;align-items:center;justify-content:center;font-size:.72rem;background:rgba(128,128,128,.14);color:var(--ink-3);border-radius:4px;min-width:64px;overflow:hidden;white-space:nowrap}
 .gstrip-seg.you{color:#fff;font-weight:600}.gstrip-cap{font-size:.7rem;color:var(--ink-3);margin-top:5px}
-</style>
+
+    /* Quality & Evidence Notes (table and heading rules) */
+    .q-h { font-family: 'EB Garamond', Georgia, serif; font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 26px 0 8px; }
+    .audit-wrap { overflow-x: auto; margin: 8px 0 14px; }
+    .audit-table { border-collapse: collapse; width: 100%; font-size: .84rem; line-height: 1.5; }
+    .audit-table th, .audit-table td { text-align: left; vertical-align: top; padding: 6px 10px; border-bottom: 1px solid var(--rule, #e4e0d8); }
+    .audit-table th { font-weight: 600; color: var(--ink-2, #555); white-space: nowrap; }
+  </style>
   </head>
 <body>
   <div class="mobile-bar">
@@ -192,7 +199,7 @@
       <a class="nav-link" href="#s_immune">免疫・自己免疫疾患</a>
       <a class="nav-link" href="#s_longevity">長寿と加齢</a>
       <a class="nav-link" href="#s_lifestyle">生活習慣・栄養</a>
-      <a class="nav-link" href="#s_pharma">薬理ゲノミクス</a>
+      <a class="nav-link" href="#s_pharma">薬理ゲノミクス</a> <a class="nav-link" href="#s_quality">品質とエビデンスに関する注記</a>
     </nav>
     <div class="nav-score">
       <div class="ns">
@@ -220,7 +227,7 @@
     <p class="cover-sub">遺伝的健康ガイド</p>
     <div class="cover-stats">
       <div class="cs">
-        <span class="cs-val">50</span>
+        <span class="cs-val">51</span>
         <span class="cs-lbl">分析した形質数</span>
       </div>
       <div class="cs">
@@ -232,7 +239,7 @@
         <span class="cs-lbl">良好シグナル数</span>
       </div>
       <div class="cs">
-        <span class="cs-val">2026年11月23日</span>
+        <span class="cs-val">2026年12月24日</span>
         <span class="cs-lbl">作成日</span>
       </div>
     </div>
@@ -240,7 +247,7 @@
   <div class="main">
     <div class="main-inner">
       <div class="disclaimer">
-        <strong>情報源：</strong> ヨーロッパ系の研究によるGWASカタログのスコアを、1000人ゲノム計画のトスカーナ人（TSI）のアレル頻度を基準に中心化し、イベリア人（IBS）でも確認しています。 アレルの方向は、可能な限りカタログの行で確認しています。文献に基づくものは「未検証」と明記しています。 これは医学的な助言ではなく、医師の診察の代わりにはなりません。</div>
+        <strong>出典：</strong>ヨーロッパ系集団の研究に基づくGWASカタログのスコアを、1000 Genomesのトスカーナ人（TSI）のアレル頻度を基準に中心化し、イベリア人（IBS）で確認しています。身長、LDLコレステロール、中性脂肪、BMI（2026年12月24日更新）には、Pan-UK BiobankのヨーロッパのGWAS要約統計と、トスカーナ人・イベリア人・ユタ州在住ヨーロッパ系の統合参照集団を使っています。方向はカタログの記載で可能な限り確認し、文献由来のものは未検証と明記しています。これは医学的助言ではなく、医療者の代わりにはなりません。</div>
       <section class="report-section" id="s_synthesis">
         <h2 class="section-heading">概要と総合的な統合分析</h2>
         <div class="narrative-body">
@@ -255,8 +262,10 @@
             <li>
               <strong>良好：</strong> ループス（z -1.94）、前立腺がん（z -2.31）、多発性硬化症（z -1.10）、関節リウマチ（z -1.10）、アルツハイマー病（z -1.09）、強直性脊椎炎（z -1.20）、セリアック病（z -1.01）、片頭痛（z -1.00）、大腸がん（z -1.07）。 セリアック病と片頭痛はしきい値ちょうどで、大腸がんは2つ目の参照集団では典型的な範囲です。</li>
             <li>
-              <strong>目立つ形質が1つ</strong> - 身長のスコアは低めです（z -2.66）。実際に測った身長のほうが、はるかに多くの情報を示します。</li>
+              <strong>目立つ形質が1つ</strong> - 身長のスコアは低めです（新しい手法でz -2.33）。多くのスコア算出版で低めに傾いていますが、一部は代理マーカーに依存しており、実際に測った身長のほうがはるかに多くの情報を示します。</li>
           </ul>
+          <p>
+          <strong>2026年12月24日に4つのスコアを再計算しました</strong>（身長、LDLコレステロール、中性脂肪、BMI）。新しいPan-UK Biobankの手法と、313人からなる統合ヨーロッパ参照集団を用いています。階層ではなく範囲で表しています。LDLは平均を上回る方向（版によって約70〜94パーセンタイル）、中性脂肪は低めに傾くものの頑健ではなく（約4〜30パーセンタイル）、BMIは結論が出せません。このガイドのほかのスコアは、前述のトスカーナ人を基準にした手法のままです。</p>
           <p>
           <strong>このファイルでは評価できないもの：</strong> APOE（rs429358が欠落）、CYP2C19 *2、VKORC1、G6PDとHFE C282Yの主要バリアント、MC1R R151C、DPYD *2A、CYP2D6のコピー数、HLAアレル、そして稀な高リスク遺伝子。</p>
           <p>
@@ -451,19 +460,19 @@
             <span class="zrow-z">+0.43</span>
           </div>
           <div class="zrow">
-            <span class="zrow-name">身長（典型より低い） <span style="color:var(--ink-3);font-size:.75em">(1,507遺伝子座)</span>
+            <span class="zrow-name">身長（低めの範囲） <span style="color:var(--ink-3);font-size:.75em">(3589遺伝子座)</span>
           </span>
             <div class="zstrip-track">
               <span class="zstrip-band">
             </span>
               <span class="zstrip-tick">
             </span>
-              <span class="zstrip-ring" style="left:9.5%;color:var(--ink-3)" title="最上位の遺伝子座を除いた場合: z -2.43">
+              <span class="zstrip-ring" style="left:13.5%;color:var(--ink-3)" title="最も影響の大きい遺伝子座を除くと：z 約-2.19">
             </span>
-              <span class="zstrip-dot" style="left:5.7%;background:var(--ink-3)" title="z -2.66">
+              <span class="zstrip-dot" style="left:11.3%;background:var(--ink-3)" title="z -2.33">
             </span>
             </div>
-            <span class="zrow-z">-2.66</span>
+            <span class="zrow-z">-2.33</span>
           </div>
           <p class="zchart-note" style="margin-top:1rem">順位付けするには遺伝子座が少なすぎる形質（参考として表示しており、階層はありません）：</p>
           <div class="zrow">
@@ -591,7 +600,14 @@
             <h3 class="trait-title">目の色</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>目の色は遺伝の影響が強い形質です。ヨーロッパ系の人では、青と茶色の違いの大部分は、<em>HERC2</em>と<em>OCA2</em>を含む15番染色体の短い領域に由来します。<em>HERC2</em>の1つの調節バリアント（rs12913832）がその多くを説明します（Sturmほか、2008年；Eibergほか、2008年）。<em>SLC24A4</em>、<em>TYR</em>、<em>IRF4</em>、<em>SLC45A2</em>などの遺伝子による効果はより小さく、中間的な色（緑、ヘーゼル）は最も予測が難しい色です。</p>
+                    <p>IrisPlexは6つのマーカーから目の色を予測する方法です。このカードでは、その6つについてあなたの遺伝子型を示しますが、公表されているモデルの重みが入手できなかったため、確率は示していません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>ここでは確率も色も示していません。</strong> 公開されているIrisPlexの重みはこのガイドでは利用できなかったため、6つのIrisPlexマーカーを遺伝子型と各アレルの方向として示しており、パーセンテージには換算していません。</p>
@@ -662,6 +678,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>主要マーカーのrs12913832はGGで、ヨーロッパ系では青などの明るい色の目と結びつきやすい型です。副次的なマーカーは混在しています。<em>OCA2</em>のコード領域バリアントrs1800407でTが1つ、<em>SLC24A4</em> rs12896399でTが1つ（TGと表示）、<em>IRF4</em> rs12203592でTが1つあり、<em>SLC45A2</em>と<em>TYR</em>はGGです。これらは確率を少しだけ動かし、主に青と中間的な色合いの間で効きます。主要マーカーだけでは決まらない場合に、より重要になります。</p>
+                    <p>主要マーカーがGGの場合、明るい色の目が圧倒的に多い結果ですが、公表されている検証研究では、青や茶色に比べて中間的な色の精度は低いと報告されています。モデルの重みがないため、副次的なマーカーが結果をどちらに傾けるかは言えず、確率は示していません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>目の色は、虹彩の間質にどれだけメラニンがあるかで決まります。青い目はメラニンが少なく、色は間質での光の散乱から生じます。<em>OCA2</em>はP蛋白質をコードし、メラニンを作る区画であるメラノソームが正しく働くのを助けます。<em>HERC2</em>のバリアントは調節領域にあり、虹彩の細胞での<em>OCA2</em>の活性を下げ、その結果メラニンが減ります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>それぞれの小さな遺伝子が最終的な色合いをどう調整するか。効果は小さく、メカニズムはあまり解明されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>あなたの目そのものが実際の色を示しており、遺伝子型はそれを説明する手がかりにすぎません。このカードから祖先や親子関係を推測しないでください。目の色は複数の遺伝子で受け継がれ、子どもに予想外の色が出ることはよくあります。</p>
+                    <p><strong>根拠：</strong>Sturmほか、<em>Am J Hum Genet</em> 2008;82:424；Eibergほか、<em>Hum Genet</em> 2008;123:177；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -677,7 +714,14 @@
             <h3 class="trait-title">髪と肌の色素</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>髪と肌の色は遺伝の影響が強い形質です。<em>MC1R</em>は赤毛、色白の肌、そばかすの主な遺伝子で、<em>KITLG</em>は金髪に関わり、<em>TYR</em>と<em>IRF4</em>は髪、肌、日焼けに影響します。<em>SLC24A5</em>と<em>SLC45A2</em>は、肌の色が明るいヨーロッパ系の人でほぼ共通のバリアントを持っています。UK Biobankのゲノムワイド研究では、髪の色や日焼けへの反応に関わる遺伝子座がさらに多く見つかっています（Morganほか、2018年；Viscontiほか、2018年）。</p>
+                    <p>HIrisPlex-Sは41のマーカーから髪、目、肌の色を予測する方法です。あなたのファイルで判定できるのは27個だけなので、このカードは遺伝子型を示すにとどめ、色の判定は行いません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>髪や肌の色の判定はしていません。</strong> 公式のHIrisPlex-Sツールに接続できず、41マーカーのうち14がこのファイルにありません（MC1Rの11マーカーのうち3つを含みます）。そのため、遺伝子型のみを示しています。</p>
@@ -738,6 +782,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>判定できた<em>MC1R</em>の赤毛バリアントはありません（最も強いrs1805008はCC）。ただし、11個ある<em>MC1R</em>マーカーのうち3個はファイルにないため、<em>MC1R</em>が完全に陰性だとは言えません。金髪に関わる<em>KITLG</em>のコピーを1つ（rs12821256 CT）、<em>TYR</em>のコピーを1つ（rs1042602 CA）、<em>IRF4</em>のコピーを1つ（rs12203592 CT）持っており、この組み合わせは日焼けへの反応が弱いことと関連します。</p>
+                    <p><em>SLC24A5</em>（AA）と<em>SLC45A2</em>（GG）は、ヨーロッパ系で一般的な明るい肌の遺伝子型です。ヨーロッパ系ではほぼ共通なので、ヨーロッパ人の範囲の中であなたがどの位置にあるかはほとんど示しません。全体としては色白のパターンですが、日焼けしやすさ（赤くなるか、黒くなるか）は、これらの遺伝子型より自分の経験から判断するほうが確実です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>メラノサイトは2種類の色素を作ります。ユーメラニン（茶〜黒）とフェオメラニン（赤〜黄）です。メラノサイト表面の受容体である<em>MC1R</em>は、活性があるとユーメラニンの産生に傾けます。機能を失うバリアントは産生をフェオメラニンに傾け、赤毛、白い肌、日焼けで赤くなりやすい傾向をもたらします。<em>KITLG</em>の近くにある調節バリアントは毛包での活性を下げ、ヨーロッパ系に多い金髪の最もよく研究された原因です（Guentherほか、2014年）。<em>SLC24A5</em>と<em>SLC45A2</em>は、メラノソーム膜の輸送体をコードし、作られる色素の量に影響します。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong><em>IRF4</em>の正確な役割。ほかの転写因子とともに色素の酵素を調節しているようです。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>これらの遺伝子型はパターンであり、肌が日光にどう反応するかの予測ではありません。遺伝子型にかかわらず、日焼け止めを使い、変わったほくろや変化するほくろは受診して確認してください。このカードは皮膚がんのリスクを推定するものではありません。</p>
+                    <p><strong>根拠：</strong>Morganほか、<em>Nat Commun</em> 2018;9:5271；Viscontiほか、<em>Nat Commun</em> 2018;9:1684；Guentherほか、<em>Nat Genet</em> 2014;46:748；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -753,7 +818,14 @@
             <h3 class="trait-title">男性型脱毛症</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>男性型脱毛症は遺伝の影響が強く、双生児研究では遺伝率が約80%とされ、多数の遺伝子が関わります。男性を対象とした最大規模のゲノムワイド研究では、数百の遺伝子座が見つかっています（Hagenaarsほか、2017年；Yapほか、2018年）。最も強い単一のシグナルは、X染色体上のアンドロゲン受容体遺伝子<em>AR</em>の近くにあります。</p>
+                    <p>このカードのスコアは、GWASカタログの8遺伝子座を使っています。現在知られている遺伝子座のごく一部です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +0.43、67パーセンタイル、8遺伝子座。最も影響の大きい遺伝子座（rs2497938）を除くとz +1.69。 スコアは全体として典型に近く、1つの保護的なマーカーがスコアを下げ、ほかは平均付近にあるため、階層にはしていません。</p>
@@ -799,52 +871,93 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>全体のスコアは典型に近い値（z +0.43、67パーセンタイル）ですが、これは2つの相反する力の合計です。<em>AR</em>の近くにあるX連鎖マーカー（rs2497938）はCCで、脱毛が少ないことと関連する遺伝子型であり、スコアを下げています。これを除くと、ほかの遺伝子座は脱毛が多い方向に傾きます（z +1.69）。つまり、典型に近いスコアの裏に、強い保護的なシグナルと、それ以外での弱い反対方向の傾きが隠れています。</p>
+                    <p>このXマーカーは父親ではなく母親から受け継いだもので、息子さんには伝わりません。スコアに使っているのは8遺伝子座だけで、既知の数百に比べると粗い読み取りです。もう1つのマーカーrs2180439（TT）は、カタログ上の研究で方向が一致しないため使っていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>男性の脱毛は、頭皮の毛包に働くアンドロゲンに左右されます。テストステロンは5α還元酵素によってジヒドロテストステロン（DHT）に変換され、DHTが毛乳頭のアンドロゲン受容体に結合すると、影響を受けやすい毛包が徐々に小さくなります（ミニチュア化）。5α還元酵素を阻害する薬は、この段階に作用します。X染色体上の<em>AR</em>と<em>EDA2R</em>の近くのバリアントが、最も強い一般的な遺伝的シグナルです。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>常染色体の遺伝子座が示唆するWNTシグナルなどの経路の寄与。これらの多くはメカニズムまで特定されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>今日の生え際が事実であり、このスコアから脱毛がどれだけ速く、どこまで進むかは言えません。保護的なXマーカーは傾向を下げますが、なくしはしません。脱毛が気になる場合は、医師や皮膚科医が治療を相談し、ほかの原因を除外できます。</p>
+                    <p><strong>根拠：</strong>Hagenaarsほか、<em>PLoS Genet</em> 2017;13:e1006594；Yapほか、<em>Nat Commun</em> 2018;9:5407；rs2497938の遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
         <div class="trait-row" id="n_height">
           <div class="trait-spine" style="color:var(--blue)">
-            <span class="spine-dot">
-          </span>
-            <span class="spine-line">
-          </span>
-            <span class="spine-risk">典型より低いスコア</span>
+            <span class="spine-dot"></span>
+            <span class="spine-line"></span>
+            <span class="spine-risk">低めの範囲。実際の身長の予測ではありません</span>
           </div>
           <div class="trait-content">
             <h3 class="trait-title">身長</h3>
             <div class="trait-narrative">
-              <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
-                <div class="narrative-text">
-                  <p>
-                  <strong>身長のスコア（1つの大規模な研究、研究内の遺伝子座は2,230、トスカーナ人の参照集団を基準に中心化）：</strong> z -2.66、0パーセンタイル、1507遺伝子座。最も影響の大きい遺伝子座（rs798554）を除くとz -2.43； on the second reference (IBS) z -2.48. これは典型的な範囲より低いスコアであり、階層ではありません。</p>
-                  <p>実際に測った身長のほうが、このスコアよりはるかに多くの情報を示します。このスコアが説明できるのは、人による違いの一部だけです。</p>
-                </div>
-              </div>
-              <div class="zstrips">
-                <div class="zstrip">
-                  <div class="zstrip-name">
-                    <span>身長</span>
-                    <span>z -2.66 · 0パーセンタイル · 1507遺伝子座</span>
-                  </div>
-                  <div class="zstrip-track">
-                    <span class="zstrip-band">
-                  </span>
-                    <span class="zstrip-tick">
-                  </span>
-                    <span class="zstrip-ring" style="left:9.5%;color:var(--blue)" title="最上位の遺伝子座を除いた場合: z -2.43">
-                  </span>
-                    <span class="zstrip-dot" style="left:5.7%;background:var(--blue)" title="z -2.66">
-                  </span>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">GWASの概要</div>
+                  <div class="narrative-text">
+                    <p>成人の身長は、最も遺伝性の高い形質の1つです。双生児研究や家族研究では、栄養状態のよい集団で遺伝率は約80%とされています。540万人を対象とした最大の研究では、一般的な遺伝的変異による遺伝率のほぼすべてを占める12,111の独立した一般的バリアントが見つかりました。これらはヨーロッパ系集団で身長のばらつきの約40%を説明しましたが、それ以外の祖先集団では約10〜20%にとどまりました。</p>
+                    <p>このカードのスコアは、ヨーロッパ系の参加者における立位身長のPan-UK Biobank解析（表現型50、男女、順位正規化）を使っています。独立したシグナルは10,916あり、そのうち3,589があなたのファイルで表現できました。</p>
                   </div>
                 </div>
-                <div class="zstrip-scale">
-                  <span>典型より低い</span>
-                  <span>トスカーナ人（TSI）の典型的な範囲</span>
-                  <span>典型より高い</span>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">遺伝的予測</div>
+                  <div class="narrative-text">
+                    <p><strong>多遺伝子スコア（Pan-UK Biobank、トスカーナ人・イベリア人・ユタ州在住ヨーロッパ系の統合参照集団）：</strong>z −2.33、低めの範囲で、参照集団の下位数パーセント（約1パーセンタイル。参照集団の再抽出による区間は約0.5〜1.6）、3,589遺伝子座です。スコアの算出ルールと参照集団によって、結果は1パーセント未満から下位約12%までの範囲に広がります（最も厳格な旧ルールでは約6〜10パーセンタイル）。どの1つの染色体を除いても5パーセンタイル未満にとどまり（z −2.61〜−1.93）、傾きはゲノム全体に広がっています（22本中15本の染色体が低めに傾く）。最も影響の大きい単一の遺伝子座（rs6728302）を除くと、zは約−2.19です。</p>
+                    <p><strong>カバー範囲：</strong>スコア化した3,589遺伝子座は、10,916のシグナルが持つ分散の約36%を捉えています。残りは、あなたのファイルに使えるマーカーや代理がなかったか、隣接するシグナルを二重に数えることになるものでした。これは一般的バリアントの部分的なスコアです（品質とエビデンスに関する注記の3と5を参照）。</p>
+                  </div>
                 </div>
-                <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
-              </div>
+                <div class="zstrips">
+                  <div class="zstrip">
+                    <div class="zstrip-name">
+                      <span>身長</span> <span>z −2.33 · 低めの範囲 · 3589遺伝子座</span>
+                    </div>
+                    <div class="zstrip-track">
+                      <span class="zstrip-band"></span>
+                      <span class="zstrip-tick"></span>
+                      <span class="zstrip-ring" style="left:13.5%;color:var(--blue)" title="最も影響の大きい遺伝子座（rs6728302）を除くと：z 約−2.19"></span>
+                      <span class="zstrip-dot" style="left:11.3%;background:var(--blue)" title="z -2.33"></span>
+                    </div>
+                  </div>
+                  <div class="zstrip-scale">
+                    <span>典型より低い</span> <span>統合参照集団の典型的な範囲</span> <span>典型より高い</span>
+                  </div>
+                  <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">詳細な分析</div>
+                  <div class="narrative-text">
+                    <p>これはあなたの定量的スコアの中で最も極端な値ですが、知っておくべき弱点が1つあります。リードバリアントがあなたのファイルから直接読み取れた684遺伝子座だけでは、結果は平均的です（z +0.05）。代理マーカーで表した2,905遺伝子座は、それぞれ低めです（品質の3段階でz −1.5、−1.9、−2.0。最も近い代理で最も低い）。遺伝子座の約5分の1から作ったスコアは、全体のスコアより穏やかになるのが普通で、ある程度の緩和は正常です。しかし、平均的な結果であることは、緩和だけで説明できる以上であり、偶然によるのか、あなたの祖先における代理マーカーの問題なのかは判断できません。したがって、低い結果は、複数のスコア算出ルールと染色体で繰り返されるという意味では確かで、直接読み取れた遺伝子座がそれを裏づけないという意味では不確かです。</p>
+                    <p>参照集団の選び方も影響します。ユタ州在住ヨーロッパ系の集団ではz −2.63、統合集団ではz −2.33、トスカーナ人ではz −2.26、イベリア人ではz −2.09です。1000 Genomesのデータにブルガリア人の集団はありません。スコアの元になった研究は主にイギリス人で、差の一部は、生物学ではなく、研究集団、参照集団、あなたの祖先のずれによるのかもしれません。パリンドローム型の遺伝子座を除くと、スコアはさらに低くなります（約0.4パーセンタイル）。高くはなりません。</p>
+                    <p>利用できる最良の一般的バリアントのスコアでも、ヨーロッパ系の身長のばらつきの約40〜45%しか説明できないため、低いスコアは傾きであって、結果ではありません。</p>
+                    <p>誤って読み取られた遺伝子型を調べる家族ベースの確認は、あなたの結果には適用されていません（品質とエビデンスに関する注記の7を参照）。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">生物学的メカニズム</div>
+                  <div class="narrative-text">
+                    <p><strong>確立している点：</strong>身長に関連する領域は、成長板（成長期の骨の端にある、骨が伸びる軟骨）で働く遺伝子や、より広く骨格の発達に関わる遺伝子に多く含まれます。独立したシグナルが多い領域は、生物学的に関連する遺伝子に富んでいます。個々の一般的バリアントが成人の身長を変える大きさは通常1センチメートルよりはるかに小さく、数千個が積み重なります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>ホルモンのシグナル（成長ホルモンとIGF-1）や細胞増殖の遺伝子が、残りのシグナルの多くを説明すること。経路解析はこれらのテーマを支持しますが、ほとんどの単一のシグナルはメカニズムまで特定されていません。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">解釈と限界</div>
+                  <div class="narrative-text">
+                    <p>これは、参照集団の人々より身長が低めになる遺伝的な傾向であり、測定値ではありません。あなたは成人なので、実際に測った身長が事実であり、このスコアがそれを上回る情報を与えることはありません。栄養や子どもの頃の健康も影響します。スコアは標準化された単位で、センチメートルに換算できません。参照集団の平均より標準偏差2つ分低いスコアは、身長が平均より標準偏差2つ分低いという意味ではありません。</p>
+                    <p><strong>根拠：</strong>Pan-UK Biobank GWAS、表現型50、ヨーロッパ系（Karczewskiほか、<em>Nature Genetics</em> 2025;57:2408）；Yengoほか、<em>Nature</em> 2022;610:704；Yengoほか、<em>Human Molecular Genetics</em> 2018;27:3641；Lango Allenほか、<em>Nature</em> 2010;467:832。</p>
+                  </div>
+                </div>
             </div>
           </div>
         </div>
@@ -853,49 +966,46 @@
         <h2 class="section-heading">心血管の健康</h2>
         <div class="trait-row" id="n_ldl_apoe">
           <div class="trait-spine" style="color:var(--blue)">
-            <span class="spine-dot">
-          </span>
-            <span class="spine-line">
-          </span>
-            <span class="spine-risk">ε2ではない。ε4の状態は未確定</span>
+            <span class="spine-dot"></span>
+            <span class="spine-line"></span>
+            <span class="spine-risk">平均を上回るスコア。ε2ではない。ε4は未確定</span>
           </div>
           <div class="trait-content">
             <h3 class="trait-title">LDLコレステロールとAPOE</h3>
             <div class="trait-narrative">
-              <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
-                <div class="narrative-text">
-                  <p>
-                  <strong>中心化スコア：</strong> z -0.03、49パーセンタイル、79遺伝子座。最も影響の大きい遺伝子座（rs2266788）を除くとz -0.33。 どちらも典型的な範囲内です。</p>
-                  <p>
-                  <strong>APOE：</strong> rs7412はCCで、ε2アレルは持っていません（TはAPOE ε2を示し、カタログの行で脂質を下げます。確認済み）。 APOEの2つ目のマーカーであるrs429358はファイルにないため、ε3かε4かを直接読み取ることはできません。 近くの2つの代理マーカー（rs4420638とrs2075650）はどちらもAAで、ヨーロッパ人でε4と一緒に伝わりやすいGアレルを持っていないことを意味します。 これはよく見られるε3/ε3のパターンと合致しますが、代理マーカーは判定ではありません。</p>
-                  <p>APOEの状態を知るかどうかは、個人的な選択です。確かな答えが必要になった場合は、カウンセリングを併せた臨床的なAPOE検査が確実な方法です。</p>
-                </div>
-              </div>
-              <div class="zstrips">
-                <div class="zstrip">
-                  <div class="zstrip-name">
-                    <span>LDLコレステロール</span>
-                    <span>z -0.03 · 49パーセンタイル · 79遺伝子座</span>
-                  </div>
-                  <div class="zstrip-track">
-                    <span class="zstrip-band">
-                  </span>
-                    <span class="zstrip-tick">
-                  </span>
-                    <span class="zstrip-ring" style="left:44.5%;color:var(--blue)" title="最上位の遺伝子座を除いた場合: z -0.33">
-                  </span>
-                    <span class="zstrip-dot" style="left:49.5%;background:var(--blue)" title="z -0.03">
-                  </span>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">GWASの概要</div>
+                  <div class="narrative-text">
+                    <p>LDLコレステロール（血中を運ばれる「悪玉」コレステロール）は、遺伝的バリアントの影響を強く受けます。これまでで最大の脂質研究であるGlobal Lipids Genetics Consortiumは、201の研究から165万人を統合し、少なくとも1つの血中脂質に関連する923のゲノム領域を見つけました。</p>
+                    <p>このカードのスコアは別の出典に基づいています。ヨーロッパ系のUK Biobank参加者で測定したLDLのPan-UK Biobank解析（表現型30780、男女、順位正規化）です。この解析では、ゲノムワイド有意な独立したシグナルが985あり、そのうち389があなたのファイルで表現できました。</p>
                   </div>
                 </div>
-                <div class="zstrip-scale">
-                  <span>典型より低い</span>
-                  <span>トスカーナ人（TSI）の典型的な範囲</span>
-                  <span>典型より高い</span>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">遺伝的予測</div>
+                  <div class="narrative-text">
+                    <p><strong>多遺伝子スコア（Pan-UK Biobank、トスカーナ人・イベリア人・ユタ州在住ヨーロッパ系の統合参照集団）：</strong>z +0.63、平均的な範囲と平均を上回る範囲の間で、参照集団の約73パーセンタイル、389遺伝子座です。12通りのスコア算出ルールと5つの参照集団を通じて、結果は約70〜94パーセンタイルに収まり、どの版でも平均を上回る方向に傾いています。基準の版は、比較的保守的なほうです。どの1つの染色体を除いても、zは+0.33〜+0.88（約63〜82パーセンタイル）です。最も影響の大きい単一の遺伝子座（rs6859、19番染色体）を除くと、zは約+0.78です。</p>
+                    <p><strong>カバー範囲：</strong>スコア化した389遺伝子座は、985のシグナルが持つ分散の約46%を捉えています。残りは、あなたのファイルに使えるマーカーや代理がなかったか、隣接するシグナルを二重に数えることになるものでした。これは一般的バリアントの部分的なスコアです（品質とエビデンスに関する注記の3と5を参照）。</p>
+                    <p><strong>APOE（上のスコアとは別の、単一遺伝子としての読み取り）：</strong>rs7412はCCなので、ε2アレルは持っていません（Tがε2を示し、カタログ上は脂質を下げる。確認済み）。APOEの2つ目のマーカーrs429358はファイルにないため、ε3とε4を直接読み取ることはできません。近くの代理2つ（rs4420638とrs2075650）はどちらもAAで、ヨーロッパ系でε4と一緒に伝わりやすいGアレルをどちらも持っていません。これは一般的なε3/ε3のパターンと整合しますが、代理は確定ではありません。</p>
+                    <p>APOEの状態を知るかどうかは、個人的な選択です。確かな答えが必要になった場合は、カウンセリングを併せた臨床的なAPOE検査が確実な方法です。</p>
+                  </div>
                 </div>
-                <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
-              </div>
+                <div class="zstrips">
+                  <div class="zstrip">
+                    <div class="zstrip-name">
+                      <span>LDLコレステロール</span> <span>z +0.63 · 平均〜平均を上回る範囲 · 389遺伝子座</span>
+                    </div>
+                    <div class="zstrip-track">
+                      <span class="zstrip-band"></span>
+                      <span class="zstrip-tick"></span>
+                      <span class="zstrip-ring" style="left:62.9%;color:var(--blue)" title="最も影響の大きい遺伝子座（rs6859）を除くと：z 約+0.78"></span>
+                      <span class="zstrip-dot" style="left:60.4%;background:var(--blue)" title="z +0.63"></span>
+                    </div>
+                  </div>
+                  <div class="zstrip-scale">
+                    <span>典型より低い</span> <span>統合参照集団の典型的な範囲</span> <span>典型より高い</span>
+                  </div>
+                  <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
+                </div>
               <div class="marker-votes">
                 <div class="marker-tag-grid">
                   <div class="marker-tag marker-tag--primary" title="CCはε2を持たない一般的な遺伝子型です。">
@@ -950,6 +1060,128 @@
                   </div>
                 </div>
               </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">詳細な分析</div>
+                  <div class="narrative-text">
+                    <p>平均を上回る傾きは、主に、最も強いバリアントがあなたのファイルから直接読み取れた97遺伝子座に支えられています。これらだけではz +1.20（約89パーセンタイル）で、正味の寄与の約96%を占めます。代理マーカーで表した292遺伝子座は、品質の3段階でほぼ中立です（z −0.35、+0.25、+0.01）。そのため、直接読み取れた遺伝子座を裏づけも否定もしません。</p>
+                    <p>19番染色体が最大の単独の寄与です。ここにはAPOE領域があり、これを除くとスコアはz +0.33（約63パーセンタイル）まで下がります。1つ除いたときにスコアがどれだけ動くかで見た、影響の大きい個別の遺伝子座は、rs6859（<em>NECTIN2</em>内、<em>APOE</em>から約30,000塩基対）、rs2965169（同じく19番染色体）、rs4299376（<em>ABCG5/ABCG8</em>領域、2番染色体）、rs1367117（<em>APOB</em> Thr98Ile、2番染色体）です。遺伝子の割り当ては、これらのバリアントの既知の位置に基づくもので、効果の方向はここでは再確認していません。</p>
+                    <p>5つの参照集団は、この形質ではよく一致しています（基準の版で約73〜74パーセンタイル）。313人の参照個体を再抽出すると、95%区間は約69〜77パーセンタイルです。この区間は参照集団の抽出だけを反映しており、研究の誤差、祖先のずれ、遺伝子型の読み誤りは含まれていません。</p>
+                    <p>誤って読み取られた遺伝子型を調べる家族ベースの確認は、あなたの結果には適用されていません（品質とエビデンスに関する注記の7を参照）。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">生物学的メカニズム</div>
+                  <div class="narrative-text">
+                    <p><strong>確立している点：</strong>LDLコレステロールの大部分は、肝臓の細胞にあるLDL受容体（遺伝子<em>LDLR</em>）を通って血中から取り除かれます。受容体の再利用はPCSK9によって制限され、粒子の産生はアポリポ蛋白B（<em>APOB</em>）に依存します。<em>ABCG5</em>と<em>ABCG8</em>は、腸や肝臓の細胞から腸管と胆汁へコレステロールと植物ステロールを戻すポンプをコードしており、ここの一般的バリアントはコレステロールの吸収量を変えます。スタチンが阻害する酵素<em>HMGCR</em>も脂質の遺伝子座です。<em>APOE</em>は肝臓が残存粒子を取り除くのを助け、そのε2型とε4型はLDLを逆の方向に動かします。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>ほかの数百に及ぶ一般的シグナルの大半は、効果の非常に小さい調節バリアントです。多くは肝臓での遺伝子の活動を介して働くと考えられますが、大半のシグナルでは原因の遺伝子が証明されていません。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">解釈と限界</div>
+                  <div class="narrative-text">
+                    <p>これはLDLがやや高めになる相対的な遺伝的傾向であり、測定値でも心臓病の予測でもありません。血液の脂質検査のほうがはるかに有益で、食事、体重、年齢、ほかの病気、薬でLDLは大きく変わります。コレステロール検査を受けたことがなければ、このスコアではなくその検査で調べてください。このページを理由に治療を変えてはいけません。</p>
+                    <p>スコアは標準化されており（順位正規化した単位）、mg/dLに換算できません。シグナルの一部しか捉えておらず、p ≤ 5×10<sup>−8</sup>での選択により効果量がわずかに過大評価されており、ブルガリア人ではなくヨーロッパ系の参照集団で較正されています。</p>
+                    <p><strong>根拠：</strong>Pan-UK Biobank GWAS、表現型30780、ヨーロッパ系、男女（Karczewskiほか、<em>Nature Genetics</em> 2025;57:2408）；Grahamほか、<em>Nature</em> 2021;600:675；APOEの遺伝子型はあなたのファイルから直接読み取りました（rs7412 CC；rs429358はファイルにありません）。</p>
+                  </div>
+                </div>
+            </div>
+          </div>
+        </div>
+        <div class="trait-row" id="n_tg">
+          <div class="trait-spine" style="color:var(--blue)">
+            <span class="spine-dot"></span>
+            <span class="spine-line"></span>
+            <span class="spine-risk">典型より低めの傾き。頑健ではありません</span>
+          </div>
+          <div class="trait-content">
+            <h3 class="trait-title">中性脂肪</h3>
+            <div class="trait-narrative">
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">GWASの概要</div>
+                  <div class="narrative-text">
+                    <p>血中の中性脂肪（主にカイロミクロンと超低密度リポ蛋白で運ばれる脂肪）は、中程度に遺伝し、多数の遺伝子が関わります。大規模な脂質研究では、数十から数百の遺伝子座が挙げられており、<em>APOA1–APOC3–APOA4–APOA5</em>クラスター、<em>LPL</em>、<em>GCKR</em>、<em>TRIB1</em>、<em>MLXIPL</em>、<em>ANGPTL3</em>、<em>FADS</em>クラスターなどが含まれます。</p>
+                    <p>このカードのスコアは、ヨーロッパ系の参加者における中性脂肪のPan-UK Biobank解析（表現型30870、男女、順位正規化）を使っています。ゲノムワイド有意な独立したシグナルは1,840あり、そのうち718があなたのファイルで表現できました。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">遺伝的予測</div>
+                  <div class="narrative-text">
+                    <p><strong>多遺伝子スコア（Pan-UK Biobank、トスカーナ人・イベリア人・ユタ州在住ヨーロッパ系の統合参照集団）：</strong>z −1.41、低めの範囲で、参照集団の約8パーセンタイル、718遺伝子座です。<strong>これは頑健な結果ではありません。</strong>参照集団の再抽出による95%区間（約6〜10パーセンタイル）は10パーセンタイルの線をまたいでいます。12通りのスコア算出ルールと5つの参照集団を通じて、推定値は約4〜30パーセンタイルに広がります。また、1つの染色体を除くと、約2〜21パーセンタイルの間で動きます（z −2.04〜−0.82）。最も影響の大きい単一の遺伝子座（rs964184）を除くと、zは約−1.96と平均よりさらに低くなります。つまり、この遺伝子座はスコアを典型から遠ざけるのではなく、典型の方向へ引き戻しています。</p>
+                    <p><strong>カバー範囲：</strong>スコア化した718遺伝子座は、1,840のシグナルが持つ分散の約40%を捉えています。残りは、あなたのファイルに使えるマーカーや代理がなかったか、隣接するシグナルを二重に数えることになるものでした。これは一般的バリアントの部分的なスコアです（品質とエビデンスに関する注記の3と5を参照）。</p>
+                  </div>
+                </div>
+                <div class="zstrips">
+                  <div class="zstrip">
+                    <div class="zstrip-name">
+                      <span>中性脂肪</span> <span>z −1.41 · 低めの範囲、頑健ではない · 718遺伝子座</span>
+                    </div>
+                    <div class="zstrip-track">
+                      <span class="zstrip-band"></span>
+                      <span class="zstrip-tick"></span>
+                      <span class="zstrip-ring" style="left:17.4%;color:var(--blue)" title="最も影響の大きい遺伝子座（rs964184）を除くと：z 約−1.96"></span>
+                      <span class="zstrip-dot" style="left:26.5%;background:var(--blue)" title="z -1.41"></span>
+                    </div>
+                  </div>
+                  <div class="zstrip-scale">
+                    <span>典型より低い</span> <span>統合参照集団の典型的な範囲</span> <span>典型より高い</span>
+                  </div>
+                  <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
+                </div>
+              <div class="marker-votes">
+                <div class="marker-tag-grid">
+                  <div class="marker-tag marker-tag--primary" title="rs328はLPLのSer447Terバリアントです。文献では、G（終止）アレルが中性脂肪の低さと関連しています（ここでは再確認していません）。あなたの1コピーは、スコアへの効果の方向と一致しています。">
+                    <span class="marker-tag-dot" style="background:var(--cat-a)"></span>
+                    <div class="marker-tag-main">
+                      <span class="marker-tag-gene">LPL</span>
+                      <span class="marker-tag-rsid">rs328</span>
+                      <span class="marker-tag-geno">CG</span>
+                      <span class="marker-tag-weight">中性脂肪を下げるアレルを1つ</span>
+                    </div>
+                  </div>
+                  <div class="marker-tag marker-tag--secondary" title="APOA1-APOC3-APOA4-APOA5クラスターのrs964184。文献では、Gアレルが中性脂肪の高さと関連しています（ここでは再確認していません）。">
+                    <span class="marker-tag-dot" style="background:var(--cat-b)"></span>
+                    <div class="marker-tag-main">
+                      <span class="marker-tag-gene">APOA5クラスター</span>
+                      <span class="marker-tag-rsid">rs964184</span>
+                      <span class="marker-tag-geno">GC</span>
+                      <span class="marker-tag-weight">中性脂肪を上げるアレルを1つ</span>
+                    </div>
+                  </div>
+                  <div class="marker-tag marker-tag--modifier" title="Gは中性脂肪を上げます（カタログで確認済み）。参照集団でのGは0.11です。">
+                    <span class="marker-tag-dot" style="background:var(--cat-a)"></span>
+                    <div class="marker-tag-main">
+                      <span class="marker-tag-gene">APOA5</span>
+                      <span class="marker-tag-rsid">rs2266788</span>
+                      <span class="marker-tag-geno">GA</span>
+                      <span class="marker-tag-weight">中性脂肪を上げるアレルを1つ</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">詳細な分析</div>
+                  <div class="narrative-text">
+                    <p>これは所見ではなく、弱い傾きとして受け止めてください。目立つ点が3つあります。第1に、傾きはどの染色体を含めるかに左右されます。8番染色体（<em>LPL</em>領域を含む64遺伝子座）を除くとスコアはz −0.82（約21パーセンタイル）に上がり、11番染色体（<em>APOA5</em>クラスター）を除くとz −2.04に下がります。第2に、結果は稀なアレルや低頻度のアレルに大きく依存しています。アレル頻度が5%未満の135遺伝子座が、正味の傾きの半分以上を占めます（単独でz −2.5）。一方、頻度が20%以上の404遺伝子座は、z −0.8（約21パーセンタイル）にとどまります。低頻度のアレルは、低カバレッジシーケンスの遺伝子型と313人の参照集団から作ったスコアの中で、最も確実性の低い部分です。第3に、より厳格なスコア算出ルールでは傾きが弱まります。代理マーカーにリードバリアントとのより強い相関を求めると約14〜15パーセンタイル、旧来の厳格なルールでは約24〜25パーセンタイル、リードバリアントがあなたのファイルにある151遺伝子座だけを使うと約20パーセンタイルです。</p>
+                    <p>2つの個別の遺伝子座が、このバランスをよく示しています。<em>LPL</em>ではSer447Terバリアント（rs328 CG）を1コピー持っており、これは中性脂肪が低いことと関連します。<em>APOA5</em>クラスター（rs964184 GC）では、中性脂肪が高いことと関連するアレルを1コピー持っています。2つはスコアを逆の方向に引っ張っており、多数の小さな効果から成る形質に典型的な姿です。</p>
+                    <p>効果量を無視したスコア（すべての遺伝子座を同じ重みで数える）では、約15パーセンタイル（z −1.06）です。ストランドが文字だけでは確認できないパリンドローム型（A/TまたはC/G）の18遺伝子座を除くと、z −1.57（約6パーセンタイル）になります。</p>
+                    <p>誤って読み取られた遺伝子型を調べる家族ベースの確認は、あなたの結果には適用されていません（品質とエビデンスに関する注記の7を参照）。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">生物学的メカニズム</div>
+                  <div class="narrative-text">
+                    <p><strong>確立している点：</strong>食後、腸は食事由来の脂肪をカイロミクロンに詰め、肝臓は自分で作った脂肪を超低密度リポ蛋白（VLDL）に詰めます。リポ蛋白リパーゼ（<em>LPL</em>）は、<em>GPIHBP1</em>によって血管壁に固定され、<em>LMF1</em>によって成熟し、これらの粒子から中性脂肪を切り出します。<em>APOC2</em>と<em>APOA5</em>はその働きを助け、<em>APOC3</em>とアンジオポエチン様蛋白質の<em>ANGPTL3</em>、<em>ANGPTL4</em>、<em>ANGPTL8</em>はそれを抑えます。これらの遺伝子で機能を失う稀なバリアントは、非常に高い中性脂肪を引き起こします。同じ遺伝子や<em>GCKR</em>などにある効果の小さな一般的バリアントが、人どうしの通常のばらつきを生みます。</p>
+                    <p><strong>議論のある点：</strong>中性脂肪そのものが動脈を傷つけるのか、それとも傷つける粒子の目印にすぎないのか。遺伝学研究は、冠動脈リスクを中性脂肪の値そのものではなく、コレステロールを運ぶapoB粒子の数と結びつけています。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">解釈と限界</div>
+                  <div class="narrative-text">
+                    <p>これは参照集団より中性脂肪が低めになる弱い傾向であり、健康に関する主張でも測定値でもありません。血中の中性脂肪は、直近の食事、飲酒、体重、血糖、甲状腺や腎臓の機能、薬によって変動するため、脂質検査のほうがこのスコアよりはるかに多くを教えてくれます。このスコアは、重い中性脂肪の病気の背後にある稀なバリアントを検出できません。</p>
+                    <p>スコアは標準化されており、シグナルの一部しか捉えておらず、ブルガリア人ではなくヨーロッパ系の参照集団で較正されています。正確なパーセンタイルを当てはめないでください。</p>
+                    <p><strong>根拠：</strong>Pan-UK Biobank GWAS、表現型30870、ヨーロッパ系（Karczewskiほか、<em>Nature Genetics</em> 2025;57:2408）；Grahamほか、<em>Nature</em> 2021;600:675；「Genetic determinants of plasma triglycerides」、<em>J Lipid Res</em> 2011（PMID 21041806）；「The Role of Triglyceride-rich Lipoproteins and Their Remnants in Atherosclerotic Cardiovascular Disease」、<em>Eur Cardiol Rev</em> 2023;18:e56。遺伝子型rs328、rs964184、rs2266788はあなたのファイルから直接読み取りました。</p>
+                  </div>
+                </div>
             </div>
           </div>
         </div>
@@ -965,13 +1197,20 @@
             <h3 class="trait-title">血栓と第V因子</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>静脈血栓症（脚や肺の深部静脈にできる血の塊）は、中程度に遺伝します。最もよく知られた一般的バリアントは、1994年に特定された第V因子ライデン（<em>F5</em>のrs6025）と、プロトロンビンG20210Aバリアント（<em>F2</em>のrs1799963）の2つです。ゲノムワイド研究では、<em>ABO</em>血液型領域、<em>F11</em>、<em>FGG</em>など、ほかにもいくつかの遺伝子座が加わっています。</p>
+                    <p>このカードのスコアは、GWASカタログの12遺伝子座を使っています。rs6025が大きく支配しているため、このカードでは個別の遺伝子型も示しています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>第V因子（F5）rs6025はTCです。</strong> カタログの行では、Tアレルが静脈血栓症のリスクアレルです（ヨーロッパ人の3つの大規模研究）。 トスカーナ人の参照集団での頻度はほぼゼロのため、Tを1コピー持つことは珍しいことです。 このパターンは、第V因子ライデンのヘテロ接合の保因者と合致します。ほとんどの保因者は実際に血栓症を起こさない、よく見られる血栓傾向です。 これがライデンアレルであるという点は文献に基づきます（ここでは未検証）。</p>
                   <p>
                   <strong>これは診断ではなく、手がかりとして受け止めてください。</strong> これは低カバレッジの全ゲノムファイルによる1回の判定であり、この種のデータによる稀なバリアントの判定は誤っていることがあります。 臨床的な第V因子ライデン検査が、確認するための方法です。 確認された場合は、長時間の移動、手術、ホルモン治療の前に医師に伝える価値があります。 このページを理由に薬を変更することは、決してしないでください。</p>
-                  <p>プロトロンビンrs1799963はGGで、もう一つのよく見られる血栓性バリアントのコピーはありません。 静脈血栓症のスコア (z +1.30, 90th percentile, from 12 loci; without its strongest locus (rs6025) z -0.92) ほぼ完全にrs6025に依存しているため、階層にはしていません。</p>
+                  <p>プロトロンビンrs1799963はGGで、もう一つのよく見られる血栓性バリアントのコピーはありません。 静脈血栓症のスコア（z +1.30、90パーセンタイル、12遺伝子座。最も影響の大きい遺伝子座（rs6025）を除くとz -0.92）は、ほぼ完全にrs6025に依存しているため、階層にはしていません。</p>
                 </div>
               </div>
               <div class="zstrips">
@@ -1022,6 +1261,28 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>rs6025はTCです。文献どおりTアレルがライデンアレルなら、あなたはヘテロ接合の保因者ということになります。ヘテロ接合の保因者は静脈血栓症のリスクが通常の数倍になります（公表されている推定は約3〜8倍）。ただし、もともと血栓は稀なので、ほとんどの保因者は一度も起こしません。重なったリスク要因のほうがはるかに重要です。手術、長時間動かないこと、長距離の移動、妊娠、エストロゲンやテストステロンの治療、がんなどです。</p>
+                    <p>Tアレルのトスカーナ人参照集団での頻度はほぼゼロですが、これはわずか107人のサンプルであることを反映しています。ヨーロッパ系全体では、ライデンアレルを持つ人は数パーセント（約3〜8%、地域により異なる）で、保因者であることは珍しいものの、稀ではありません。静脈血栓症のスコア（z +1.30、90パーセンタイル）は、同じシグナルを別の角度から見たものです。rs6025を除くとz −0.92まで下がるので、ほかの11遺伝子座はやや好ましい方向に傾いています。</p>
+                    <p>これは低カバレッジの全ゲノムファイルからの1回の遺伝子型の読み取りです。臨床検査で確認も否定もできます。確認された場合、あなたのきょうだいや子どもはそれぞれ2分の1の確率で保因しており、ご両親の少なくとも一方が保因していることになります。ご家族にとって知る価値のある情報です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>けがをすると、トロンビンがフィブリノーゲンをフィブリンに変えて血栓を作ります。活性化プロテインCは、活性化第V因子（第Va因子）を切断してこの過程を止めます。第V因子ライデンは506番目のアルギニンをグルタミンに置き換えます。ここはプロテインCが切る部位なので、第Va因子の不活性化が遅くなり、凝固が長く続きます（Bertinaほか、1994年）。プロトロンビンのバリアントは、プロトロンビンの量を増やします。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>ほかの遺伝子座の寄与。主に凝固因子、血小板、血液型抗原の量を変えると考えられます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>低カバレッジの1回の読み取りは手がかりであり、診断ではありません。このページを理由に、薬を開始、中止、変更しないでください。第V因子ライデンの検査で確認でき、確認によってあなたにとって何かが変わるかは医師が判断できます。手術、長距離移動、ホルモン治療の前には、結果を医師に伝えてください。遺伝子型にかかわらず、脚の腫れや痛み、突然の息切れ、胸の痛みがあれば、すぐに受診してください。</p>
+                    <p><strong>根拠：</strong>Bertinaほか、<em>Nature</em> 1994;369:64；Rosendaal、<em>Lancet</em> 1999;353:1167；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1040,7 +1301,14 @@
             <h3 class="trait-title">2型糖尿病</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>2型糖尿病は、多くの複雑な病気と同程度に遺伝し（遺伝率の推定は約30〜70%）、多数の遺伝子が関わります。大規模なゲノムワイド研究で数百の独立したシグナルが見つかっており、2018年のヨーロッパ系約90万人のメタ解析では243遺伝子座が報告されました（Mahajanほか、2018年）。</p>
+                    <p>このカードのスコアは、GWASカタログの129遺伝子座を使っています。現在知られているものの一部です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -0.46、32パーセンタイル、129遺伝子座。最も影響の大きい遺伝子座（rs1387153）を除くとz -0.69。 イベリア人（IBS）の参照集団ではz -0.54（最も影響の大きい遺伝子座を除くと-0.76）です。</p>
@@ -1071,52 +1339,92 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは典型より好ましい側にあり（z −0.46、32パーセンタイル）、特定の1つの遺伝子座に依存していません。最も強い<em>MTNR1B</em>の近くのrs1387153を除いても、z −0.69です。2つ目の参照集団（IBS）ではz −0.54で、2つの参照集団は一致しています。32パーセンタイルは中央に近く、どちらかの方向への傾きとは言えません。</p>
+                    <p>2型糖尿病の多遺伝子スコアはリスクを動かしますが、体重、腹囲、身体活動、食事、年齢、家族歴のほうがはるかに重要です。年齢と家族歴を除けば、いずれも変えることができます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>2型糖尿病の遺伝子座の多くは、膵臓のベータ細胞に影響します。インスリンをどれだけ作り、放出するか、あるいは細胞がどう発達するかに関わります。筋肉、肝臓、脂肪でのインスリン抵抗性を介して働く遺伝子座は、より少数です。例として、<em>TCF7L2</em>と<em>MTNR1B</em>（インスリン分泌と、メラトニンに対するベータ細胞の反応）、<em>PPARG</em>（脂肪細胞とインスリン感受性）があります。<em>MTNR1B</em>の近くの変異は、リスクアレルを持つ人で空腹時血糖を上げます。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>数百あるシグナルの大半では、責任のある遺伝子と細胞の種類がまだ証明されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>このスコアは診断ではなく、現在の血糖値の指標でもありません。空腹時血糖やHbA1cが、今の状態を示します。体を動かし続け、体重と腹囲を健康的な範囲に保つことが、遺伝子型にかかわらず最も効果的な手立てです。</p>
+                    <p><strong>根拠：</strong>Mahajanほか、<em>Nat Genet</em> 2018;50:1505；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
         <div class="trait-row" id="n_bmi">
           <div class="trait-spine" style="color:var(--blue)">
-            <span class="spine-dot">
-          </span>
-            <span class="spine-line">
-          </span>
-            <span class="spine-risk">典型的な範囲</span>
+            <span class="spine-dot"></span>
+            <span class="spine-line"></span>
+            <span class="spine-risk">平均的な範囲。結論は出せません</span>
           </div>
           <div class="trait-content">
             <h3 class="trait-title">BMI（体格指数）</h3>
             <div class="trait-narrative">
-              <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
-                <div class="narrative-text">
-                  <p>
-                  <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +0.04、51パーセンタイル、366遺伝子座。最も影響の大きい遺伝子座（rs7243357）を除くとz +0.23。 イベリア人（IBS）の参照集団ではz -0.01（最も影響の大きい遺伝子座を除くと+0.18）です。</p>
-                  <p>BMIのスコアは1つの大規模な研究（ヨーロッパ系の約110万人、366遺伝子座をスコア化）に基づき、実質的に典型的な値です。あなたの年齢でのBMIは、主に生活習慣で決まります。</p>
-                </div>
-              </div>
-              <div class="zstrips">
-                <div class="zstrip">
-                  <div class="zstrip-name">
-                    <span>BMI（体格指数）</span>
-                    <span>z +0.04 · 51パーセンタイル · 366遺伝子座</span>
-                  </div>
-                  <div class="zstrip-track">
-                    <span class="zstrip-band">
-                  </span>
-                    <span class="zstrip-tick">
-                  </span>
-                    <span class="zstrip-ring" style="left:53.8%;color:var(--blue)" title="最上位の遺伝子座を除いた場合: z +0.23">
-                  </span>
-                    <span class="zstrip-dot" style="left:50.7%;background:var(--blue)" title="z +0.04">
-                  </span>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">GWASの概要</div>
+                  <div class="narrative-text">
+                    <p>ボディマス指数（体重を身長の2乗で割った値）は、遺伝し、多数の遺伝子が関わります。最初の大規模研究では、合わせてBMIのばらつきの3%未満を説明する97遺伝子座が見つかりましたが、ゲノム全体の推定では、一般的バリアントが20%以上を説明しうるとされています。その後の、ヨーロッパ系約70万人の研究では、独立した集団でBMIのばらつきの約6%を説明する、ほぼ独立した941のバリアントが見つかりました。</p>
+                    <p>このカードのスコアは、ヨーロッパ系の参加者におけるBMIのPan-UK Biobank解析（表現型21001、男女、順位正規化）を使っています。独立したシグナルは1,570あり、そのうち940があなたのファイルで表現できました。</p>
                   </div>
                 </div>
-                <div class="zstrip-scale">
-                  <span>典型より低い</span>
-                  <span>トスカーナ人（TSI）の典型的な範囲</span>
-                  <span>典型より高い</span>
+                <div class="narrative-unit narrative-unit--gwas">
+                  <div class="narrative-kicker">遺伝的予測</div>
+                  <div class="narrative-text">
+                    <p><strong>多遺伝子スコア（Pan-UK Biobank、トスカーナ人・イベリア人・ユタ州在住ヨーロッパ系の統合参照集団）：</strong>z +0.19、平均的な範囲で、約58パーセンタイル、940遺伝子座です。<strong>率直に言えば、結論は出せません。</strong>参照集団の再抽出による区間は平均的な範囲にとどまります（約52〜62パーセンタイル）が、12通りのスコア算出ルールと5つの参照集団を通じて、推定値は約23〜79パーセンタイルに広がり、1つの染色体を除くと約32〜72パーセンタイルの間で動きます（z −0.48〜+0.57）。最も影響の大きい単一の遺伝子座（rs2962350）を除くと、zは約+0.07です。</p>
+                    <p><strong>カバー範囲：</strong>スコア化した940遺伝子座は、1,570のシグナルが持つ分散の約54%を捉えています。残りは、あなたのファイルに使えるマーカーや代理がなかったか、隣接するシグナルを二重に数えることになるものでした。これは一般的バリアントの部分的なスコアです（品質とエビデンスに関する注記の3と5を参照）。</p>
+                  </div>
                 </div>
-                <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
-              </div>
+                <div class="zstrips">
+                  <div class="zstrip">
+                    <div class="zstrip-name">
+                      <span>ボディマス指数</span> <span>z +0.19 · 平均的な範囲、結論は出せない · 940遺伝子座</span>
+                    </div>
+                    <div class="zstrip-track">
+                      <span class="zstrip-band"></span>
+                      <span class="zstrip-tick"></span>
+                      <span class="zstrip-ring" style="left:51.2%;color:var(--blue)" title="最も影響の大きい遺伝子座（rs2962350）を除くと：z 約+0.07"></span>
+                      <span class="zstrip-dot" style="left:53.2%;background:var(--blue)" title="z +0.19"></span>
+                    </div>
+                  </div>
+                  <div class="zstrip-scale">
+                    <span>典型より低い</span> <span>統合参照集団の典型的な範囲</span> <span>典型より高い</span>
+                  </div>
+                  <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">詳細な分析</div>
+                  <div class="narrative-text">
+                    <p>このスコアは、どちらの方向も確かには示していません。本来一致するはずの遺伝子座のグループが、両方向に食い違っています。非常に近い代理を持つ遺伝子座（409遺伝子座）だけではz −1.2、適度に近い代理を持つ遺伝子座（190遺伝子座）ではz +1.3、直接読み取れた遺伝子座（135遺伝子座）ではz +0.6です。このようなばらつきは、正味のシグナルが小さく、合計にノイズが多いときの典型的な姿です。最も寄与が大きいのは2番染色体（91遺伝子座）で、これを除くとスコアはz −0.48まで下がります。また、6番染色体にも敏感です（除くとz −0.18）。</p>
+                    <p>最もよく知られた一般的な肥満の遺伝子座である16番染色体の<em>FTO</em>は、スコア化した領域に含まれています。5つの参照集団では、基準の版で約53〜62パーセンタイルの幅になります。</p>
+                    <p>誤って読み取られた遺伝子型を調べる家族ベースの確認は、あなたの結果には適用されていません（品質とエビデンスに関する注記の7を参照）。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">生物学的メカニズム</div>
+                  <div class="narrative-text">
+                    <p><strong>経路解析で支持されている点：</strong>BMIに関連する遺伝子座は、中枢神経系で働く遺伝子、特に食欲やエネルギーバランスを制御する脳の領域で働く遺伝子に多く含まれます。遺伝子セット解析は、シナプス機能、グルタミン酸シグナル、インスリンの分泌と作用、エネルギー代謝、脂質の生物学、脂肪細胞の発達も示しています。稀な重度肥満の人では、レプチン–メラノコルチン経路で機能を失うバリアント（例：<em>MC4R</em>）が、最もよく理解されている原因です。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>BMIに関わる一般的バリアントの多くは、主に食欲や食行動を通じて働き、組織がエネルギーを燃やす仕組みを通じては、あまり働かないこと。証拠はその方向に傾いていますが、個々のシグナルがメカニズムまでたどられることは稀です。</p>
+                  </div>
+                </div>
+                <div class="narrative-unit narrative-unit--deep">
+                  <div class="narrative-kicker">解釈と限界</div>
+                  <div class="narrative-text">
+                    <p>あなたの年齢のBMIは、このスコアよりも、食事、活動量、睡眠、薬、健康状態、そして現在の体重に、はるかに強く左右されます。このスコアは、今後の体重の変化については何も語りません。小さくノイズの多いシグナルなので、正確なパーセンタイルを当てはめるべきではありません。BMIは脂肪と筋肉を区別しないため、体組成の大まかな目安にすぎません。</p>
+                    <p><strong>根拠：</strong>Pan-UK Biobank GWAS、表現型21001、ヨーロッパ系（Karczewskiほか、<em>Nature Genetics</em> 2025;57:2408）；Lockeほか、<em>Nature</em> 2015;518:197；Yengoほか、<em>Human Molecular Genetics</em> 2018;27:3641。</p>
+                  </div>
+                </div>
             </div>
           </div>
         </div>
@@ -1132,7 +1440,14 @@
             <h3 class="trait-title">痛風</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>痛風は、血中の尿酸（尿酸塩）が高いことで起こります。血清尿酸値の遺伝率は約40〜60%で、最大規模の遺伝学研究では100をはるかに超える遺伝子座が見つかっています（Tinほか、2019年）。最も強い一般的なシグナルは、尿酸を体内に出し入れする遺伝子にあります。<em>SLC2A9</em>、<em>ABCG2</em>、<em>SLC22A12</em>、<em>SLC17A1</em>、<em>SLC22A11</em>です。</p>
+                    <p>このカードのスコアは、GWASカタログの64遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +0.13、55パーセンタイル、64遺伝子座。最も影響の大きい遺伝子座（rs4697701）を除くとz +0.39。 イベリア人（IBS）の参照集団ではz +0.15（最も影響の大きい遺伝子座を除くと+0.44）です。</p>
@@ -1163,6 +1478,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは典型的です（z +0.13、55パーセンタイル）。最も強い遺伝子座、<em>SLC2A9</em>領域のrs4697701はスコアを下げています。これを除くとzは+0.39なので、ほかの63遺伝子座はやや高い方向に傾いています。2つ目の参照集団でも同様です（z +0.15、最も強い遺伝子座を除くと+0.44）。これだけ小さな幅では、このスコアはあなたを平均から区別できません。</p>
+                    <p>痛風は、遺伝以外の要因に大きく左右されます。アルコール（特にビールと蒸留酒）、糖分の多い飲料と果糖、肥満、腎機能、チアジド系利尿薬などの一部の薬です。男性は女性よりはるかに多く発症するため、40歳の男性であることは、遺伝子型にかかわらず、リスクの高いグループに入ります。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>腎臓は、体が作る尿酸の約3分の2を、尿細管の細胞にある輸送体を使って排泄します。排泄を減らすバリアント（<em>SLC2A9</em>、<em>ABCG2</em>など）は、血中の尿酸を上げます。尿酸が高いままだと、関節に尿酸ナトリウムの結晶ができ、免疫系のNLRP3インフラマソームが反応して、突然の痛みを伴う炎症の発作を起こします。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong><em>ABCG2</em>を介した腸からの排泄の役割と、数多くある小さなシグナルの背後にある遺伝子。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>このスコアから尿酸値や発作を予測することはできません。血中の尿酸の検査で、現在の値がわかります。突然、熱をもって腫れた関節（多くは足の親指）は、医師に診てもらい、痛風かどうかを確認して治療を決めてもらってください。このページに基づいて、尿酸を下げる薬を開始、中止しないでください。</p>
+                    <p><strong>根拠：</strong>Tinほか、<em>Nat Genet</em> 2019;51:1459；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1178,7 +1514,14 @@
             <h3 class="trait-title">脂肪肝と慢性腎臓病</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>脂肪肝（非アルコール性脂肪性肝疾患）には、<em>PNPLA3</em> I148M（Romeoほか、2008年）、<em>TM6SF2</em> E167K（Kozlitinaほか、2014年）、<em>GCKR</em>、<em>MBOAT7</em>など、いくつかの強い一般的なシグナルがあります。慢性腎臓病は、主に腎機能（eGFR）を通じて研究されており、大規模なゲノムワイド研究で400を超える遺伝子座が見つかっています（Wuttkeほか、2019年）。<em>UMOD</em>領域もその1つです。</p>
+                    <p>ここで使ったカタログの記載には、脂肪肝が3遺伝子座、腎臓病が7遺伝子座しかなく、順位づけにはまったく足りません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +0.25、60パーセンタイル、3遺伝子座。最も影響の大きい遺伝子座（rs2642442）を除くとz -0.24。 イベリア人（IBS）の参照集団ではz +0.37（最も影響の大きい遺伝子座を除くと-0.18）です。</p>
@@ -1209,6 +1552,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>3遺伝子座では、脂肪肝のスコア（z +0.25、60パーセンタイル）は、役に立つ意味でのスコアとは言えません。1つの遺伝子座（rs2642442）が傾きを作っており、それを除くとz −0.24になります（符号が反転）。2つ目の参照集団ではz +0.37、最も強い遺伝子座を除くと−0.18で、同じ反転が起こります。腎臓のスコア（7遺伝子座、z −0.28）も同様に情報がありません。これらの数値は参考にすぎません。</p>
+                    <p>よく知られた<em>PNPLA3</em>と<em>TM6SF2</em>のバリアントは、このカードでスコア化した遺伝子座に含まれていないため、脂肪肝に対する最も強い既知の一般的な遺伝的影響は反映されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>脂肪肝では、肝臓の細胞に脂肪がたまります。<em>PNPLA3</em> I148Mは、肝細胞内の脂肪滴の分解を減らし、より多くの脂肪が残ります。<em>TM6SF2</em> E167Kは、肝臓からVLDL粒子として脂肪を送り出す量を減らします。腎臓では、<em>UMOD</em>がウロモジュリンという、腎臓の尿細管で作られ、塩分の処理や尿路感染への防御に関わる蛋白質をコードしています。一般的なバリアントはその量を変え、腎機能や血圧と関連します。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>残りの遺伝子座の大半が、肝臓の脂肪や腎臓のろ過をどう変えるのか。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>肝臓と腎臓の健康を実際に調べるには、遺伝的なスコアではなく、血液検査と尿検査が適しています。肝臓にはALTとAST、腎臓にはeGFRと尿中アルブミン／クレアチニン比です。体重、血圧、血糖、飲酒は、遺伝子型よりはるかに重要です。</p>
+                    <p><strong>根拠：</strong>Romeoほか、<em>Nat Genet</em> 2008;40:1461；Kozlitinaほか、<em>Nat Genet</em> 2014;46:352；Wuttkeほか、<em>Nat Genet</em> 2019;51:957；スコアに使ったGWASカタログの記載。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1224,7 +1588,14 @@
             <h3 class="trait-title">MTHFR</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>MTHFRは多遺伝子スコアではなく、単一の遺伝子です。一般的バリアントC677T（rs1801133）は、血中ホモシステインに対する最もよく知られた遺伝的影響で（Frosstほか、1995年）、大規模なヨーロッパ系の遺伝学研究でも、<em>MTHFR</em>はホモシステインの主要な遺伝子座の1つです。2つ目の一般的バリアントA1298C（rs1801131）の効果はより弱いものです。</p>
+                    <p>ここで使ったカタログの記載（4万4千人を超えるヨーロッパ系）では、rs1801133のAアレルがホモシステインの高さと関連しています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>rs1801133はGGです。</strong> カタログの行では、Aアレルが44,000人を超えるヨーロッパ人でホモシステインを上げます。あなたはAを持っていないため、通常の型で、バリアントの影響は想定されません。 この結果を理由にメチル葉酸を摂る必要はありません。</p>
@@ -1256,6 +1627,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>C677Tバリアント（rs1801133 GG）のコピーは持っていません。これは通常の型で、酵素活性は十分にあり、このバリアントからホモシステインへの影響は予想されません。2つ目のバリアントrs1801131では、Gアレル（文献では1298C型）を1コピー持っています。1298C型だけでは、酵素活性の変化はわずかです。心配されることの多い複合的な状況（各バリアントを1コピーずつ）は、C677Tのコピーがないため生じません。</p>
+                    <p>どちらのバリアントも非常に一般的です。あなたの組み合わせは最も多いものの1つで、リスクを示す所見ではありません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>MTHFR酵素は5-メチルテトラヒドロ葉酸を作ります。これは、ホモシステインをメチオニンに戻すためにメチル基を供給する葉酸の形です（この段階にはビタミンB12も必要）。C677Tバリアント（Ala222Val）は酵素を熱に弱くし、活性を下げます。1コピーの人で約3分の1、2コピーの人で約3分の2です（Frosstほか、1995年）。葉酸が不足すると、この影響は強まります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>A1298Cバリアント単独での臨床的な影響。研究では一貫して示されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>専門家のガイドラインは、MTHFRの日常的な遺伝子型検査を勧めていません。一般的なバリアントは臨床上の対応を変えないためです（Hickeyほか、2013年）。この結果を理由にメチル葉酸を摂る必要はありません。葉酸やB12の状態が気になる場合は、これらのビタミンとホモシステインの血液検査のほうが、遺伝子型より役に立ちます。</p>
+                    <p><strong>根拠：</strong>Frosstほか、<em>Nat Genet</em> 1995;10:111；Hickeyほか、<em>Genet Med</em> 2013;15:153；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1271,7 +1663,14 @@
             <h3 class="trait-title">胆石</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>胆石症は中程度に遺伝します。最も強い一般的なシグナルは<em>ABCG8</em>にあり（D19Hバリアントと、rs4245791などの近くのバリアント）、アイスランドなどヨーロッパのコホートを対象にしたゲノムワイド研究では、合計21遺伝子座が見つかりました（Ferkingstadほか、2018年）。胆汁酸とコレステロールの扱いに関わる遺伝子が目立ちます。</p>
+                    <p>このカードのスコアは、GWASカタログの11遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.08、14パーセンタイル、11遺伝子座。最も影響の大きい遺伝子座（rs4245791）を除くとz +0.81。 イベリア人（IBS）の参照集団ではz -1.04（最も影響の大きい遺伝子座を除くと+0.52）です。</p>
@@ -1302,6 +1701,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは好ましく見えます（z −1.08、14パーセンタイル）が、これは1つの遺伝子座によって作られています。最も強い<em>ABCG8</em>領域のrs4245791がスコアを大きく下げており、これを除くとz +0.81です。2つ目の参照集団でも同じ姿です（−1.04、最も強い遺伝子座を除くと+0.52）。平たく言えば、ほかの10遺伝子座はやや胆石のリスクが高い方向に傾いており、好ましい1つの遺伝子型がそれを打ち消し、さらに上回っています。この結果は階層として順位づけしていません。</p>
+                    <p>遺伝以外の要因は強力です。高い年齢、女性、妊娠、肥満、急激な減量、食物繊維が少なく脂肪の多い食事、一部の薬は、胆石のリスクを高めます。ほとんどの胆石は症状を起こしません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>胆石の大半はコレステロールでできています。<em>ABCG5</em>と<em>ABCG8</em>は、肝臓の細胞から胆汁へコレステロールを送り出すポンプをコードしています。一般的な<em>ABCG8</em> D19Hバリアントはポンプの活性を高め、胆汁のコレステロールが多くなって結晶化し、石になりやすくなります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>ほかの遺伝子座の役割。胆汁酸の合成や胆嚢の収縮に影響すると考えられます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>これは診断ではありません。胆石は超音波検査で見つかり、症状は食後に繰り返す右上腹部の痛みで、吐き気を伴うこともあります。激しい痛み、発熱、皮膚や目の黄ばみは、すぐに医療機関で診てもらう必要があります。このスコアは、検診を勧めるものではありません。</p>
+                    <p><strong>根拠：</strong>Ferkingstadほか、<em>Nat Commun</em> 2018;9:5101；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1320,7 +1740,14 @@
             <h3 class="trait-title">統合失調症</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>統合失調症は遺伝の影響が強く、遺伝率は60〜80%と推定されています。最大規模のゲノムワイド研究は、統合失調症の76,755人と対照243,649人を比較し、287の関連領域を見つけました（Trubetskoyほか、2022年）。関連する遺伝子は、興奮性・抑制性のニューロンとシナプスの生物学に集中しています。</p>
+                    <p>このカードのスコアは、GWASカタログの112遺伝子座を使っています。その研究の全リストより小さく古いセットなので、粗い順位づけです。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +1.97、98パーセンタイル、112遺伝子座。最も影響の大きい遺伝子座（rs75968099）を除くとz +1.76。 2つ目の参照集団（IBS）ではz +1.72（最も影響の大きい遺伝子座を除くと+1.53）で、シグナルは変わりません。</p>
@@ -1351,6 +1778,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>あなたのスコアはトスカーナ人の参照集団では高く（z +1.97、98パーセンタイル）、1つの遺伝子座に依存していません。最も強いrs75968099を除いても、z +1.76で、2つ目の参照集団ではz +1.72です。したがって、シグナルは1つのマーカーに引っ張られているのではなく、広く分布しています。傾きの大きさは正確ではありません。カタログに基づくスコアは、規模の異なる研究を混ぜており、効果を過大に見積もることがあります。</p>
+                    <p>より重要なのは、これが意味しないことです。統合失調症は生涯で約1%の人に起こり、最もスコアが高い人でも、大多数は発症しません。一般的バリアントのスコアは、誰が病気になるかのごく一部しか説明しません。最初のエピソードは、主に10代後半から30代前半に始まるため、40歳で初めて発症することは多くありません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>関連する遺伝子はニューロンに集まっており、特にシナプス（神経細胞どうしのつながり）の機能と、グルタミン酸およびGABAのシグナルに関わります。抗精神病薬の標的であるドパミンD2受容体の遺伝子（<em>DRD2</em>）も、遺伝子座の1つです（Trubetskoyほか、2022年）。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>免疫と発達の経路。主要組織適合遺伝子複合体のよく知られたシグナルには補体遺伝子<em>C4</em>が関わり、提案されているメカニズムは、思春期のシナプスの過剰な刈り込みです（Sekarほか、2016年）。ただし、この説明がこの病気にどこまで当てはまるかは、今も研究中です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>このスコアは何も診断できず、あなたやお子さんに関する判断に使えるものでもありません。診断を意味するからではなく、あなたのファイルで目立つため、ここに示しています。思春期の大麻の使用や、幼少期の強いストレスといった遺伝以外の要因も影響します。あなたやご家族に気になる症状があれば、医師が力になれます。このカードによって、自分自身の見方を変える必要はありません。</p>
+                    <p><strong>根拠：</strong>Trubetskoyほか、<em>Nature</em> 2022;604:502；Sekarほか、<em>Nature</em> 2016;530:177；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1366,7 +1814,14 @@
             <h3 class="trait-title">アルツハイマー病（ポリジェニックな部分）</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>晩発性アルツハイマー病は遺伝の影響が強く（約60〜80%）、最大規模の研究では、臨床診断またはそれに準じた症例111,326人と対照677,663人を統合して、75のリスク遺伝子座が見つかりました（Bellenguezほか、2022年）。最も強い単一の遺伝子は<em>APOE</em>で、このカードのスコアはそれ以外のゲノム部分をカバーし、<em>APOE</em>は含めていません。</p>
+                    <p>このスコアは、GWASカタログの33遺伝子座を使っています。この75のうちの一部です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.09、14パーセンタイル、33遺伝子座。最も影響の大きい遺伝子座（rs2075650）を除くとz -1.16。 イベリア人（IBS）の参照集団ではz -1.04（最も影響の大きい遺伝子座を除くと-1.08）です。</p>
@@ -1397,6 +1852,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>多遺伝子の部分は好ましい側にあります（z −1.09、14パーセンタイル）。1つの遺伝子座に依存せず、最も強いrs2075650（<em>APOE</em>の近くにあります）を除いてもz −1.16です。2つ目の参照集団ではz −1.04です。最大規模の研究では、似たスコアを作り、最も低い10分位から最も高い10分位へ移ると、年齢と<em>APOE</em> ε4の影響に加えて、アルツハイマー病のリスクが約1.6〜1.9倍変わるだけと報告されました。したがって、14パーセンタイルから中央値に向かう動きは、絶対的には小さなものです。</p>
+                    <p>あなたの<em>APOE</em>の代理（rs4420638とrs2075650）は、どちらもGアレルを持たず、rs7412はCC（ε2なし）です。ε4を決めるマーカーrs429358はファイルにありません。このパターンは一般的なε3/ε3型と整合しますが、証明にはなりません（LDLとAPOEのカードを参照）。年齢が圧倒的に大きなリスク要因であり、60代半ばより前の認知症は稀です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>関連する遺伝子座の経路解析は、アミロイドβとタウの処理への関与を裏づけ、脳の免疫細胞であるミクログリアを強く示しています（Bellenguezほか、2022年）。<em>APOE</em>は、アミロイドの除去や脳でのコレステロールの扱いに影響します。ほかの遺伝子座は、エンドサイトーシス、免疫のシグナル（<em>TREM2</em>、<em>CR1</em>）、脂質代謝で働きます。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>2022年の研究で特定された腫瘍壊死因子の経路が原因であること。遺伝学的な証拠は支持していますが、病気での役割はまだ検証中です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>これはアルツハイマー病の検査ではなく、今日のあなたの記憶力については何も語りません。40歳の時点で、将来の認知症のリスクを下げる最も裏づけのある方法は、血圧、聴力、身体活動、喫煙、飲酒、体重、糖尿病の管理です（Livingstonほか、2020年）。<em>APOE</em>の遺伝子検査は個人の選択であり、カウンセリングとともに行うのが最善です。</p>
+                    <p><strong>根拠：</strong>Bellenguezほか、<em>Nat Genet</em> 2022;54:412；Livingstonほか、<em>Lancet</em> 2020;396:413；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1412,7 +1888,14 @@
             <h3 class="trait-title">片頭痛</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>片頭痛は中程度に遺伝します（双生児研究で約40〜50%）。ゲノムワイド研究では100を超えるリスク遺伝子座が見つかっており（Gormleyほか、2016年；Hautakangasほか、2022年）、血管と神経細胞の両方の生物学にまたがっています。</p>
+                    <p>このカードのスコアは、GWASカタログの24遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.00、16パーセンタイル、24遺伝子座。最も影響の大きい遺伝子座（rs6790925）を除くとz -0.67。 イベリア人（IBS）の参照集団ではz -0.88（最も影響の大きい遺伝子座を除くと-0.54）です。</p>
@@ -1443,6 +1926,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは、トスカーナ人の参照集団では好ましい範囲の縁ちょうどにあり（z −1.00、16パーセンタイル）、2つ目の参照集団でも軽く好ましい程度です（z −0.88）。最も強い遺伝子座（rs6790925）を除くと典型に近づくため（z −0.67、2つ目の参照集団では−0.54）、傾きの一部は1つの遺伝子座によるものです。片頭痛のリスクアレルがやや少ない軽い傾きと読むのが適切で、所見ではありません。</p>
+                    <p>片頭痛は女性が男性の約3倍多いため、40歳男性の基準となる発症率は、すでに平均より低くなっています。このスコアは、前兆のある片頭痛とない片頭痛を区別できません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>関連する遺伝子座は、血管の平滑筋とニューロンで働く遺伝子に多く含まれ、血管のメカニズムと神経のメカニズムの組み合わせを支持しています（Gormleyほか、2016年）。発作では、大脳皮質を神経細胞の活動低下の波が広がり（皮質拡延性抑制）、三叉神経の痛みの経路が活性化され、神経ペプチドのCGRPが放出されます。CGRPを阻害する薬は、現在、予防に使われています。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>個々のリスク遺伝子座の大半がどう働くのか、血管のシグナルが発作の原因なのか結果なのか。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>片頭痛は遺伝子ではなく症状で診断され、このスコアは、発作が起こるかどうか、どのくらいの頻度かを予測しません。睡眠、ストレス、ホルモン、食事、飲酒はよくある誘因です。突然の激しい頭痛や、いつもと違う頭痛は、医療機関を受診してください。</p>
+                    <p><strong>根拠：</strong>Gormleyほか、<em>Nat Genet</em> 2016;48:856；Hautakangasほか、<em>Nat Genet</em> 2022;54:152；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1458,7 +1962,14 @@
             <h3 class="trait-title">筋萎縮性側索硬化症（ALS）</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>筋萎縮性側索硬化症（ALS）は、運動ニューロンが徐々に障害される稀な病気です。約10人に1人は家族性で、多くは影響の大きい稀なバリアントによります（例：<em>SOD1</em>、<em>TARDBP</em>、<em>FUS</em>、<em>C9orf72</em>の反復配列の伸長）。最大規模のゲノムワイド研究は、一般的バリアントと稀なバリアントを統合し、15のリスク遺伝子座を見つけました（van Rheenenほか、2021年）。</p>
+                    <p>このカードのスコアは、GWASカタログの一般的バリアントの6遺伝子座だけを使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -0.49、31パーセンタイル、6遺伝子座。最も影響の大きい遺伝子座（rs3849942）を除くとz +0.20。 イベリア人（IBS）の参照集団ではz -0.44（最も影響の大きい遺伝子座を除くと+0.11）です。</p>
@@ -1556,6 +2067,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>6遺伝子座は順位づけには少なすぎるため、スコア（z −0.49、31パーセンタイル）は参考にすぎません。最も強い遺伝子座rs3849942は<em>C9orf72</em>領域にあり、リスクと関連するアレルのコピーは持っていません（CC）。そのため、スコアは典型よりやや下に位置します。これを除くと、zは+0.20です。このマーカーは<em>C9orf72</em>の近くのハプロタイプの目印にすぎず、反復配列の伸長は検出しません。一般向けのファイルでは読み取れないものです。</p>
+                    <p><em>UNC13A</em> rs12608932はCC、<em>CAMK1G</em> rs6703183はTTです。<em>UNC13A</em>は、ALSと前頭側頭型認知症の確立した遺伝子座で、そこのリスクと関連するバリアントは、蛋白質TDP-43が減ると、潜在性のエクソンを出現させます（Brownほか、2022年）。このカードは、結論は出さずに遺伝子型を示します。一般的な遺伝子座が少数では、それらがどう組み合わさるかは言えないためです。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>運動ニューロンが変性し、約97%の症例で、TDP-43という蛋白質が核から出て、細胞質で塊になります（Neumannほか、2006年）。病気の遺伝子は、RNAの扱い、蛋白質の除去、運動ニューロンの長い軸索に沿った物質の輸送に集まっています。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>一般的バリアントの各遺伝子座の具体的な寄与。それぞれの効果は小さく、大半はメカニズムまで特定されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>一般的バリアントの6マーカーのスコアでは、ALSを診断することも否定することもできず、遺伝性の症例の大半を起こす、影響の大きい稀なバリアントも検出できません。ALSは稀な病気です。近親者にALSや前頭側頭型認知症の人がいる場合は、このスコアにかかわらず、臨床遺伝カウンセリングが適切な次のステップです。</p>
+                    <p><strong>根拠：</strong>van Rheenenほか、<em>Nat Genet</em> 2021;53:1636；Brownほか、<em>Nature</em> 2022;603:131；Neumannほか、<em>Science</em> 2006;314:130；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1574,7 +2106,14 @@
             <h3 class="trait-title">緑内障</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>原発開放隅角緑内障は遺伝の影響が強く、親やきょうだいが罹患している人は、通常の数倍のリスクがあります。最大規模のゲノムワイド研究では127遺伝子座が見つかり（Gharahkhaniほか、2021年）、眼圧、視神経の構造、血管の供給に影響する遺伝子が含まれます。<em>MYOC</em>、<em>CDKN2B-AS1</em>、<em>TMCO1</em>、<em>CAV1/CAV2</em>、<em>SIX6</em>などです。</p>
+                    <p>このカードのスコアは、GWASカタログの21遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +1.22、89パーセンタイル、21遺伝子座。最も影響の大きい遺伝子座（rs12913832）を除くとz +1.85。 イベリア人（IBS）の参照集団ではz +1.24で、結果は変わりません。 最も影響の大きい遺伝子座であるHERC2 rs12913832がスコアを下げているため、それを除くとスコアは高くなります。</p>
@@ -1605,6 +2144,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは中程度に高く（z +1.22、89パーセンタイル）、2つ目の参照集団でも維持されます（z +1.24）。最も強い遺伝子座<em>HERC2</em> rs12913832（目の色のマーカー）はスコアを下げており、これを除くとz +1.85です。したがって、傾きはほかの20遺伝子座から来ています。緑内障のスコアに<em>HERC2</em>のシグナルがあることは、色素沈着の遺伝子が眼疾患のリスクと重なりうることを示唆しますが、このカードはそれ以上は解釈しません。</p>
+                    <p>年齢、緑内障の家族歴、高い眼圧、薄い角膜、近視、糖尿病、ステロイドの長期使用が、主な実際上のリスク要因です。緑内障は、初期には症状が出ないことが多く、いったん起こった障害は元に戻せません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>眼の中の液体である房水は、線維柱帯を通って排出されます。排出が妨げられると眼圧が上がり、時間とともに、視神経を形成する網膜神経節細胞が傷つきます。関連する遺伝子座の多くは、眼圧や視神経の構造に影響します。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>血管や神経変性による寄与（遺伝子座には、血管や視神経乳頭で働く遺伝子が含まれます）と、上で述べた色素沈着との関連。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>中程度に高いスコアは診断ではなく、緑内障になることを意味しません。スコアにかかわらず、あなたの年齢での現実的な手立ては、眼圧測定と視神経の評価を含む定期的な眼科検診です。頻度は眼科医が決められます。</p>
+                    <p><strong>根拠：</strong>Gharahkhaniほか、<em>Nat Commun</em> 2021;12:1258；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1623,7 +2183,14 @@
             <h3 class="trait-title">前立腺がん</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>前立腺がんは、一般的ながんの中で最も遺伝性の高いものの1つで、双生児研究の遺伝率は約40〜60%です。大規模な多祖先メタ解析（Contiほか、2021年）を含むゲノムワイド研究で、数百のリスク遺伝子座が見つかっています。8q24領域（<em>MYC</em>の近く）、<em>HNF1B</em>、<em>NKX3-1</em>、PSAの遺伝子<em>KLK3</em>などです。</p>
+                    <p>このカードのスコアは、GWASカタログの115遺伝子座に、1コピーとして扱ったX染色体を加えて使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -2.31、1パーセンタイル、115遺伝子座。最も影響の大きい遺伝子座（rs11263763）を除くとz -2.05。 イベリア人（IBS）の参照集団ではz -2.40で、結果は変わりません。</p>
@@ -1654,6 +2221,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは低く（z −2.31、1パーセンタイル）、頑健です。最も強い遺伝子座（rs11263763）を除いてもz −2.05で、2つ目の参照集団ではz −2.40です。したがって、傾きは多くの遺伝子座に広がっています。1パーセンタイルでも、これは傾向が低いというだけで、保護ではありません。どの男性にも一定のリスクは残ります。</p>
+                    <p>一般的バリアントのスコアは、<em>BRCA2</em>、<em>HOXB13</em> G84E、<em>ATM</em>のような稀で高リスクのバリアントや、父親や兄弟が前立腺がんだったことの影響を捉えません。最も強い要因は年齢で、ほとんどの症例は50歳以降に診断されます。このようなスコアが検診の対象を決めるのに役立つかを調べる研究が行われていますが、確立した診療ではありません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>関連する遺伝子座は、前立腺で働く遺伝子を調節する領域に多く含まれ、特にアンドロゲン受容体の経路と前立腺の発達に関わります。8q24のバリアントは<em>MYC</em>の遠くのエンハンサーを介して働き、<em>HNF1B</em>と<em>NKX3-1</em>は前立腺の細胞の分化を制御する転写因子です。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>残りの大半のシグナルが、前立腺のアンドロゲンへの反応をどう形づくるか。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>これはがんの検査ではなく、検診の判断を避けたり遅らせたりする理由でもありません。PSA検査の判断は、あなたと医師に委ねられ、家族歴と症状を考慮に入れるべきです。スコアにかかわらず、排尿の症状や、尿や精液の血は、医師に伝えてください。</p>
+                    <p><strong>根拠：</strong>Contiほか、<em>Nat Genet</em> 2021;53:65；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1669,7 +2257,14 @@
             <h3 class="trait-title">大腸がん</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>大腸がんは中程度に遺伝し（双生児・家族研究で約12〜35%）、リンチ症候群や<em>APC</em>のバリアントといった稀で高リスクの原因と、多くの一般的な低リスクバリアントの両方があります。大規模なゲノムワイド研究で、100をはるかに超える一般的な遺伝子座が特定されており（Huygheほか、2019年）、8q24、<em>SMAD7</em>、<em>BMP</em>経路の遺伝子などが含まれます。</p>
+                    <p>このカードのスコアは、GWASカタログの44遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.07、14パーセンタイル、44遺伝子座。最も影響の大きい遺伝子座（rs7226855）を除くとz -1.50。 イベリア人（IBS）の参照集団ではz -0.85（最も影響の大きい遺伝子座を除くと-1.33）です。</p>
@@ -1715,6 +2310,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは、ぎりぎり好ましい範囲です（z −1.07、14パーセンタイル）。トスカーナ人の参照集団のほうが、2つ目（z −0.85）より良好で、2つの参照集団は完全には一致していません。最も強い遺伝子座（rs7226855）はスコアをやや押し上げており、これを除くとzは−1.50です（2つ目の参照集団では−1.33）。8q24では、rs6983267はTTです。カタログではTが大腸がんのリスクの低さと、Gが前立腺がんのリスクの高さと関連しているため、Gのコピーは持っていません。</p>
+                    <p>一般的バリアントは、リンチ症候群、<em>APC</em>のポリポーシス、そのほかの遺伝性症候群を捉えません。これらが最も強い遺伝的な原因です。年齢、家族歴、炎症性腸疾患、喫煙、飲酒、肥満、赤身肉や加工肉の多い食事はリスクを高め、身体活動と食物繊維はリスクを下げます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>大腸がんは、腸の内壁にできるポリープから生じます。多くのリスク遺伝子座は、腸の内壁の細胞がどう分裂し分化するかを制御するWnt、TGF-β、BMPのシグナル経路にあります。8q24領域には、<em>MYC</em>を調節するエンハンサーがあります。腸の増殖シグナルが変化すると、細胞は歯止めなく分裂するようになります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>免疫と炎症の経路の寄与、そして大半の一般的な遺伝子座がリスクをどう変えるか。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>ぎりぎり好ましいスコアは、検診の代わりにはなりません。お住まいの地域の医療制度が勧める年齢での検診、そして近親者に大腸がんの人がいる場合はそれより早い時期の検診が、実際的な手立てです。便に血が混じる、排便習慣が続けて変わる、原因不明の体重減少、鉄欠乏性貧血があれば、年齢を問わず医師に相談してください。</p>
+                    <p><strong>根拠：</strong>Huygheほか、<em>Nat Genet</em> 2019;51:76；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1733,7 +2349,14 @@
             <h3 class="trait-title">ループス</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>全身性エリテマトーデス（SLE）は、遺伝率が高い自己免疫疾患です（推定で約40〜65%）。ゲノムワイド研究では、ヨーロッパ系で数十の遺伝子座が見つかり（Benthamほか、2015年）、その後の解析でさらに増えています。<em>HLA</em>、<em>IRF5</em>、<em>STAT4</em>、<em>ITGAM</em>、<em>TYK2</em>など、免疫系の遺伝子に集中しています。</p>
+                    <p>このカードのスコアは、GWASカタログの44遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.94、3パーセンタイル、44遺伝子座。最も影響の大きい遺伝子座（rs9888739）を除くとz -2.35。 イベリア人（IBS）の参照集団ではz -1.92で、結果は変わりません。</p>
@@ -1779,6 +2402,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは好ましく（z −1.94、3パーセンタイル）、頑健です。2つ目の参照集団ではz −1.92で、最も強い遺伝子座（rs9888739）を除くとz −2.35になります。つまり、最も強い遺伝子座はむしろあなたのスコアを押し上げており、ゲノムのほかの部分はさらに低い値です。低いスコアは傾向を下げますが、保護ではありません。</p>
+                    <p>ループスは女性が男性の約9倍多いため、男性では基準となる発症率がすでに低くなっています。TYK2 rs34536443はGGで、通常の遺伝子型です。より稀なCアレル（参照集団で3%）は、複数の自己免疫疾患のリスクの低さと関連するので、持っていないことはリスクを示す所見ではありません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>免疫系が、細胞自身の核の成分に対する抗体を作ります。遺伝子座は、I型インターフェロン経路（<em>IRF5</em>、<em>STAT4</em>、<em>TYK2</em>）、死んだ細胞の残骸の除去（補体の遺伝子と<em>ITGAM</em>）、BおよびT細胞のシグナルを示しています。アポトーシスを起こした細胞の除去が不十分だと、核の抗原が免疫系にさらされます。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>紫外線やウイルス感染のような環境要因の役割。おそらくこの遺伝的背景と相互作用します。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>このスコアでループスを診断したり、再燃を予測したりすることはできません。ループスは、症状、診察、抗体検査で診断されます。原因不明の長引く発熱、日光で悪化する顔の発疹、腫れを伴う関節痛、泡立つ尿があれば、医療機関で診てもらう必要があります。</p>
+                    <p><strong>根拠：</strong>Benthamほか、<em>Nat Genet</em> 2015;47:1457；スコアに使ったGWASカタログの記載（2026年11月23日）；TYK2の遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1794,7 +2438,14 @@
             <h3 class="trait-title">多発性硬化症</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>多発性硬化症（MS）は、脳と脊髄の自己免疫疾患で、遺伝率は約30%です。最大規模のゲノムワイド研究では233遺伝子座が見つかり、うち32はHLA領域にあります（International Multiple Sclerosis Genetics Consortium、2019年）。最も強い単一のシグナルは<em>HLA-DRB1</em>*15:01です。</p>
+                    <p>このカードのスコアは、GWASカタログの92遺伝子座を使っており、HLAの代理マーカー1つは別に示しています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.10、14パーセンタイル、92遺伝子座。最も影響の大きい遺伝子座（rs883871）を除くとz -1.45。 イベリア人（IBS）の参照集団ではz -1.13（最も影響の大きい遺伝子座を除くと-1.47）です。</p>
@@ -1839,6 +2490,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>多遺伝子スコアは好ましく（z −1.10、14パーセンタイル）、一貫しています。2つ目の参照集団ではz −1.13で、最も強い遺伝子座（rs883871）を除くとz −1.45です。HLAの代理rs3135388はGGなので、<em>HLA-DRB1</em>*15:01の目印となるAアレルは持っていません（参照集団で0.08）。2つの所見は同じ方向を指していますが、1つの代理では、複雑なHLA領域は読み取れません。</p>
+                    <p>MSは女性が男性の約2〜3倍多く見られます。遺伝以外の要因には、エプスタイン・バーウイルスの感染（Bjornevikほか、2022年）、低いビタミンD、喫煙、思春期の肥満があります。最初の症状の多くは20〜40歳の間に現れます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>MSでは、免疫系が神経線維を包む絶縁体のミエリンを攻撃し、炎症と神経の損傷を起こします。関連する遺伝子座は、免疫細胞、特にT細胞とB細胞、そして脳のミクログリアに多く含まれます。<em>HLA</em>遺伝子はペプチドをT細胞に提示します。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>正確な引き金。エプスタイン・バーウイルスが有力な候補ですが、感染した人のうちMSを発症するのはごく一部なので、ほかの要因も働いているはずです。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>好ましいスコアでもMSは除外できず、スコアでMSを診断することもできません。MSは、神経学的な診察とMRIで診断されます。新たなしびれ、脱力、片目の視力低下、バランスの問題は、早めに診てもらってください。</p>
+                    <p><strong>根拠：</strong>International MS Genetics Consortium、<em>Science</em> 2019;365:eaav7188；Bjornevikほか、<em>Science</em> 2022;375:296；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1854,7 +2526,14 @@
             <h3 class="trait-title">関節リウマチ</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>関節リウマチ（RA）は、関節の自己免疫疾患で、遺伝率は約50〜60%です。大規模なゲノムワイド研究で101の遺伝子座が特定されました（Okadaほか、2014年）。最も強いのはHLA-DRB1の「共有エピトープ」で、ほかに<em>PTPN22</em>、<em>PADI4</em>、<em>CTLA4</em>、<em>STAT4</em>などがあります。</p>
+                    <p>このカードのスコアは、GWASカタログの82遺伝子座を使っており、HLAの代理マーカー1つは別に示しています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.10、14パーセンタイル、82遺伝子座。最も影響の大きい遺伝子座（rs7731626）を除くとz -0.76。 イベリア人（IBS）の参照集団ではz -1.15（最も影響の大きい遺伝子座を除くと-0.82）です。</p>
@@ -1899,6 +2578,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>2つのシグナルが異なる方向を指しています。多遺伝子スコアは好ましい値です（z −1.10、14パーセンタイル。2つ目の参照集団は−1.15。最も強い遺伝子座rs7731626を除くと−0.76）。HLAの代理rs6457617はTTで、カタログがRAと関連づけているアレルを2コピー持っています（オッズ比2.36）。ただし、このアレルは一般的（0.53）で、ほとんどの人が少なくとも1つ持っているため、このマーカーは大まかな目安にすぎません。共有エピトープのアレルそのものは、このファイルでは判定できていません。</p>
+                    <p>喫煙は、最大の既知の改善可能なリスク要因で、特に抗シトルリン化蛋白抗体を伴うRA（ACPA陽性RA）で顕著です。RAは女性が男性の約2〜3倍多く、通常40〜60歳で始まります。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>RAでは、免疫系が関節の内側の膜を攻撃します。HLA-DRB1の共有エピトープは、シトルリン化したペプチドをT細胞に提示しやすくします。<em>PADI4</em>はシトルリン化蛋白質を作る酵素をコードし、<em>CTLA4</em>と<em>CD28</em>はT細胞の活性化を調節します。いくつかのリスク遺伝子は、承認されたRA治療薬の標的です。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>喫煙、腸や口の微生物、感染が、遺伝的素因のある人で自己免疫反応を引き起こす仕組み。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>どちらのシグナルも、RAを診断することも予測することもできません。RAは、症状、診察、血液検査、画像検査で診断されます。30分を超える朝のこわばりがあり、手足の小さな関節が腫れている場合は、医師に診てもらってください。</p>
+                    <p><strong>根拠：</strong>Okadaほか、<em>Nature</em> 2014;506:376；スコアに使ったGWASカタログの記載（2026年11月23日）；rs6457617の遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1914,7 +2614,14 @@
             <h3 class="trait-title">セリアック病</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>セリアック病は、グルテンに対する免疫反応で、双生児での遺伝率は約75%です。ほぼすべての患者がHLA-DQ2またはHLA-DQ8を持ち、これが遺伝率の約40%を説明します。ゲノムワイド研究では、HLA領域の外にさらに39の遺伝子座が見つかりました（Trynkaほか、2011年）。</p>
+                    <p>このカードのスコアは、GWASカタログのHLA以外の18遺伝子座を使っており、HLAの代理マーカーは別に示しています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.01、16パーセンタイル、18遺伝子座。最も影響の大きい遺伝子座（rs3184504）を除くとz -0.65。 イベリア人（IBS）の参照集団ではz -1.11（最も影響の大きい遺伝子座を除くと-0.72）です。</p>
@@ -1959,6 +2666,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>HLA以外のスコアは、ぎりぎり好ましい範囲です（z −1.01、16パーセンタイル）。これはほぼ基準線上で、2つ目の参照集団ではz −1.11です。最も強い遺伝子座rs3184504（<em>SH2B3</em>）はスコアを押し上げており、これを除くとzは−0.65です。結果は、せいぜい軽い傾きです。</p>
+                    <p>HLAの代理rs2187668はCCで、Tのコピーはありません（参照集団で0.12）。このTアレルは、主なリスク型であるHLA-DQ2.5の目印です。これがないことで、セリアック病の可能性は低くなりますが、このカードにはHLA-DQ8の代理マーカーがなく、代理は不完全なので、病気を除外することはできません。セリアック病は、グルテンを食べている状態で、抗体の血液検査と、必要なら生検で診断されます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>組織トランスグルタミナーゼという酵素がグルテンのペプチドを修飾し、それが抗原提示細胞のHLA-DQ2またはHLA-DQ8にしっかり結合します。これがT細胞を活性化し、T細胞が小腸の内壁を攻撃して絨毛を平らにし、吸収を妨げます。HLA以外のいくつかの遺伝子座は、T細胞とサイトカインのシグナルで働きます。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>DQ2やDQ8を持つ人のうち、一部しか発症しない理由。感染、腸内細菌、グルテンに初めて接した時期が疑われています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>好ましい遺伝的な結果は、臨床的な除外ではありません。消化器の症状が続く、原因不明の貧血や疲労がある場合は、セリアック病の血液検査について医師に尋ねてください。検査の前にグルテンをやめないでください。検査が偽陰性になることがあります。</p>
+                    <p><strong>根拠：</strong>Trynkaほか、<em>Nat Genet</em> 2011;43:1193；スコアに使ったGWASカタログの記載（2026年11月23日）；rs2187668の遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -1974,7 +2702,14 @@
             <h3 class="trait-title">強直性脊椎炎</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>強直性脊椎炎（AS）は、脊椎と骨盤の炎症性の関節炎です。一般的な病気の中で最も遺伝性が高いものの1つです（双生児研究で90%超）。最も強い遺伝的要因は<em>HLA-B27</em>で、ヨーロッパ系の患者の約90%が持っています。ゲノムワイド研究では、<em>ERAP1</em>、<em>IL23R</em>、2p15などの遺伝子座が加わります（Cortesほか、2013年）。</p>
+                    <p>このカードのスコアは、GWASカタログのわずか10遺伝子座を使っており、HLA-B27の代理マーカーは別に示しています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z -1.20、12パーセンタイル、10遺伝子座。最も影響の大きい遺伝子座（rs10865331）を除くとz -0.72。 イベリア人（IBS）の参照集団ではz -1.19（最も影響の大きい遺伝子座を除くと-0.72）です。</p>
@@ -2019,6 +2754,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは好ましいものの（z −1.20、12パーセンタイル）、わずか10遺伝子座に基づくので、軽く読むべきです。2つ目の参照集団ではz −1.19で、最も強い遺伝子座（rs10865331）を除くと−0.72です。HLA-B27の代理rs4349859はGGなので、<em>HLA-B27</em>の目印となるAアレルは持っていません（参照集団で0.01）。この目印は優れていますが完全ではなく、確実に知りたければ、HLA-B27のタイピングは標準的な検査です。</p>
+                    <p><em>HLA-B27</em>を持つ人でも、ASを発症するのはごく少数（数パーセント）です。ASは男性のほうが女性より多く発症します。症状は通常45歳より前に始まり、運動で良くなり、安静で悪くなる炎症性の腰背部痛を伴います。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>HLA-B27は免疫細胞にペプチドを提示し、酵素<em>ERAP1</em>は、提示される前にペプチドを適切な長さに切ります。<em>ERAP1</em>のバリアントは、HLA-B27陽性の人でのみ意味を持ちます。<em>IL23R</em>とIL-17のシグナル経路は、腱が骨に付着する部位での炎症を促し、IL-17やTNFを阻害する薬は有効な治療です。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>HLA-B27が、誤って折りたたまれた蛋白質、珍しいペプチド、腸内細菌への影響のどれを通じて働くのか。3つともまだ仮説です。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>目印のアレルを持たないことで、ASの可能性はかなり低くなりますが、診断ではなく、スコアも小さすぎて病気を予測できません。動くと和らぐ朝のこわばりを伴う、長引く腰背部痛は、医師に相談する価値があります。</p>
+                    <p><strong>根拠：</strong>Cortesほか、<em>Nat Genet</em> 2013;45:730；スコアに使ったGWASカタログの記載（2026年11月23日）；rs4349859の遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2037,7 +2793,14 @@
             <h3 class="trait-title">寿命とテロメア長</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>ヒトの寿命の遺伝率は、控えめです。双生児研究では、ばらつきの約4分の1以下です。寿命に関する最大規模の遺伝学研究は、約100万人の親の寿命を用いて、<em>APOE</em>、<em>LPA</em>、<em>CHRNA3/5</em>、<em>CDKN2B</em>を含む十数個の遺伝子座を見つけました（Timmersほか、2019年）。白血球のテロメアの長さは、より遺伝性が高く、100を超える遺伝子座が特定されており（Coddほか、2021年）、<em>TERT</em>、<em>TERC</em>、<em>OBFC1</em>、<em>NAF1</em>、<em>MYNN</em>などが含まれます。</p>
+                    <p>このカードのスコアは、寿命に3遺伝子座、テロメアの長さに4遺伝子座しか使っていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +0.25、60パーセンタイル、3遺伝子座。最も影響の大きい遺伝子座（rs142158911）を除くとz +0.59。 イベリア人（IBS）の参照集団ではz +0.34（最も影響の大きい遺伝子座を除くと-0.02）です。</p>
@@ -2068,6 +2831,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>3遺伝子座と4遺伝子座では、どちらのスコアも順位づけできません。寿命のスコア（z +0.25、60パーセンタイル）は3つのマーカーから来ています。最も強いもの（rs142158911）を除くとz +0.59で、2つ目の参照集団では符号が変わります（z +0.34、最も強い遺伝子座を除くと−0.02）。テロメアのスコアはz +0.56です。これらはノイズの範囲の結果です。</p>
+                    <p>テロメアが短いことと関連する<em>MYNN</em>のバリアントを1コピー（rs10936599 TC）、<em>TERT</em>でも1コピー（rs2736100 CA）持っています。最もよく知られた長寿の遺伝子<em>FOXO3</em>は、ファイルにありません。テロメアは長ければ単純によいというものではありません。遺伝学的に予測されるテロメアの長さが長いと、いくつかのがんのリスクが高くなることが示唆されています（Haycockほか、2017年）。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>テロメアは、染色体の末端にあるDNAの反復配列で、細胞分裂のたびに短くなります。テロメラーゼ（<em>TERT</em>と<em>TERC</em>）がそれを伸ばし、CST複合体（<em>OBFC1</em>を含む）とシェルタリン複合体の蛋白質がそれを守り、調節します。寿命の遺伝子座は、主に心臓や血管の病気、脂質（<em>APOE</em>、<em>LPA</em>）、喫煙行動（<em>CHRNA3/5</em>）を通じて働きます（Timmersほか、2019年）。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>テロメアの長さが老化の指標ではなく、老化を引き起こす要因であること。これは議論があり、血液のテロメア測定は、個人の寿命の予測法として検証されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>これらのスコアは、あなたがどれだけ長生きするか、どれだけ速く老いるかを予測しません。喫煙、血圧、脂質、身体活動、食事、飲酒、医療へのアクセスは、スコア化したバリアントよりはるかに寿命に影響します。市販のテロメア検査は、健康上の判断には勧められません。</p>
+                    <p><strong>根拠：</strong>Timmersほか、<em>eLife</em> 2019;8:e39856；Coddほか、<em>Nat Genet</em> 2021;53:1425；Haycockほか、<em>JAMA Oncol</em> 2017;3:636；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2083,7 +2867,14 @@
             <h3 class="trait-title">HDLコレステロール</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>HDLコレステロール（「善玉」コレステロール）は、遺伝の影響が強いものです。Global Lipids Genetics Consortiumの165万人の研究では、少なくとも1つの血中脂質に関連する923領域が見つかり（Grahamほか、2021年）、<em>CETP</em>、<em>LIPC</em>、<em>LPL</em>、<em>ABCA1</em>、<em>APOA1</em>などの遺伝子が含まれます。</p>
+                    <p>このカードのスコアは、GWASカタログの87遺伝子座を使っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>中心化スコア（GWASカタログ、トスカーナ人の参照集団）：</strong> z +1.02、85パーセンタイル、87遺伝子座。最も影響の大きい遺伝子座（rs17091905）を除くとz +0.03。 イベリア人（IBS）の参照集団ではz +0.89（最も影響の大きい遺伝子座を除くと-0.18）です。</p>
@@ -2114,6 +2905,27 @@
                 </div>
                 <div class="zstrip-key">塗りつぶしの点：あなたのスコア。中空のリング：最も影響の大きい単一の遺伝子座を除いた場合のあなたのスコア。</div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>スコアは高く見えます（z +1.02、85パーセンタイル）が、この高さは1つの遺伝子に支えられています。最も強い遺伝子座である<em>LPL</em>領域のrs17091905を除くと、z +0.03まで下がり、実質的に平均です。2つ目の参照集団でも同じ姿です（z +0.89、最も強い遺伝子座を除くと−0.18）。残りの86遺伝子座には傾きがありません。したがって、階層としては順位づけしていません。</p>
+                    <p>HDLの値は、中性脂肪、体重、運動、喫煙、飲酒と強く結びついています。HDLが高いことは、保護を示す確実なサインではありません。HDLを上げる遺伝的バリアントの研究では、心臓病の相応の減少は示されていません（Voightほか、2012年）。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>HDL粒子は、組織から肝臓へコレステロールを運び戻します（コレステロール逆転送）。この過程には<em>ABCA1</em>、<em>LCAT</em>、<em>CETP</em>が関わり、CETPはHDLとほかのリポ蛋白の間でコレステロールと中性脂肪を交換します。リポ蛋白リパーゼ（<em>LPL</em>）は、中性脂肪の多い粒子を分解し、HDLになる表面の物質を放出します。そのため、<em>LPL</em>の活性が高いほど、HDLは高く、中性脂肪は低くなります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>HDLそのものを上げれば動脈を守れること。HDLを上げる薬の試験では、明確な利益は示されておらず、HDLの値よりも機能のほうが重要かもしれません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>このスコアは、あなたのHDLの値を教えてくれません。それは脂質検査でわかります。HDLの遺伝的スコアが高いことは、健康に関する主張ではなく、高いLDLを相殺するものでもありません。判断には、測定した脂質と心臓全体のリスクを使ってください。</p>
+                    <p><strong>根拠：</strong>Grahamほか、<em>Nature</em> 2021;600:675；Voightほか、<em>Lancet</em> 2012;380:572；スコアに使ったGWASカタログの記載（2026年11月23日）。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2132,7 +2944,14 @@
             <h3 class="trait-title">乳糖</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>ラクターゼ活性持続性、つまり大人になっても乳糖を消化できる能力は、人類の最近の進化の最も明確な例の1つです。ヨーロッパ系では、主に単一のバリアント、−13910 C&gt;T（rs4988235）で決まります。これは、ラクターゼ遺伝子<em>LCT</em>の隣にある<em>MCM6</em>遺伝子にあります（Enattahほか、2002年）。T（フォワード鎖ではA）アレルは、成人でもラクターゼを働かせ続けます。</p>
+                    <p>ラクターゼを持ち続ける人の割合は、北西ヨーロッパの80%超から、地中海沿岸や南東ヨーロッパでは半分をかなり下回る水準まで下がります。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>MCM6 rs4988235はGGです。</strong> カタログの行では、Aアレルがラクターゼの量を高めます。あなたはAを持っておらず、ラクターゼ非持続性と合致します（参照集団でのAは0.09。成人の乳糖耐性との関連は文献に基づく。未検証）。 2つ目のラクターゼのマーカー（rs182549）はファイルにないため、部分的な評価です。 どのくらい乳製品に耐えられるかは、ご自身の経験のほうがよく判断できます。</p>
@@ -2152,6 +2971,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>rs4988235はGGで、ラクターゼ活性持続のアレルは持っていません。これは、世界のほとんどの人が共有する祖先の状態である、ラクターゼ非持続性と整合します。2つ目のラクターゼのマーカーrs182549はファイルにないため、結果は部分的です。</p>
+                    <p>ラクターゼ非持続性は、不耐症と同じではありません。ラクターゼ非持続性の人の多くは、特に食事とともにであれば、コップ1杯以上の牛乳に耐えられ、ヨーグルトやハードチーズのような発酵食品には乳糖がほとんど含まれません。腸の感染症やほかの腸の病気でも、一時的に乳糖不耐症が起こることがあります。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>ラクターゼは、小腸の内壁にある酵素で、乳糖をグルコースとガラクトースに分解します。ほとんどの人では、<em>LCT</em>遺伝子は離乳後にオフになります。持続性のバリアントは<em>MCM6</em>の調節領域にあり、<em>LCT</em>を働かせ続けます。消化されなかった乳糖は大腸に届き、細菌に発酵されて、膨満感、ガス、軟便を起こします。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>アフリカや中東に多い、ほかの持続性バリアントはここでは対象外です。あなたの祖先では、あまり重要とは考えられません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>乳製品をどれだけ耐えられるかは、この遺伝子型より、自分の経験から判断するほうが確実です。水素呼気検査で乳糖の吸収不良を確認できます。理由なく乳製品を避けないでください。カルシウムとたんぱく質は、乳糖フリーの牛乳や乳糖の少ない製品から摂れます。</p>
+                    <p><strong>根拠：</strong>Enattahほか、<em>Nat Genet</em> 2002;30:233；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2167,7 +3007,14 @@
             <h3 class="trait-title">アルコールの代謝</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>飲酒は中程度に遺伝し、遺伝子は、体がアルコールをどう処理するかと、どれだけ飲むかの両方に影響します。最大規模の飲酒の研究は、最大120万人を対象に、1週間の飲酒量に関する約100の遺伝子座を見つけました（Liuほか、2019年）。最もよく知られた2つのバリアントは、アルコールを分解する酵素に影響します。<em>ADH1B</em>（rs1229984）と<em>ALDH2</em>（rs671）です。</p>
+                    <p>このカードはこの2つのマーカーを直接読み取っており、多遺伝子スコアは使っていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>ALDH2 rs671はGG</strong>で、通常の型です。顔面紅潮を起こすAアレルは、ヨーロッパ人にはありません（参照集団でのG 1.00）。 <strong>ADH1B rs1229984はCC</strong>で、一般的な型（0.95）です。カタログでは、稀なTアレルより週の飲酒量がわずかに多いことと関連します。どちらもリスクの所見ではありません。アルコールは、遺伝子型にかかわらず、いくつかのがんや肝臓のリスクを高めます。</p>
@@ -2197,6 +3044,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p><em>ALDH2</em> rs671はGGで、正常な型です。少量のアルコールでも顔が赤くなり、吐き気を起こすAアレルは、ほぼ東アジア系にしか見られません。<em>ADH1B</em> rs1229984はCCで、ヨーロッパ系で一般的な型です。稀なTアレルは、アルコール分解の最初の段階を速め、飲酒量が少ないこと、アルコール依存のリスクが低いことと関連します。Tのコピーは持っていません。</p>
+                    <p>どちらの結果も、リスクを示す所見ではありません。依存のリスクを測るものでもありません。依存のリスクは、多くの遺伝子に加えて、環境、精神的な健康、飲み始めた年齢に左右されます。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>アルコール脱水素酵素（<em>ADH1B</em>）は、エタノールをアセトアルデヒドに変えます。アセトアルデヒドは有毒で、発がん性が知られている物質です。アルデヒド脱水素酵素（<em>ALDH2</em>）は、アセトアルデヒドを無害な酢酸に変えます。<em>ADH1B</em>が速い、または<em>ALDH2</em>が遅いと、アセトアルデヒドがたまり、不快で、飲酒が抑えられます。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>脳の報酬系とストレス系の寄与。飲酒に関するほかの遺伝子座が示唆していますが、あまり解明されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>これらの遺伝子型は、飲酒を安全にするものではありません。アルコールは、どの遺伝子型でも、いくつかのがん、肝臓の病気、不整脈のリスクを高め、がんのリスクがない量はありません。飲酒が問題を起こしている場合は、医師に相談してください。</p>
+                    <p><strong>根拠：</strong>Liuほか、<em>Nat Genet</em> 2019;51:237；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2212,7 +3080,14 @@
             <h3 class="trait-title">ビタミンD</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>血中のビタミンD（25-ヒドロキシビタミンD）は、部分的に遺伝します。ゲノムワイド研究では、<em>GC</em>（ビタミンD結合蛋白）、<em>CYP2R1</em>（25-ヒドロキシビタミンDを作る肝臓の酵素）、<em>DHCR7</em>（皮膚での前駆体）の近くのバリアントが見つかり（Wangほか、2010年）、40万人を超えるUK Biobankの研究で、100を超える遺伝子座に広がりました（Jiangほか、2018年）。ただし、一般的バリアントを合わせても、ばらつきのごく一部しか説明できません。</p>
+                    <p>このカードは、<em>GC</em> rs2282679と<em>CYP2R1</em> rs10741657の2つのマーカーを直接読み取っています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>GC rs2282679はTT</strong>：カタログがビタミンD不足と関連づけるGアレルは持っていません（参照集団で0.24）。 <strong>CYP2R1 rs10741657はGA</strong>：値が高いことと関連するAアレルを1コピー持っています。どちらも実際の値を示すものではなく、それを知るのは血液検査です。日光が少ないこと、室内での仕事、冬の時期のほうが影響は大きくなります。</p>
@@ -2242,6 +3117,27 @@
                   </div>
                 </div>
               </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p><em>GC</em> rs2282679はTTです。カタログがビタミンD不足と関連づけているGアレルのコピーは持っていません。<em>CYP2R1</em> rs10741657はGAで、より高い値と関連するAアレルを1コピー持っています。どちらの遺伝子型も、わずかに好ましい方向に傾いています。</p>
+                    <p>これらの効果は、環境の影響に比べると小さなものです。日光（季節、緯度、屋外にいる時間、服装）、食事、サプリメント、体重、肌の色が、ばらつきの大半を決めます。南東ヨーロッパの緯度では、数か月間、冬の日差しが弱すぎて、皮膚がビタミンDをあまり作れません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>紫外線Bは、皮膚の7-デヒドロコレステロールをビタミンD3に変えます。肝臓（<em>CYP2R1</em>）はそれを25-ヒドロキシビタミンD（血液で測る形）に変え、腎臓はそれを活性型ホルモンの1,25-ジヒドロキシビタミンDに変えます。<em>GC</em>蛋白質は、これらの形を血液中で運び、組織が利用できる遊離量に影響します。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>ほかの多くの遺伝子座。主に脂質代謝と皮膚に作用すると考えられますが、メカニズムまで特定されていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>どちらのマーカーも、実際の値は教えてくれません。それは血液検査でわかります。サプリメントを考えている場合は、とても多い量は有害になりうるため、適した量を医師か薬剤師に尋ねてください。好ましい遺伝子型であっても、値が低ければ、サプリメントが不要になるわけではありません。</p>
+                    <p><strong>根拠：</strong>Wangほか、<em>Lancet</em> 2010;376:180；Jiangほか、<em>Nat Commun</em> 2018;9:260；遺伝子型はあなたのファイルから直接読み取りました。</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2257,7 +3153,14 @@
             <h3 class="trait-title">鉄過剰（HFE）</h3>
             <div class="trait-narrative">
               <div class="narrative-unit narrative-unit--gwas">
-                <div class="narrative-kicker">スコアとマーカー</div>
+                <div class="narrative-kicker">GWASの概要</div>
+                <div class="narrative-text">
+                    <p>体が鉄を吸収しすぎる遺伝性ヘモクロマトーシスは、主に<em>HFE</em>の単一バリアントC282Y（rs1800562）によって起こり、1996年に特定されました（Federほか、1996年）。北ヨーロッパ系の人の約200人に1人が2コピー持っており、南・東ヨーロッパではより低い頻度です。2つ目のバリアントH63D（rs1799945）は、はるかに一般的で、重要性ははるかに低いものです。</p>
+                    <p>このカードはHFEの遺伝子型を直接読み取っており、多遺伝子スコアは使っていません。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--gwas">
+                <div class="narrative-kicker">遺伝的予測</div>
                 <div class="narrative-text">
                   <p>
                   <strong>HFE C282Y（rs1800562）はファイルにありません</strong>。そのため、主要な鉄過剰のバリアントは評価できません。 <strong>rs1799945（H63D）はGC</strong>：Gアレルを1コピー持っています（参照集団で0.18。H63Dであることは文献に基づく。未検証）。単独では意味を持つことはまれです。鉄が気になる場合の実際の検査は、フェリチンとトランスフェリン飽和度です。</p>
@@ -2275,6 +3178,27 @@
                       <span class="marker-tag-weight">H63Dを1コピー</span>
                     </div>
                   </div>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">詳細な分析</div>
+                <div class="narrative-text">
+                    <p>C282Yはあなたのファイルにないため、鉄過剰の主なバリアントはここでは評価できません。rs1799945（H63D）はGCで、Gアレルを1コピー持っています。H63Dの1コピーだけで鉄過剰が起こることは稀です。C282Yを1コピーとH63Dを1コピー持つ人（複合ヘテロ接合）は、鉄がやや高くなることがありますが、このファイルからは、そのグループに入るかどうかは判断できません。</p>
+                    <p>UK Biobankでは、C282Yを2コピー持つ人のうち、鉄過剰症を発症したのは少数で、女性より男性のほうが多くなりました（Pillingほか、2019年）。男性は、月経による鉄の喪失がないため、閉経前の女性よりリスクが高くなります。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">生物学的メカニズム</div>
+                <div class="narrative-text">
+                    <p><strong>確立している点：</strong>肝臓は、腸での鉄の吸収と、貯蔵からの放出を制限するホルモン、ヘプシジンを作ります。<em>HFE</em>蛋白質は、肝臓が鉄を感知してヘプシジンを作るのを助けます。C282Yバリアントは<em>HFE</em>が細胞表面に届くのを妨げ、ヘプシジンが下がって、鉄が過剰に吸収され、肝臓、心臓、膵臓、関節に徐々にたまります。</p>
+                    <p><strong>もっともらしいが確実性は低い点：</strong>C282Yを2コピー持っていても、過剰が起こらない人がいる理由。ほかの遺伝子や、飲酒などの生活要因が関わっています。</p>
+                </div>
+              </div>
+              <div class="narrative-unit narrative-unit--deep">
+                <div class="narrative-kicker">解釈と限界</div>
+                <div class="narrative-text">
+                    <p>実際的な検査は、フェリチンとトランスフェリン飽和度で、鉄が問題になった場合（例えば、続く疲労、関節痛、肝機能の異常）に、医師がオーダーできます。理由なく鉄のサプリメントを摂らないでください。また、このカードを、ヘモクロマトーシスを除外するために使わないでください。</p>
+                    <p><strong>根拠：</strong>Federほか、<em>Nat Genet</em> 1996;13:399；Pillingほか、<em>BMJ</em> 2019;364:k5222；遺伝子型はあなたのファイルから直接読み取りました。</p>
                 </div>
               </div>
             </div>
@@ -2437,6 +3361,222 @@
               <div class="drug-action">
                 <strong>臨床的な意義：</strong> この薬が処方される場合は、このカードを処方する医師や薬剤師に伝えてください。このページを理由に薬を変更することは、決してしないでください。</div>
             </div>
+          </div>
+        </div>
+      </section>
+            <section class="report-section" id="s_quality">
+        <h2 class="section-heading">品質とエビデンスに関する注記</h2>
+        <div class="narrative-body">
+          <h3 class="q-h">1. 生の遺伝データファイル</h3>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>項目</th><th>内容</th></tr>
+            <tr><td>ファイル</td><td>スタイコさんのMyHeritage生データファイル（低カバレッジの全ゲノムシーケンス、ゲノムビルド37、フォワード鎖）、584,898行、2026年8月1日付。</td></tr>
+            <tr><td>本人確認</td><td>このガイドの以前の版に示した37マーカーの抜き取り確認では、37個すべてがファイルと一致しました。</td></tr>
+            <tr><td>遺伝子型の読み取り</td><td>低カバレッジシーケンスの読み取りは、部分的に推定されたもので、1回ごとの品質値はありません。稀なバリアントの読み取りが最も信頼性が低くなります。第V因子rs6025のような単一の読み取りは、臨床的に確認する必要があります。</td></tr>
+            <tr><td>目的</td><td>このファイルは系譜調査用であり、医療用ではありません。このガイドのどれも、臨床検査の結果ではありません。</td></tr>
+          </table>
+          </div>
+
+          <h3 class="q-h">2. 再計算したものと、引き継いだもの</h3>
+          <p>身長、LDLコレステロール、中性脂肪、BMIは、Pan-UK Biobankのヨーロッパ系の要約統計から2026年12月24日に再計算され、範囲で表しています。ほかの27の既存カードは、2026年11月23日版のスコアと遺伝子型（トスカーナ人の参照集団を基準に中心化し、イベリア人で確認したGWASカタログのスコア）をそのまま保持しています。GWASの概要、詳細な分析、生物学的メカニズム、解釈と限界のテキストは、2026年12月24日に追加しました。2つのグループは、異なる参照集団とルールを使っているため、スコアをグループ間で比べるべきではありません。引き継いだスコアは、今回の更新では再監査していません。</p>
+          <h3 class="q-h">3. 再計算した4つのスコアの頑健性</h3>
+          <p>再計算した各スコアは、12通りのスコア算出ルールで、5つの参照集団に対して実行し、その後、1つずつ染色体を除いて再実行しました。パーセンタイルは、シミュレーションした参照集団内での位置で、正確な値ではなく大まかな範囲です。3つの版は代替の方法ではなく診断用です（ファイルにリードバリアントがある遺伝子座のみ、パリンドローム型の遺伝子座を除去、頻度に印のついた遺伝子座を除去）。</p>
+          <p><strong>5つの参照集団それぞれでの基準スコア</strong>（z · パーセンタイル）：</p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>形質</th><th>統合（313人）</th><th>トスカーナ人＋イベリア人</th><th>ユタ州（ヨーロッパ系）</th><th>イベリア人</th><th>トスカーナ人</th></tr>
+            <tr><td>LDLコレステロール</td><td>+0.63 · 73パーセンタイル</td><td>+0.63 · 73パーセンタイル</td><td>+0.63 · 73パーセンタイル</td><td>+0.64 · 73パーセンタイル</td><td>+0.67 · 74パーセンタイル</td></tr>
+            <tr><td>中性脂肪</td><td>−1.41 · 7.8パーセンタイル</td><td>−1.46 · 7.1パーセンタイル</td><td>−1.26 · 10パーセンタイル</td><td>−1.34 · 8.8パーセンタイル</td><td>−1.54 · 6.2パーセンタイル</td></tr>
+            <tr><td>BMI</td><td>+0.19 · 58パーセンタイル</td><td>+0.25 · 60パーセンタイル</td><td>+0.06 · 53パーセンタイル</td><td>+0.29 · 62パーセンタイル</td><td>+0.21 · 58パーセンタイル</td></tr>
+            <tr><td>身長</td><td>−2.33 · 0.9パーセンタイル</td><td>−2.20 · 1.4パーセンタイル</td><td>−2.63 · 0.3パーセンタイル</td><td>−2.09 · 1.8パーセンタイル</td><td>−2.26 · 1.2パーセンタイル</td></tr>
+          </table>
+          </div>
+          <p><strong>LDLコレステロール</strong></p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>スコア算出の版</th><th>遺伝子座</th><th>z（統合集団）</th><th>パーセンタイル（統合集団）</th><th>5つの集団でのパーセンタイルの範囲</th></tr>
+            <tr><td>基準の版（代理のr² ≥ 0.5、枝刈りあり、頻度確認あり）</td><td>389</td><td>+0.63</td><td>73</td><td>73–74</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.8）</td><td>260</td><td>+0.93</td><td>83</td><td>83–84</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.6）</td><td>352</td><td>+0.64</td><td>74</td><td>73–74</td></tr>
+            <tr><td>より緩い代理の下限（r² ≥ 0.3）</td><td>493</td><td>+0.77</td><td>79</td><td>76–79</td></tr>
+            <tr><td>統合集団のr²のみで代理を選択</td><td>400</td><td>+0.70</td><td>76</td><td>75–77</td></tr>
+            <tr><td>隣接する代表の枝刈りなし</td><td>439</td><td>+0.77</td><td>79</td><td>77–79</td></tr>
+            <tr><td>アレル頻度の確認なし</td><td>390</td><td>+0.63</td><td>73</td><td>73–74</td></tr>
+            <tr><td>旧来の厳格なルール（両集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>280</td><td>+1.37</td><td>93</td><td>92–94</td></tr>
+            <tr><td>旧来の厳格なルール（統合集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>292</td><td>+1.35</td><td>93</td><td>92–94</td></tr>
+            <tr><td>診断用：リードバリアントがファイルにある遺伝子座のみ</td><td>97</td><td>+1.20</td><td>89</td><td>88–90</td></tr>
+            <tr><td>診断用：A/TおよびC/G（パリンドローム型）の遺伝子座を除去</td><td>375</td><td>+0.79</td><td>79</td><td>78–81</td></tr>
+            <tr><td>診断用：頻度に印のついた遺伝子座を除去</td><td>387</td><td>+0.57</td><td>71</td><td>70–73</td></tr>
+          </table>
+          </div>
+          <p><strong>中性脂肪</strong></p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>スコア算出の版</th><th>遺伝子座</th><th>z（統合集団）</th><th>パーセンタイル（統合集団）</th><th>5つの集団でのパーセンタイルの範囲</th></tr>
+            <tr><td>基準の版（代理のr² ≥ 0.5、枝刈りあり、頻度確認あり）</td><td>718</td><td>−1.41</td><td>7.8</td><td>6.2–10</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.8）</td><td>461</td><td>−1.05</td><td>14</td><td>11–19</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.6）</td><td>626</td><td>−1.04</td><td>15</td><td>12–19</td></tr>
+            <tr><td>より緩い代理の下限（r² ≥ 0.3）</td><td>916</td><td>−1.63</td><td>5.3</td><td>3.9–6.9</td></tr>
+            <tr><td>統合集団のr²のみで代理を選択</td><td>745</td><td>−1.34</td><td>8.8</td><td>7.1–12</td></tr>
+            <tr><td>隣接する代表の枝刈りなし</td><td>799</td><td>−1.06</td><td>14</td><td>12–18</td></tr>
+            <tr><td>アレル頻度の確認なし</td><td>719</td><td>−1.38</td><td>8.2</td><td>6.6–11</td></tr>
+            <tr><td>旧来の厳格なルール（両集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>491</td><td>−0.68</td><td>25</td><td>20–30</td></tr>
+            <tr><td>旧来の厳格なルール（統合集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>513</td><td>−0.69</td><td>24</td><td>20–30</td></tr>
+            <tr><td>診断用：リードバリアントがファイルにある遺伝子座のみ</td><td>151</td><td>−0.81</td><td>20</td><td>14–25</td></tr>
+            <tr><td>診断用：A/TおよびC/G（パリンドローム型）の遺伝子座を除去</td><td>700</td><td>−1.57</td><td>6.0</td><td>5.1–7.9</td></tr>
+            <tr><td>診断用：頻度に印のついた遺伝子座を除去</td><td>718</td><td>−1.41</td><td>7.8</td><td>6.2–10</td></tr>
+          </table>
+          </div>
+          <p><strong>BMI</strong></p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>スコア算出の版</th><th>遺伝子座</th><th>z（統合集団）</th><th>パーセンタイル（統合集団）</th><th>5つの集団でのパーセンタイルの範囲</th></tr>
+            <tr><td>基準の版（代理のr² ≥ 0.5、枝刈りあり、頻度確認あり）</td><td>940</td><td>+0.19</td><td>58</td><td>53–62</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.8）</td><td>551</td><td>−0.47</td><td>32</td><td>25–36</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.6）</td><td>814</td><td>+0.20</td><td>58</td><td>53–63</td></tr>
+            <tr><td>より緩い代理の下限（r² ≥ 0.3）</td><td>1,148</td><td>+0.32</td><td>63</td><td>59–67</td></tr>
+            <tr><td>統合集団のr²のみで代理を選択</td><td>958</td><td>+0.17</td><td>57</td><td>52–61</td></tr>
+            <tr><td>隣接する代表の枝刈りなし</td><td>976</td><td>+0.11</td><td>55</td><td>49–59</td></tr>
+            <tr><td>アレル頻度の確認なし</td><td>940</td><td>+0.20</td><td>58</td><td>53–62</td></tr>
+            <tr><td>旧来の厳格なルール（両集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>566</td><td>−0.54</td><td>29</td><td>23–33</td></tr>
+            <tr><td>旧来の厳格なルール（統合集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>586</td><td>−0.31</td><td>38</td><td>30–42</td></tr>
+            <tr><td>診断用：リードバリアントがファイルにある遺伝子座のみ</td><td>135</td><td>+0.64</td><td>74</td><td>67–79</td></tr>
+            <tr><td>診断用：A/TおよびC/G（パリンドローム型）の遺伝子座を除去</td><td>930</td><td>+0.18</td><td>57</td><td>52–61</td></tr>
+            <tr><td>診断用：頻度に印のついた遺伝子座を除去</td><td>939</td><td>+0.15</td><td>56</td><td>51–60</td></tr>
+          </table>
+          </div>
+          <p><strong>身長</strong></p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>スコア算出の版</th><th>遺伝子座</th><th>z（統合集団）</th><th>パーセンタイル（統合集団）</th><th>5つの集団でのパーセンタイルの範囲</th></tr>
+            <tr><td>基準の版（代理のr² ≥ 0.5、枝刈りあり、頻度確認あり）</td><td>3,589</td><td>−2.33</td><td>0.9</td><td>0.3–1.8</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.8）</td><td>2,212</td><td>−1.56</td><td>5.9</td><td>3.9–8.6</td></tr>
+            <tr><td>より厳格な代理の下限（r² ≥ 0.6）</td><td>3,159</td><td>−2.25</td><td>1.3</td><td>0.6–2.3</td></tr>
+            <tr><td>より緩い代理の下限（r² ≥ 0.3）</td><td>4,648</td><td>−2.34</td><td>1.0</td><td>0.3–1.9</td></tr>
+            <tr><td>統合集団のr²のみで代理を選択</td><td>3,699</td><td>−2.20</td><td>1.4</td><td>0.5–2.5</td></tr>
+            <tr><td>隣接する代表の枝刈りなし</td><td>3,926</td><td>−2.05</td><td>2.0</td><td>0.9–3.5</td></tr>
+            <tr><td>アレル頻度の確認なし</td><td>3,589</td><td>−2.33</td><td>0.9</td><td>0.3–1.8</td></tr>
+            <tr><td>旧来の厳格なルール（両集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>2,335</td><td>−1.52</td><td>6.2</td><td>4.1–9.2</td></tr>
+            <tr><td>旧来の厳格なルール（統合集団でr² ≥ 0.8、枝刈りなし、頻度確認なし）</td><td>2,433</td><td>−1.37</td><td>8.3</td><td>5.2–12</td></tr>
+            <tr><td>診断用：リードバリアントがファイルにある遺伝子座のみ</td><td>684</td><td>+0.05</td><td>52</td><td>42–59</td></tr>
+            <tr><td>診断用：A/TおよびC/G（パリンドローム型）の遺伝子座を除去</td><td>3,551</td><td>−2.54</td><td>0.4</td><td>0.2–1.1</td></tr>
+            <tr><td>診断用：頻度に印のついた遺伝子座を除去</td><td>3,586</td><td>−2.35</td><td>0.9</td><td>0.3–1.7</td></tr>
+          </table>
+          </div>
+          <p><strong>1本ずつ染色体を除外</strong>（別の頑健性解析。zが基準の結果とわずかに異なる理由は注記4を参照）：</p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>形質</th><th>確認実行でのz</th><th>基準実行でのz</th><th>1本の染色体を除いたときのz</th><th>パーセンタイルの範囲</th><th>最も影響の大きい染色体</th><th>低めに傾く染色体</th><th>異質性の検定（p）</th><th>効果量を無視した版</th></tr>
+            <tr><td>LDLコレステロール</td><td>+0.63</td><td>+0.63</td><td>+0.33〜+0.88</td><td>63–82</td><td>19番染色体</td><td>21本中9本</td><td>0.75</td><td>+0.50（71パーセンタイル）</td></tr>
+            <tr><td>中性脂肪</td><td>−1.41</td><td>−1.41</td><td>−2.04〜−0.82</td><td>2.4–21</td><td>11番染色体</td><td>22本中13本</td><td>0.33</td><td>−1.06（15パーセンタイル）</td></tr>
+            <tr><td>BMI</td><td>+0.20</td><td>+0.19</td><td>−0.48〜+0.57</td><td>32–72</td><td>2番染色体</td><td>22本中14本</td><td>0.75</td><td>−0.46（33パーセンタイル）</td></tr>
+            <tr><td>身長</td><td>−2.30</td><td>−2.33</td><td>−2.61〜−1.93</td><td>0.4–2.6</td><td>3番染色体</td><td>22本中15本</td><td>0.40</td><td>−1.80（3.7パーセンタイル）</td></tr>
+          </table>
+          </div>
+          <p><strong>遺伝子座のグループ別の単独スコア</strong>（統合集団）。「proxy」の行は、代理マーカーで表した遺伝子座です。r²は代理とリードバリアントの相関、MAFはアレル頻度、リードの有意性はその研究でのリードバリアントの−log10 pです。</p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>形質</th><th>遺伝子座のグループ</th><th>遺伝子座</th><th>グループ単独のz</th><th>パーセンタイル</th></tr>
+            <tr><td>LDLコレステロール</td><td>リードバリアントがファイルにある</td><td>97</td><td>+1.20</td><td>89</td></tr>
+            <tr><td>LDLコレステロール</td><td>代理 r2 0.5-0.65</td><td>68</td><td>−0.35</td><td>34</td></tr>
+            <tr><td>LDLコレステロール</td><td>代理 r2 0.65-0.8</td><td>74</td><td>+0.25</td><td>60</td></tr>
+            <tr><td>LDLコレステロール</td><td>代理 r2>=0.8</td><td>150</td><td>+0.01</td><td>45</td></tr>
+            <tr><td>LDLコレステロール</td><td>リード -log10p 10-20</td><td>149</td><td>+0.15</td><td>56</td></tr>
+            <tr><td>LDLコレステロール</td><td>リード -log10p 20-50</td><td>64</td><td>−0.31</td><td>38</td></tr>
+            <tr><td>LDLコレステロール</td><td>リード -log10p <10</td><td>135</td><td>+0.71</td><td>76</td></tr>
+            <tr><td>LDLコレステロール</td><td>リード -log10p >=50</td><td>41</td><td>+0.65</td><td>74</td></tr>
+            <tr><td>LDLコレステロール</td><td>MAF 0.05-0.2</td><td>121</td><td>+0.65</td><td>74</td></tr>
+            <tr><td>LDLコレステロール</td><td>MAF <0.05</td><td>85</td><td>+0.95</td><td>86</td></tr>
+            <tr><td>LDLコレステロール</td><td>MAF >=0.2</td><td>183</td><td>−0.16</td><td>43</td></tr>
+            <tr><td>中性脂肪</td><td>リードバリアントがファイルにある</td><td>151</td><td>−0.83</td><td>20</td></tr>
+            <tr><td>中性脂肪</td><td>代理 r2 0.5-0.65</td><td>149</td><td>−0.71</td><td>24</td></tr>
+            <tr><td>中性脂肪</td><td>代理 r2 0.65-0.8</td><td>126</td><td>−0.89</td><td>18</td></tr>
+            <tr><td>中性脂肪</td><td>代理 r2>=0.8</td><td>292</td><td>−0.98</td><td>16</td></tr>
+            <tr><td>中性脂肪</td><td>リード -log10p 10-20</td><td>266</td><td>−0.96</td><td>16</td></tr>
+            <tr><td>中性脂肪</td><td>リード -log10p 20-50</td><td>102</td><td>−0.54</td><td>30</td></tr>
+            <tr><td>中性脂肪</td><td>リード -log10p <10</td><td>304</td><td>−1.70</td><td>4.4</td></tr>
+            <tr><td>中性脂肪</td><td>リード -log10p >=50</td><td>46</td><td>−0.56</td><td>29</td></tr>
+            <tr><td>中性脂肪</td><td>MAF 0.05-0.2</td><td>179</td><td>−0.22</td><td>44</td></tr>
+            <tr><td>中性脂肪</td><td>MAF <0.05</td><td>135</td><td>−2.55</td><td>0.9</td></tr>
+            <tr><td>中性脂肪</td><td>MAF >=0.2</td><td>404</td><td>−0.80</td><td>21</td></tr>
+            <tr><td>BMI</td><td>リードバリアントがファイルにある</td><td>135</td><td>+0.65</td><td>74</td></tr>
+            <tr><td>BMI</td><td>代理 r2 0.5-0.65</td><td>206</td><td>+0.60</td><td>73</td></tr>
+            <tr><td>BMI</td><td>代理 r2 0.65-0.8</td><td>190</td><td>+1.35</td><td>91</td></tr>
+            <tr><td>BMI</td><td>代理 r2>=0.8</td><td>409</td><td>−1.20</td><td>12</td></tr>
+            <tr><td>BMI</td><td>リード -log10p 10-20</td><td>332</td><td>−0.85</td><td>20</td></tr>
+            <tr><td>BMI</td><td>リード -log10p 20-50</td><td>57</td><td>+1.40</td><td>92</td></tr>
+            <tr><td>BMI</td><td>リード -log10p <10</td><td>544</td><td>+0.09</td><td>54</td></tr>
+            <tr><td>BMI</td><td>リード -log10p >=50</td><td>7</td><td>+0.38</td><td>67</td></tr>
+            <tr><td>BMI</td><td>MAF 0.05-0.2</td><td>215</td><td>−0.64</td><td>26</td></tr>
+            <tr><td>BMI</td><td>MAF <0.05</td><td>96</td><td>+0.92</td><td>83</td></tr>
+            <tr><td>BMI</td><td>MAF >=0.2</td><td>629</td><td>+0.33</td><td>63</td></tr>
+            <tr><td>身長</td><td>リードバリアントがファイルにある</td><td>684</td><td>+0.05</td><td>52</td></tr>
+            <tr><td>身長</td><td>代理 r2 0.5-0.65</td><td>706</td><td>−1.52</td><td>6.7</td></tr>
+            <tr><td>身長</td><td>代理 r2 0.65-0.8</td><td>716</td><td>−1.92</td><td>2.9</td></tr>
+            <tr><td>身長</td><td>代理 r2>=0.8</td><td>1483</td><td>−2.03</td><td>2.1</td></tr>
+            <tr><td>身長</td><td>リード -log10p 10-20</td><td>1429</td><td>−0.92</td><td>18</td></tr>
+            <tr><td>身長</td><td>リード -log10p 20-50</td><td>561</td><td>−1.37</td><td>8.7</td></tr>
+            <tr><td>身長</td><td>リード -log10p <10</td><td>1408</td><td>−0.98</td><td>16</td></tr>
+            <tr><td>身長</td><td>リード -log10p >=50</td><td>191</td><td>−1.86</td><td>2.9</td></tr>
+            <tr><td>身長</td><td>MAF 0.05-0.2</td><td>901</td><td>−1.81</td><td>3.7</td></tr>
+            <tr><td>身長</td><td>MAF <0.05</td><td>798</td><td>−1.21</td><td>11</td></tr>
+            <tr><td>身長</td><td>MAF >=0.2</td><td>1890</td><td>−1.54</td><td>6.2</td></tr>
+          </table>
+          </div>
+          <p>読み方：スコアは、その符号が、版、集団、染色体、遺伝子座のグループを通じて保たれるほど確かになります。LDLは、版と染色体を通じて保たれますが、大部分は直接読み取れたリード遺伝子座に支えられています。中性脂肪は、8番染色体と稀なアレルに依存します。BMIは保たれません。遺伝子座のグループが正反対の方向を指しています。身長は、12版のうち11版と、すべての染色体で保たれますが、リードバリアントが直接読み取れた遺伝子座は平均的で、低めに傾くのは代理マーカーの遺伝子座です。</p>
+          <h3 class="q-h">4. 解決できていない再現性の差</h3>
+          <p>染色体ごとの解析は、確認として、完全なスコアを再計算します。LDLでは、基準の結果が再現されます（z +0.6257、基準は+0.626）。ほかの3つでは、わずかに異なります。中性脂肪は−1.4045（基準は−1.410）、BMIは+0.1991（基準は+0.193）、身長は−2.2954（基準は−2.325）です。あなたの生のスコアと遺伝子座の数は、どちらの実行でも同一です。違うのは、シミュレーションした参照分布（その平均と広がり）で、最大でスコア単位約0.016です。LDLは、22番染色体の遺伝子座がない唯一の形質で、再現される唯一の形質でもあるため、複数の形質を1回の実行でスコア化するときに、染色体ごとの乱数がどう割り当てられるかが原因として考えられますが、確認されていません。どの範囲も変わりません。このガイドの基準の結果は、最初の実行のものです。染色体ごとの解析は別に報告しています。原因が見つかったら、この注記を更新します。</p>
+          <h3 class="q-h">5. 再計算したスコアの方法</h3>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>手順</th><th>行ったこと</th></tr>
+            <tr><td>出典</td><td>Pan-UKBのヨーロッパ系の結果、男女、順位正規化した形質：LDLコレステロール（表現型30780）、中性脂肪（30870）、BMI（21001）、身長（50）。効果量は、代替アレル1コピーあたりです。</td></tr>
+            <tr><td>選択</td><td>ゲノムワイド有意（p ≤ 5×10<sup>−8</sup>）のバリアントのうち、常染色体で、信頼度の低い研究の行は除外。クランピングできるのは1塩基変異のみです。</td></tr>
+            <tr><td>クランピング</td><td>313人の統合参照集団で、有意性の高いものから順に選びます。リードバリアントは、1 Mb以内でr² ≥ 0.1のすべてのバリアントを取り除きます。</td></tr>
+            <tr><td>遺伝子座の代表の選び方</td><td>リードバリアントが、あなたのファイルにあり、条件を満たす場合は、それを使います。そうでなければ、リードに対するr²が、統合集団とトスカーナ人＋イベリア人の集団の両方で最も高い（2つのうち低いほうの値）、250 kb以内のファイル上のバリアントを、少なくとも0.5で選び、そのバリアント自身の効果量を使います。</td></tr>
+            <tr><td>二重計上の回避</td><td>代表は、1 Mb以内の残したすべての隣接バリアントとのr²が、両方の集団で0.1未満の場合のみ残します。r²を計算できなかった場合、そのペアは独立ではないものとして扱います。最後の確認で、1組でも通らなければ、実行を止めます。</td></tr>
+            <tr><td>頻度の確認</td><td>アレル頻度が統合参照集団と0.10を超えて異なるバリアントには印をつけます。ユタ州（ヨーロッパ系）の集団でも0.10を超えて異なる場合にのみ除外します。頻度が整合するA/TおよびC/Gのバリアントは残し、ラベルをつけます。</td></tr>
+            <tr><td>中心化</td><td>あなたのスコアは、位相の決まった参照ハプロタイプを染色体ごとに組み合わせて作った、10,000人のシミュレーション個体（313人）と比較します。位置は、そのシミュレーションでの経験的なパーセンタイルで、zは参考として示しています。</td></tr>
+            <tr><td>範囲と不確実性</td><td>範囲：低い（10パーセンタイル未満）、平均を下回る（10〜25パーセンタイル）、平均的（25〜75パーセンタイル）、平均を上回る（75〜90パーセンタイル）、高い（90パーセンタイル超）。313人の参照個体を再抽出するブートストラップで、95%の範囲が得られます。これは参照集団の抽出のみを対象とし、研究の誤差、祖先のずれ、遺伝子型の読み誤りは含みません。</td></tr>
+            <tr><td>再現性</td><td>スコア算出と検証のプログラムは、使用前に自己検査に合格しました。染色体ごとの解析は、LDLの基準の結果を正確に再現し、ほかの3つは近似的に再現しました（注記4）。</td></tr>
+          </table>
+          </div>
+          <p><strong>形質ごとの数</strong></p>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>形質</th><th>ゲノムワイド有意な1塩基変異</th><th>独立したシグナル</th><th>リードがファイルにあるシグナル</th><th>スコア化した遺伝子座</th><th>残したパリンドローム型／頻度に印のついた遺伝子座</th><th>捉えた分散</th><th>参照集団の再抽出による95%範囲（パーセンタイル）</th></tr>
+            <tr><td>LDLコレステロール</td><td>38,002</td><td>985</td><td>113</td><td>389（リード97＋代理292）</td><td>14 / 2</td><td>46%</td><td>69–77</td></tr>
+            <tr><td>中性脂肪</td><td>68,210</td><td>1,840</td><td>164</td><td>718（リード151＋代理567）</td><td>18 / 0</td><td>40%</td><td>6.0–10</td></tr>
+            <tr><td>BMI</td><td>69,631</td><td>1,570</td><td>139</td><td>940（リード135＋代理805）</td><td>10 / 1</td><td>54%</td><td>52–62</td></tr>
+            <tr><td>身長</td><td>311,135</td><td>10,916</td><td>735</td><td>3,589（リード684＋代理2,905）</td><td>38 / 3</td><td>36%</td><td>0.5–1.6</td></tr>
+          </table>
+          </div>
+          <p>「捉えた分散」の列は、あなたのファイルで表現できた独立したシグナルの、分散で重みづけした割合です。残りは、使えるマーカーや代理がなかったか、隣接するシグナルを二重に数えることになるものでした。これらのスコアは部分的な指標であり、どの形質についても遺伝的寄与の全体を捉えるものではありません。有意水準での選択は効果量をわずかに過大にし（勝者の呪い）、独立した検証コホートは使っていません。</p>
+          <h3 class="q-h">6. 参照集団のカバー範囲と頻度の情報源</h3>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>項目</th><th>内容</th></tr>
+            <tr><td>参照集団の人々</td><td>1000 Genomesの統合パネル313人：ユタ州（ヨーロッパ系）（CEU）99人、イベリア人（IBS）107人、トスカーナ人（TSI）107人。トスカーナ人＋イベリア人は214人です。</td></tr>
+            <tr><td>祖先の一致</td><td>1000 Genomesのデータにブルガリア人のパネルはありません。パネルによって平均のスコアが異なり、身長では、同じ生のスコアでも、zはイベリア人の−2.09からユタ州（ヨーロッパ系）の−2.63まで変わります。したがって、参照集団内での位置は、どのパネルを使うかによって決まります。</td></tr>
+            <tr><td>研究集団</td><td>Pan-UKBのヨーロッパ系の結果は、主にイギリス人の参加者に由来します。効果量とアレル頻度は、南東ヨーロッパ系の祖先に不完全にしか当てはまらないかもしれません。</td></tr>
+            <tr><td>まだ使っていないもの</td><td>ブルガリア人のサブグループの頻度データ（gnomAD v2.1、頻度のみ）は、参照集団のさらなる確認になりえますが、まだ行っていません。</td></tr>
+          </table>
+          </div>
+
+          <h3 class="q-h">7. 家族トリオのフィルター</h3>
+          <p>メンデル遺伝に反する遺伝子型に印をつけるフィルターは、同じスコア化した遺伝子座を使って、別の家族トリオに対してのみ実行されており、あなたのファイル専用のトリオフィルターは確立していません。したがって、あなたのスコアに適用したとは主張しません。そのトリオでは、1,764件のマッピングされたメンデル矛盾が見つかり、LDL、中性脂肪、BMIのスコア遺伝子座とは1つも重なりませんでしたが、9つが身長のスコア遺伝子座と重なりました（絶対的な寄与の約0.29%）。これらの矛盾はそのトリオの遺伝子型に関するもので、あなたのファイルの誤りではなく、読み誤りの起こりやすい遺伝子座を示しています。</p>
+          <h3 class="q-h">8. 情報源、出典、バージョン</h3>
+          <div class="audit-wrap">
+          <table class="audit-table">
+            <tr><th>情報源</th><th>用途</th></tr>
+            <tr><td>Pan-UKBのヨーロッパ系の要約統計</td><td>LDL、中性脂肪、BMI、身長のスコア（表現型30780、30870、21001、50）。</td></tr>
+            <tr><td>1000 Genomes フェーズ3（GRCh37）の313人のサブセット</td><td>連鎖不平衡、代理の選択、アレル頻度、シミュレーションした参照集団。</td></tr>
+            <tr><td>GWASカタログ、ClinVar、文献での確認</td><td>ほかのすべてのカード。ガイドの冒頭近くの出典の注記に記載のとおりです。</td></tr>
+            <tr><td>解析プログラム</td><td>Pan-UKBスコア算出v2（clump_and_score_pan_ukb_eur_v2.py）、染色体ごとの検証v1（loco_validation_pan_ukb_v1.py）、個人に依存しない抽出と準備のスクリプト。</td></tr>
+            <tr><td>2026年12月24日に要旨で確認した出典</td><td>Yengoほか、2022年（身長）；Yengoほか、2018年とLockeほか、2015年（BMI）；Grahamほか、2021年（脂質）；Karczewskiほか、2025年（Pan-UKB）；Trubetskoyほか、2022年（統合失調症）；Bellenguezほか、2022年（アルツハイマー病）。これらの数値は要旨から引用しています。</td></tr>
+            <tr><td>カードで挙げたその他の出典</td><td>論文を読み直さずに、文献から引用したものです。それらに帰属させた遺伝子座の数や遺伝率の数値は概算であり、引用する前に確認する必要があります。</td></tr>
+          </table>
           </div>
         </div>
       </section>
