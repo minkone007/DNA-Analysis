@@ -170,6 +170,11 @@
 .gstrip{margin:14px 0 4px}.gstrip-name{display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--ink-3);margin-bottom:6px}
 .gstrip-bar{display:flex;gap:3px;height:32px}.gstrip-seg{display:flex;align-items:center;justify-content:center;font-size:.72rem;background:rgba(128,128,128,.14);color:var(--ink-3);border-radius:4px;min-width:64px;overflow:hidden;white-space:nowrap}
 .gstrip-seg.you{color:#fff;font-weight:600}.gstrip-cap{font-size:.7rem;color:var(--ink-3);margin-top:5px}
+.q-h { font-family: var(--serif); font-size: 1.05rem; font-weight: 600; color: var(--ink); margin: 26px 0 8px; }
+.audit-wrap { overflow-x: auto; margin: 8px 0 14px; }
+.audit-table { border-collapse: collapse; width: 100%; font-size: .84rem; line-height: 1.5; }
+.audit-table th, .audit-table td { text-align: left; vertical-align: top; padding: 6px 10px; border-bottom: 1px solid var(--rule, #e4e0d8); }
+.audit-table th { font-weight: 600; color: var(--ink-2, #555); white-space: nowrap; }
 </style>
   </head>
   <body>
@@ -207,16 +212,14 @@
         <a class="nav-link" href="#s_longevity">長寿と加齢</a>
         <a class="nav-link" href="#s_lifestyle">生活習慣・栄養</a>
         <a class="nav-link" href="#s_pharma">薬理ゲノミクス</a>
+<a class="nav-link" href="#s_quality">品質と根拠</a>
       </nav>
       <div class="nav-score">
         <div class="ns"><span class="ns-val" style="color:#c0392b">3</span><span class="ns-lbl">上昇</span></div>
         <div class="ns"><span class="ns-val" style="color:#c97b2a">4</span><span class="ns-lbl">中程度</span></div>
         <div class="ns"><span class="ns-val" style="color:#2d7a4f">3</span><span class="ns-lbl">良好</span></div>
       </div>
-      <div class="lang-bar">
-        <a class="lang-btn" href="health_guide_Minko_en.html">EN</a> 
-        <a class="lang-btn" href="health_guide_Minko_bg.html">БГ</a> 
-        <a class="lang-btn" href="health_guide_Minko_ja.html">日本語</a></div>
+      <div class="lang-bar"><a class="lang-btn" href="health_guide_Minko_en.html">EN</a> <a class="lang-btn" href="health_guide_Minko_bg.html">БГ</a> <a class="lang-btn" href="health_guide_Minko_ja.html">日本語</a></div>
     </aside>
     <div class="cover">
       <p class="cover-eyebrow">パーソナルゲノムレポート</p>
@@ -370,7 +373,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>目の色は遺伝性が高く、主にHERC2/OCA2が関わります。</p>
+<p>目の色は遺伝の影響が強い形質です。ヨーロッパ系の人では、青と茶色の違いの大部分は、<em>HERC2</em>と<em>OCA2</em>を含む15番染色体の短い領域に由来します。<em>HERC2</em>の1つの調節バリアント（rs12913832）がその多くを説明します（Sturmほか、2008年；Eibergほか、2008年）。<em>SLC24A4</em>、<em>TYR</em>、<em>IRF4</em>、<em>SLC45A2</em>などの遺伝子による効果はより小さく、中間的な色（緑、ヘーゼル）は最も予測が難しい色です。</p>
+<p>IrisPlexは6つのマーカーから目の色を予測する方法です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -433,7 +437,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>HERC2の変異でOCA2の働きが弱まり、虹彩のメラニンが減ります。</p>
+<p><strong>確立している点：</strong>目の色は、虹彩の間質にどれだけメラニンがあるかで決まります。青い目はメラニンが少なく、色は間質での光の散乱から生じます。<em>OCA2</em>はP蛋白質をコードし、メラニンを作る区画であるメラノソームが正しく働くのを助けます。<em>HERC2</em>のバリアントは調節領域にあり、虹彩の細胞での<em>OCA2</em>の活性を下げ、その結果メラニンが減ります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>それぞれの小さな遺伝子が最終的な色合いをどう調整するか。効果は小さく、メカニズムはあまり解明されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -458,7 +463,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>髪色にはMC1R、OCA2、KITLG、IRF4などが関わります。</p>
+<p>髪色は遺伝性の高い特徴で、多くの座位があります。赤毛にはMC1Rが大きく関わり、HERC2/OCA2、IRF4、KITLG、SLC45A2、TYRが金髪から黒髪までの幅を左右します。中間色は予測しにくいです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -515,7 +520,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>メラニンの量と種類を調節します。</p>
+<p>毛包の色素細胞は黒褐色のユーメラニンと赤黄色のフェオメラニンを作ります。MC1Rはユーメラニン産生を促し、他の遺伝子はメラノソームの働きや毛への色素の受け渡しを調節します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -540,7 +545,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>肌色と日焼けのしやすさは多くの遺伝子で決まります。</p>
+<p>髪と肌の色は遺伝の影響が強い形質です。<em>MC1R</em>は赤毛、色白の肌、そばかすの主な遺伝子で、<em>KITLG</em>は金髪に関わり、<em>TYR</em>と<em>IRF4</em>は髪、肌、日焼けに影響します。<em>SLC24A5</em>と<em>SLC45A2</em>は、肌の色が明るいヨーロッパ系の人でほぼ共通のバリアントを持っています。UK Biobankのゲノムワイド研究では、髪の色や日焼けへの反応に関わる遺伝子座がさらに多く見つかっています（Morganほか、2018年；Viscontiほか、2018年）。</p>
+<p>HIrisPlex-Sは41のマーカーから髪、目、肌の色を予測する方法です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -598,7 +604,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>メラニン産生と紫外線への反応を調節します。</p>
+<p><strong>確立している点：</strong>メラノサイトは2種類の色素を作ります。ユーメラニン（茶〜黒）とフェオメラニン（赤〜黄）です。メラノサイト表面の受容体である<em>MC1R</em>は、活性があるとユーメラニンの産生に傾けます。機能を失うバリアントは産生をフェオメラニンに傾け、赤毛、白い肌、日焼けで赤くなりやすい傾向をもたらします。<em>KITLG</em>の近くにある調節バリアントは毛包での活性を下げ、ヨーロッパ系に多い金髪の最もよく研究された原因です（Guentherほか、2014年）。<em>SLC24A5</em>と<em>SLC45A2</em>は、メラノソーム膜の輸送体をコードし、作られる色素の量に影響します。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong><em>IRF4</em>の正確な役割。ほかの転写因子とともに色素の酵素を調節しているようです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -623,7 +630,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>耳垢型は主にABCC11、毛の形は複数の遺伝子が関わります。</p>
+<p>耳垢型はABCC11の1変異でほぼ決まり、乾型は東アジアに多く欧州では少数です。毛の形はより複雑で、TCHHなど複数の遺伝子と祖先が影響します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -654,7 +661,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>ABCC11は分泌腺への物質輸送を担います。</p>
+<p>ABCC11はアポクリン腺の輸送タンパク質で、機能を失うと耳垢が乾き体臭が弱くなります。TCHHが作るトリコヒアリンは毛を形づくる構造の架橋を助けます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -679,7 +686,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>男性型脱毛は遺伝性が高く、AR遺伝子領域が最大の要因です。</p>
+<p>男性型脱毛症は遺伝の影響が強く、双生児研究では遺伝率が約80%とされ、多数の遺伝子が関わります。男性を対象とした最大規模のゲノムワイド研究では、数百の遺伝子座が見つかっています（Hagenaarsほか、2017年；Yapほか、2018年）。最も強い単一のシグナルは、X染色体上のアンドロゲン受容体遺伝子<em>AR</em>の近くにあります。</p>
+<p>現在知られている遺伝子座のごく一部です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -719,7 +727,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>男性ホルモンが感受性のある毛包を徐々に縮小させます。</p>
+<p><strong>確立している点：</strong>男性の脱毛は、頭皮の毛包に働くアンドロゲンに左右されます。テストステロンは5α還元酵素によってジヒドロテストステロン（DHT）に変換され、DHTが毛乳頭のアンドロゲン受容体に結合すると、影響を受けやすい毛包が徐々に小さくなります（ミニチュア化）。5α還元酵素を阻害する薬は、この段階に作用します。X染色体上の<em>AR</em>と<em>EDA2R</em>の近くのバリアントが、最も強い一般的な遺伝的シグナルです。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>常染色体の遺伝子座が示唆するWNTシグナルなどの経路の寄与。これらの多くはメカニズムまで特定されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -744,7 +753,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>身長は遺伝性が高く、数千の変異が関わります。</p>
+<p>成人の身長は、最も遺伝性の高い形質の1つです。双生児研究や家族研究では、栄養状態のよい集団で遺伝率は約80%とされています。540万人を対象とした最大の研究では、一般的な遺伝的変異による遺伝率のほぼすべてを占める12,111の独立した一般的バリアントが見つかりました。これらはヨーロッパ系集団で身長のばらつきの約40%を説明しましたが、それ以外の祖先集団では約10〜20%にとどまりました。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -782,7 +791,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>多くは成長軟骨で働きます。</p>
+<p><strong>確立している点：</strong>身長に関連する領域は、成長板（成長期の骨の端にある、骨が伸びる軟骨）で働く遺伝子や、より広く骨格の発達に関わる遺伝子に多く含まれます。独立したシグナルが多い領域は、生物学的に関連する遺伝子に富んでいます。個々の一般的バリアントが成人の身長を変える大きさは通常1センチメートルよりはるかに小さく、数千個が積み重なります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>ホルモンのシグナル（成長ホルモンとIGF-1）や細胞増殖の遺伝子が、残りのシグナルの多くを説明すること。経路解析はこれらのテーマを支持しますが、ほとんどの単一のシグナルはメカニズムまで特定されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -800,7 +810,7 @@
         <section class="report-section" id="s_cardio">
           <h2 class="section-heading">心血管の健康</h2>
           <div class="trait-row" id="n_ldl_apoe">
-            <div class="trait-spine" style="color:var(--blue)">
+            <div class="trait-spine" style="color:var(--risk-moderate)">
               <span class="spine-dot"></span><span class="spine-line"></span>
               <span class="spine-risk">シグナルは高め。ε2ではなく、ε4は未確定</span>
             </div>
@@ -810,7 +820,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>LDLコレステロールにはAPOE、PCSK9、LDLR、APOB、SORT1などが関わります。</p>
+<p>LDLコレステロール（血中を運ばれる「悪玉」コレステロール）は、遺伝的バリアントの影響を強く受けます。これまでで最大の脂質研究であるGlobal Lipids Genetics Consortiumは、201の研究から165万人を統合し、少なくとも1つの血中脂質に関連する923のゲノム領域を見つけました。</p>
+<p>ヨーロッパ系のUK Biobank参加者で測定したLDLのPan-UK Biobank解析（表現型30780、男女、順位正規化）です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -824,7 +835,7 @@
                 <div class="zstrips">
                   <div class="zstrip">
                     <div class="zstrip-name"><span>LDLコレステロール</span><span>zは約+1.5 · 「高い」区分 · 389遺伝子座</span></div>
-                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:72.7%;color:var(--blue)" title="最も影響の大きい遺伝子座を除いた場合: z +1.36"></span><span class="zstrip-dot" style="left:75.5%;background:var(--blue)" title="zは約+1.5"></span></div>
+                    <div class="zstrip-track"><span class="zstrip-band"></span><span class="zstrip-tick"></span><span class="zstrip-ring" style="left:72.7%;color:var(--risk-moderate)" title="最も影響の大きい遺伝子座を除いた場合: z +1.36"></span><span class="zstrip-dot" style="left:75.5%;background:var(--risk-moderate)" title="zは約+1.5"></span></div>
                   </div>
                   <div class="zstrip-scale"><span>典型より低い</span><span>統合参照集団の標準的な範囲</span><span>典型より高い</span></div>
                   <div class="zstrip-key">塗りつぶしの点: あなたのスコア。中空のリング：最も影響の大きい遺伝子座を除いたスコア。</div>
@@ -869,7 +880,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>血中LDLの産生と除去を調節します。</p>
+<p><strong>確立している点：</strong>LDLコレステロールの大部分は、肝臓の細胞にあるLDL受容体（遺伝子<em>LDLR</em>）を通って血中から取り除かれます。受容体の再利用はPCSK9によって制限され、粒子の産生はアポリポ蛋白B（<em>APOB</em>）に依存します。スタチンが阻害する酵素<em>HMGCR</em>も脂質の遺伝子座です。<em>APOE</em>は肝臓が残存粒子を取り除くのを助け、そのε2型とε4型はLDLを逆の方向に動かします。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>ほかの数百に及ぶ一般的シグナルの大半は、効果の非常に小さい調節バリアントです。多くは肝臓での遺伝子の活動を介して働くと考えられますが、大半のシグナルでは原因の遺伝子が証明されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -894,7 +906,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>中性脂肪にはAPOA5、GCKR、LPLなどが関わります。</p>
+<p>血中の中性脂肪（主にカイロミクロンと超低密度リポ蛋白で運ばれる脂肪）は、中程度に遺伝し、多数の遺伝子が関わります。大規模な脂質研究では、数十から数百の遺伝子座が挙げられており、<em>APOA1–APOC3–APOA4–APOA5</em>クラスター、<em>LPL</em>、<em>GCKR</em>、<em>TRIB1</em>、<em>MLXIPL</em>、<em>ANGPTL3</em>、<em>FADS</em>クラスターなどが含まれます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -932,7 +944,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>脂質の分解と肝臓での合成に影響します。</p>
+<p><strong>確立している点：</strong>食後、腸は食事由来の脂肪をカイロミクロンに詰め、肝臓は自分で作った脂肪を超低密度リポ蛋白（VLDL）に詰めます。リポ蛋白リパーゼ（<em>LPL</em>）は、<em>GPIHBP1</em>によって血管壁に固定され、<em>LMF1</em>によって成熟し、これらの粒子から中性脂肪を切り出します。<em>APOC2</em>と<em>APOA5</em>はその働きを助け、<em>APOC3</em>とアンジオポエチン様蛋白質の<em>ANGPTL3</em>、<em>ANGPTL4</em>、<em>ANGPTL8</em>はそれを抑えます。これらの遺伝子で機能を失う稀なバリアントは、非常に高い中性脂肪を引き起こします。同じ遺伝子や<em>GCKR</em>などにある効果の小さな一般的バリアントが、人どうしの通常のばらつきを生みます。</p>
+<p><strong>議論のある点：</strong>中性脂肪そのものが動脈を傷つけるのか、それとも傷つける粒子の目印にすぎないのか。遺伝学研究は、冠動脈リスクを中性脂肪の値そのものではなく、コレステロールを運ぶapoB粒子の数と結びつけています。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -957,7 +970,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>冠動脈疾患は多遺伝子性で、9p21や脂質関連遺伝子が知られています。</p>
+<p>冠動脈疾患の遺伝率は約40〜60%で、数百の座位が関わる多遺伝子性疾患です。9p21、LPA、LDLR、PCSK9、SORT1などが知られます。健康的な生活はどの遺伝的水準でもリスクを下げます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -992,7 +1005,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>コレステロールが血管壁にたまりプラークを作ります。</p>
+<p>LDLやリポタンパク(a)が動脈壁に入り、変性して免疫細胞を呼び込みます。プラークは数十年かけて成長し、破れると血栓ができます。遺伝子は脂質、血圧、炎症、血管壁を通じて作用し、不明な経路も多くあります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1017,7 +1030,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>心房細動は多遺伝子性で、PITX2付近の影響が大きいです。</p>
+<p>心房細動は最も多い持続性不整脈です。遺伝性は中程度で100を超える座位があり、PITX2付近の影響が最大です。年齢、血圧、体重、飲酒も重要です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1056,7 +1069,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>心房の電気的性質に関わります。</p>
+<p>正常な心房は整った電気信号で収縮します。イオンチャネル、細胞間の結合、線維化の変化で乱れた興奮が回り続けます。血流の乱れは血栓を作りやすくし、脳卒中リスクを高めます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1081,7 +1094,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>脳卒中の遺伝的寄与は中程度です。</p>
+<p>脳卒中には原因の異なる虚血性と出血性があり、遺伝要因は多様で個々の影響は小さいです。血圧、心房細動、動脈疾患と共通する座位が多くあります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1116,7 +1129,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>多くは血栓、一部は出血が原因です。</p>
+<p>虚血性脳卒中は血栓や狭窄で脳の血流が途絶えて起こり、太い動脈、細い血管、心臓が原因になります。出血性は弱った血管の出血で、高血圧が主な原因です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1141,7 +1154,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>静脈血栓には第V因子ライデン、プロトロンビン、血液型が関わります。</p>
+<p>静脈血栓症（脚や肺の深部静脈にできる血の塊）は、中程度に遺伝します。最もよく知られた一般的バリアントは、1994年に特定された第V因子ライデン（<em>F5</em>のrs6025）と、プロトロンビンG20210Aバリアント（<em>F2</em>のrs1799963）の2つです。ゲノムワイド研究では、<em>ABO</em>血液型領域、<em>F11</em>、<em>FGG</em>など、ほかにもいくつかの遺伝子座が加わっています。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1188,7 +1201,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>血液が固まりやすい方向に傾きます。</p>
+<p><strong>確立している点：</strong>けがをすると、トロンビンがフィブリノーゲンをフィブリンに変えて血栓を作ります。活性化プロテインCは、活性化第V因子（第Va因子）を切断してこの過程を止めます。第V因子ライデンは506番目のアルギニンをグルタミンに置き換えます。プロトロンビンのバリアントは、プロトロンビンの量を増やします。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>ほかの遺伝子座の寄与。主に凝固因子、血小板、血液型抗原の量を変えると考えられます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1216,7 +1230,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>2型糖尿病は多遺伝子性で、TCF7L2が代表的です。</p>
+<p>2型糖尿病は、多くの複雑な病気と同程度に遺伝し（遺伝率の推定は約30〜70%）、多数の遺伝子が関わります。大規模なゲノムワイド研究で数百の独立したシグナルが見つかっており、2018年のヨーロッパ系約90万人のメタ解析では243遺伝子座が報告されました（Mahajanほか、2018年）。</p>
+<p>現在知られているものの一部です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1255,7 +1270,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>インスリンの分泌や効きに影響します。</p>
+<p><strong>確立している点：</strong>2型糖尿病の遺伝子座の多くは、膵臓のベータ細胞に影響します。インスリンをどれだけ作り、放出するか、あるいは細胞がどう発達するかに関わります。筋肉、肝臓、脂肪でのインスリン抵抗性を介して働く遺伝子座は、より少数です。例として、<em>TCF7L2</em>と<em>MTNR1B</em>（インスリン分泌と、メラトニンに対するベータ細胞の反応）、<em>PPARG</em>（脂肪細胞とインスリン感受性）があります。<em>MTNR1B</em>の近くの変異は、リスクアレルを持つ人で空腹時血糖を上げます。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>数百あるシグナルの大半では、責任のある遺伝子と細胞の種類がまだ証明されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1280,7 +1296,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>BMIには多数の変異が関わり、FTOやMC4Rが代表的です。</p>
+<p>ボディマス指数（体重を身長の2乗で割った値）は、遺伝し、多数の遺伝子が関わります。最初の大規模研究では、合わせてBMIのばらつきの3%未満を説明する97遺伝子座が見つかりましたが、ゲノム全体の推定では、一般的バリアントが20%以上を説明しうるとされています。その後の、ヨーロッパ系約70万人の研究では、独立した集団でBMIのばらつきの約6%を説明する、ほぼ独立した941のバリアントが見つかりました。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1321,7 +1337,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>多くは脳の食欲調節を介して作用します。</p>
+<p><strong>経路解析で支持されている点：</strong>BMIに関連する遺伝子座は、中枢神経系で働く遺伝子、特に食欲やエネルギーバランスを制御する脳の領域で働く遺伝子に多く含まれます。遺伝子セット解析は、シナプス機能、グルタミン酸シグナル、インスリンの分泌と作用、エネルギー代謝、脂質の生物学、脂肪細胞の発達も示しています。稀な重度肥満の人では、レプチン–メラノコルチン経路で機能を失うバリアント（例：<em>MC4R</em>）が、最もよく理解されている原因です。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>BMIに関わる一般的バリアントの多くは、主に食欲や食行動を通じて働き、組織がエネルギーを燃やす仕組みを通じては、あまり働かないこと。証拠はその方向に傾いていますが、個々のシグナルがメカニズムまでたどられることは稀です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1346,7 +1363,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>尿酸値にはSLC2A9とABCG2が大きく影響します。</p>
+<p>痛風は、血中の尿酸（尿酸塩）が高いことで起こります。血清尿酸値の遺伝率は約40〜60%で、最大規模の遺伝学研究では100をはるかに超える遺伝子座が見つかっています（Tinほか、2019年）。最も強い一般的なシグナルは、尿酸を体内に出し入れする遺伝子にあります。<em>SLC2A9</em>、<em>ABCG2</em>、<em>SLC22A12</em>、<em>SLC17A1</em>、<em>SLC22A11</em>です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1389,7 +1406,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>腎臓と腸の尿酸排泄を担います。</p>
+<p><strong>確立している点：</strong>腎臓は、体が作る尿酸の約3分の2を、尿細管の細胞にある輸送体を使って排泄します。排泄を減らすバリアント（<em>SLC2A9</em>、<em>ABCG2</em>など）は、血中の尿酸を上げます。尿酸が高いままだと、関節に尿酸ナトリウムの結晶ができ、免疫系のNLRP3インフラマソームが反応して、突然の痛みを伴う炎症の発作を起こします。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong><em>ABCG2</em>を介した腸からの排泄の役割と、数多くある小さなシグナルの背後にある遺伝子。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1414,7 +1432,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>脂肪肝にはPNPLA3やTM6SF2が関わります。</p>
+<p>代謝に関連する脂肪肝には明らかな遺伝要因があります。PNPLA3が最も確立し、TM6SF2、GCKR、MBOAT7も報告されています。体重、インスリン抵抗性、飲酒が現れ方を左右します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1453,7 +1471,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>肝臓からの脂肪放出に影響します。</p>
+<p>肝臓への脂肪の流入や合成が、燃焼や搬出を上回ると蓄積します。PNPLA3変異は脂肪滴の分解を妨げ、TM6SF2の変化は脂肪の搬出を減らします。炎症や線維化に進む人もいます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1478,7 +1496,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>腎機能は多遺伝子性で、UMODが知られています。</p>
+<p>腎機能は中程度に遺伝し、数百の座位のうちUMODが代表的です。慢性腎臓病の主因は糖尿病と高血圧で、単一遺伝子疾患の場合もあります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1517,7 +1535,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>ウロモジュリンは塩分の調節に関わります。</p>
+<p>腎臓は約100万の小さな単位で血液をろ過します。高い圧や血糖で傷んだ単位は再生しません。尿細管で作られるウロモジュリンは塩分処理と血圧に関わります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1542,7 +1560,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>MTHFRの変異はありふれたもので、影響は小さいです。</p>
+<p>一般的バリアントC677T（rs1801133）は、血中ホモシステインに対する最もよく知られた遺伝的影響で（Frosstほか、1995年）、大規模なヨーロッパ系の遺伝学研究でも、<em>MTHFR</em>はホモシステインの主要な遺伝子座の1つです。2つ目の一般的バリアントA1298C（rs1801131）の効果はより弱いものです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1578,7 +1596,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>葉酸の代謝がやや遅くなります。</p>
+<p><strong>確立している点：</strong>MTHFR酵素は5-メチルテトラヒドロ葉酸を作ります。これは、ホモシステインをメチオニンに戻すためにメチル基を供給する葉酸の形です（この段階にはビタミンB12も必要）。C677Tバリアント（Ala222Val）は酵素を熱に弱くし、活性を下げます。1コピーの人で約3分の1、2コピーの人で約3分の2です（Frosstほか、1995年）。葉酸が不足すると、この影響は強まります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>A1298Cバリアント単独での臨床的な影響。研究では一貫して示されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1603,7 +1622,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>胆石にはABCG8が強く関わります。</p>
+<p>胆石症は中程度に遺伝します。最も強い一般的なシグナルは<em>ABCG8</em>にあり（D19Hバリアントと、rs4245791などの近くのバリアント）、アイスランドなどヨーロッパのコホートを対象にしたゲノムワイド研究では、合計21遺伝子座が見つかりました（Ferkingstadほか、2018年）。胆汁酸とコレステロールの扱いに関わる遺伝子が目立ちます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1646,7 +1665,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>胆汁中の過剰なコレステロールが結晶化します。</p>
+<p><strong>確立している点：</strong>胆石の大半はコレステロールでできています。<em>ABCG5</em>と<em>ABCG8</em>は、肝臓の細胞から胆汁へコレステロールを送り出すポンプをコードしています。一般的な<em>ABCG8</em> D19Hバリアントはポンプの活性を高め、胆汁のコレステロールが多くなって結晶化し、石になりやすくなります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>ほかの遺伝子座の役割。胆汁酸の合成や胆嚢の収縮に影響すると考えられます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1674,7 +1694,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>晩期アルツハイマー病ではAPOEが最大の共通要因です。</p>
+<p>晩発性アルツハイマー病は遺伝の影響が強く（約60〜80%）、最大規模の研究では、臨床診断またはそれに準じた症例111,326人と対照677,663人を統合して、75のリスク遺伝子座が見つかりました（Bellenguezほか、2022年）。</p>
+<p>この75のうちの一部です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1726,7 +1747,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>アミロイド、TREM2、脂質輸送が関わります。</p>
+<p><strong>確立している点：</strong>関連する遺伝子座の経路解析は、アミロイドβとタウの処理への関与を裏づけ、脳の免疫細胞であるミクログリアを強く示しています（Bellenguezほか、2022年）。<em>APOE</em>は、アミロイドの除去や脳でのコレステロールの扱いに影響します。ほかの遺伝子座は、エンドサイトーシス、免疫のシグナル（<em>TREM2</em>、<em>CR1</em>）、脂質代謝で働きます。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>2022年の研究で特定された腫瘍壊死因子の経路が原因であること。遺伝学的な証拠は支持していますが、病気での役割はまだ検証中です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1751,7 +1773,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>パーキンソン病は多因子性で、SNCA、LRRK2、GBA1が重要です。</p>
+<p>パーキンソン病の多くは孤発性で、遺伝の寄与は中程度です。SNCA、MAPT、LRRK2、GBA1など数十の座位があり、一部のまれな変異は影響が大きいです。最大の危険因子は年齢です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1799,7 +1821,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>αシヌクレインが蓄積し、ドパミン神経が失われます。</p>
+<p>黒質のドパミン神経が徐々に失われ、運動の調節が乱れます。細胞内にはαシヌクレインが蓄積します。リソソーム、ミトコンドリア、不要タンパク質の処理が弱点とされます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1824,7 +1846,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>うつ病は中程度の遺伝性で、多遺伝子性です。</p>
+<p>うつ病の遺伝率は双生児研究で約30〜40%で、数百の座位の影響はそれぞれごく小さいです。出来事、健康、睡眠、社会環境が大きく影響します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1851,7 +1873,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>主にシナプス関連の遺伝子が関わります。</p>
+<p>関連遺伝子は主に脳細胞で働き、シナプス形成や神経伝達に関わります。ストレスホルモンや免疫も研究されています。単一の化学物質の不均衡では説明できません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1876,7 +1898,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>双極性障害は遺伝性の高い多遺伝子性疾患です。</p>
+<p>双極性障害は双生児研究で約60〜80%と遺伝性が高く、統合失調症やうつ病と遺伝的に重なります。CACNA1CやANK3が知られます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1903,7 +1925,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>カルシウムチャネルやシナプス伝達が関わります。</p>
+<p>カルシウムチャネル、神経の興奮性、シナプス伝達に関わる遺伝子が示されています。気分の波が起こる仕組みは未解明で、睡眠や生活リズムの乱れが引き金になることがあります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1928,7 +1950,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>統合失調症は遺伝性が高く、多遺伝子性です。</p>
+<p>統合失調症は遺伝の影響が強く、遺伝率は60〜80%と推定されています。最大規模のゲノムワイド研究は、統合失調症の76,755人と対照243,649人を比較し、287の関連領域を見つけました（Trubetskoyほか、2022年）。関連する遺伝子は、興奮性・抑制性のニューロンとシナプスの生物学に集中しています。</p>
+<p>その研究の全リストより小さく古いセットなので、粗い順位づけです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -1954,7 +1977,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>シナプスと免疫の領域が示されています。</p>
+<p><strong>確立している点：</strong>関連する遺伝子はニューロンに集まっており、特にシナプス（神経細胞どうしのつながり）の機能と、グルタミン酸およびGABAのシグナルに関わります。抗精神病薬の標的であるドパミンD2受容体の遺伝子（<em>DRD2</em>）も、遺伝子座の1つです（Trubetskoyほか、2022年）。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>免疫と発達の経路。主要組織適合遺伝子複合体のよく知られたシグナルには補体遺伝子<em>C4</em>が関わり、提案されているメカニズムは、思春期のシナプスの過剰な刈り込みです（Sekarほか、2016年）。ただし、この説明がこの病気にどこまで当てはまるかは、今も研究中です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -1979,7 +2003,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>片頭痛はよくある多遺伝子性の疾患です。</p>
+<p>片頭痛は中程度に遺伝します（双生児研究で約40〜50%）。ゲノムワイド研究では100を超えるリスク遺伝子座が見つかっており（Gormleyほか、2016年；Hautakangasほか、2022年）、血管と神経細胞の両方の生物学にまたがっています。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2005,7 +2029,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>血管と神経の両方の仕組みが関わります。</p>
+<p><strong>確立している点：</strong>関連する遺伝子座は、血管の平滑筋とニューロンで働く遺伝子に多く含まれ、血管のメカニズムと神経のメカニズムの組み合わせを支持しています（Gormleyほか、2016年）。発作では、大脳皮質を神経細胞の活動低下の波が広がり（皮質拡延性抑制）、三叉神経の痛みの経路が活性化され、神経ペプチドのCGRPが放出されます。CGRPを阻害する薬は、現在、予防に使われています。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>個々のリスク遺伝子座の大半がどう働くのか、血管のシグナルが発作の原因なのか結果なのか。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2030,7 +2055,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>むずむず脚症候群ではMEIS1やBTBD9が知られています。</p>
+<p>むずむず脚症候群は欧州系に多く、家族内で見られます。MEIS1の影響が最も強く、BTBD9も再現されています。鉄不足、妊娠、腎臓病で症状が出ることがあります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2073,7 +2098,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>脳内の鉄とドパミンが関わると考えられます。</p>
+<p>血液検査が正常でも脳内の鉄が不足し、ドパミン信号が変化すると考えられます。MEIS1は神経の発達に関わります。症状は夕方や安静時に強くなりがちです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2095,7 +2120,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>ALSにはまれな強い変異と弱い共通変異があります。</p>
+<p>筋萎縮性側索硬化症（ALS）は、運動ニューロンが徐々に障害される稀な病気です。約10人に1人は家族性で、多くは影響の大きい稀なバリアントによります（例：<em>SOD1</em>、<em>TARDBP</em>、<em>FUS</em>、<em>C9orf72</em>の反復配列の伸長）。最大規模のゲノムワイド研究は、一般的バリアントと稀なバリアントを統合し、15のリスク遺伝子座を見つけました（van Rheenenほか、2021年）。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2150,7 +2175,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>運動神経が障害されます。</p>
+<p><strong>確立している点：</strong>運動ニューロンが変性し、約97%の症例で、TDP-43という蛋白質が核から出て、細胞質で塊になります（Neumannほか、2006年）。病気の遺伝子は、RNAの扱い、蛋白質の除去、運動ニューロンの長い軸索に沿った物質の輸送に集まっています。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>一般的バリアントの各遺伝子座の具体的な寄与。それぞれの効果は小さく、大半はメカニズムまで特定されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2178,7 +2204,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>黄斑変性にはCFHとARMS2/HTRA1が強く関わります。</p>
+<p>加齢黄斑変性は高齢期の病気としては遺伝性が高く、CFHとARMS2/HTRA1の影響が大きいです。喫煙はリスクを大きく高めます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2221,7 +2247,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>補体の活性化と加齢が網膜を傷めます。</p>
+<p>網膜の下にドルーゼンがたまり、補体の過剰な働きが炎症を加えて色素上皮を傷めます。組織がゆっくり萎縮する型と、もろい新生血管が漏れる型があります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2246,7 +2272,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>緑内障は多遺伝子性です。</p>
+<p>原発開放隅角緑内障は遺伝の影響が強く、親やきょうだいが罹患している人は、通常の数倍のリスクがあります。最大規模のゲノムワイド研究では127遺伝子座が見つかり（Gharahkhaniほか、2021年）、眼圧、視神経の構造、血管の供給に影響する遺伝子が含まれます。<em>MYOC</em>、<em>CDKN2B-AS1</em>、<em>TMCO1</em>、<em>CAV1/CAV2</em>、<em>SIX6</em>などです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2272,7 +2298,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>眼圧などで視神経が障害されます。</p>
+<p><strong>確立している点：</strong>眼の中の液体である房水は、線維柱帯を通って排出されます。排出が妨げられると眼圧が上がり、時間とともに、視神経を形成する網膜神経節細胞が傷つきます。関連する遺伝子座の多くは、眼圧や視神経の構造に影響します。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>血管や神経変性による寄与（遺伝子座には、血管や視神経乳頭で働く遺伝子が含まれます）と、上で述べた色素沈着との関連。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2300,7 +2327,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>前立腺がんは遺伝性の比較的高いがんです。</p>
+<p>前立腺がんは、一般的ながんの中で最も遺伝性の高いものの1つで、双生児研究の遺伝率は約40〜60%です。大規模な多祖先メタ解析（Contiほか、2021年）を含むゲノムワイド研究で、数百のリスク遺伝子座が見つかっています。8q24領域（<em>MYC</em>の近く）、<em>HNF1B</em>、<em>NKX3-1</em>、PSAの遺伝子<em>KLK3</em>などです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2355,7 +2382,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>8q24領域や増殖関連遺伝子が関わります。</p>
+<p><strong>確立している点：</strong>関連する遺伝子座は、前立腺で働く遺伝子を調節する領域に多く含まれ、特にアンドロゲン受容体の経路と前立腺の発達に関わります。8q24のバリアントは<em>MYC</em>の遠くのエンハンサーを介して働き、<em>HNF1B</em>と<em>NKX3-1</em>は前立腺の細胞の分化を制御する転写因子です。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>残りの大半のシグナルが、前立腺のアンドロゲンへの反応をどう形づくるか。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2380,7 +2408,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>大腸がんには多遺伝子性の要素があります。</p>
+<p>大腸がんは中程度に遺伝し（双生児・家族研究で約12〜35%）、リンチ症候群や<em>APC</em>のバリアントといった稀で高リスクの原因と、多くの一般的な低リスクバリアントの両方があります。大規模なゲノムワイド研究で、100をはるかに超える一般的な遺伝子座が特定されており（Huygheほか、2019年）、8q24、<em>SMAD7</em>、<em>BMP</em>経路の遺伝子などが含まれます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2431,7 +2459,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>腸粘膜の増殖シグナルに影響します。</p>
+<p><strong>確立している点：</strong>大腸がんは、腸の内壁にできるポリープから生じます。多くのリスク遺伝子座は、腸の内壁の細胞がどう分裂し分化するかを制御するWnt、TGF-β、BMPのシグナル経路にあります。8q24領域には、<em>MYC</em>を調節するエンハンサーがあります。腸の増殖シグナルが変化すると、細胞は歯止めなく分裂するようになります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>免疫と炎症の経路の寄与、そして大半の一般的な遺伝子座がリスクをどう変えるか。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2456,7 +2485,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>肺がんは環境要因が中心です。</p>
+<p>肺がんの主因は喫煙、ラドン、大気汚染などで、遺伝の寄与は控えめです。CHRNA5-A3、TERT、HLAの座位が知られます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2500,7 +2529,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>CHRNA5はニコチン依存に影響します。</p>
+<p>発がん物質が気道のDNAを傷つけ、変異が蓄積します。CHRNA5はニコチンへの反応を変え、喫煙量を増やします。TERTは染色体末端の維持と細胞分裂に関わります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2525,7 +2554,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>色素と細胞周期の遺伝子が関わります。</p>
+<p>メラノーマのリスクは日光と遺伝の両方で決まります。MC1R、TYR、SLC45A2などの色素遺伝子と、ほくろ、DNA修復の遺伝子が関わります。まれなCDKN2A変異は影響が大きいです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2577,7 +2606,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>色素の保護が弱いと紫外線の傷が増えます。</p>
+<p>紫外線がメラノサイトのDNAを傷つけます。ユーメラニンが少ないと保護が弱まります。増殖の抑えが失われると細胞が増えて浸潤します。ほくろの多さは増殖傾向の目印です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2602,7 +2631,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>胃がんの共通変異によるリスクは小さめです。</p>
+<p>胃がんはピロリ菌の持続感染の影響が最も大きく、喫煙と食事も関わります。PSCAとMUC1の影響は控えめで、まれなCDH1変異は遺伝性びまん型を起こします。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2633,7 +2662,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>ピロリ菌が主な原因です。</p>
+<p>長年の感染で胃粘膜に炎症が続き、一部では萎縮、腸上皮化生を経てがんになります。PSCAとMUC1は粘膜の防御と再生に影響します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2658,7 +2687,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>甲状腺がんには一定の遺伝性があります。</p>
+<p>主な甲状腺がんには家族性の要素がかなりあります。甲状腺の発生を担うFOXE1やNKX2-1付近の座位が知られ、小児期の放射線被ばくは明確な要因です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2700,7 +2729,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>FOXE1などの発生関連遺伝子が関わります。</p>
+<p>多くはホルモンを作る濾胞細胞から生じ、増殖信号が入り続ける変化を持ちます。発生調節遺伝子付近の変異は分化に影響する可能性があります。進行の遅い小さな腫瘍も多いです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2728,7 +2757,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>クローン病ではNOD2とIL23Rが重要です。</p>
+<p>クローン病は遺伝性があり、炎症性腸疾患全体で200以上の座位があります。NOD2、IL23R、ATG16L1が代表的で、喫煙はリスクを約2倍にします。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2779,7 +2808,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>腸内細菌への免疫反応が乱れます。</p>
+<p>NOD2は細菌の成分を感知し、ATG16L1は取り込んだ微生物の分解を助けます。これらの弱さと過剰なIL-23信号が、消化管の深い炎症を持続させます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2804,7 +2833,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>炎症性腸疾患は多遺伝子性です。</p>
+<p>炎症性腸疾患にはクローン病と潰瘍性大腸炎があり、多くの座位を共有しつつ異なる点もあります。祖先、腸内細菌、環境も関わります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2851,7 +2880,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>腸のバリアと免疫が中心です。</p>
+<p>腸は大量の微生物と共存しながら侵入を防ぎます。バリアや免疫調節の不調で均衡が崩れます。クローン病は全層に、潰瘍性大腸炎は大腸の粘膜に炎症が起こります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2876,7 +2905,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>セリアック病はHLA-DQ2とDQ8に強く依存します。</p>
+<p>セリアック病は、グルテンに対する免疫反応で、双生児での遺伝率は約75%です。ほぼすべての患者がHLA-DQ2またはHLA-DQ8を持ち、これが遺伝率の約40%を説明します。ゲノムワイド研究では、HLA領域の外にさらに39の遺伝子座が見つかりました（Trynkaほか、2011年）。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2919,7 +2948,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>グルテン断片を免疫細胞に提示します。</p>
+<p><strong>確立している点：</strong>組織トランスグルタミナーゼという酵素がグルテンのペプチドを修飾し、それが抗原提示細胞のHLA-DQ2またはHLA-DQ8にしっかり結合します。これがT細胞を活性化し、T細胞が小腸の内壁を攻撃して絨毛を平らにし、吸収を妨げます。HLA以外のいくつかの遺伝子座は、T細胞とサイトカインのシグナルで働きます。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>DQ2やDQ8を持つ人のうち、一部しか発症しない理由。感染、腸内細菌、グルテンに初めて接した時期が疑われています。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -2944,7 +2974,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>1型糖尿病にはHLA、INS、PTPN22が関わります。</p>
+<p>1型糖尿病はHLA領域の影響が最も大きく、INS、PTPN22、IL2RAなども加わります。どの年齢でも発症し得ます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -2987,7 +3017,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>免疫がインスリン産生細胞を壊します。</p>
+<p>免疫細胞がインスリンを作る膵β細胞を数か月から数年かけて攻撃します。症状の前に自己抗体が現れ、細胞が減ると血糖が上がりインスリン治療が必要になります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3012,7 +3042,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>関節リウマチにはHLA-DRB1とPTPN22が関わります。</p>
+<p>関節リウマチ（RA）は、関節の自己免疫疾患で、遺伝率は約50〜60%です。大規模なゲノムワイド研究で101の遺伝子座が特定されました（Okadaほか、2014年）。最も強いのはHLA-DRB1の「共有エピトープ」で、ほかに<em>PTPN22</em>、<em>PADI4</em>、<em>CTLA4</em>、<em>STAT4</em>などがあります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3059,7 +3089,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>免疫反応で関節に炎症が起こります。</p>
+<p><strong>確立している点：</strong>RAでは、免疫系が関節の内側の膜を攻撃します。HLA-DRB1の共有エピトープは、シトルリン化したペプチドをT細胞に提示しやすくします。<em>PADI4</em>はシトルリン化蛋白質を作る酵素をコードし、<em>CTLA4</em>と<em>CD28</em>はT細胞の活性化を調節します。いくつかのリスク遺伝子は、承認されたRA治療薬の標的です。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>喫煙、腸や口の微生物、感染が、遺伝的素因のある人で自己免疫反応を引き起こす仕組み。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3084,7 +3115,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>全身性エリテマトーデスにはSTAT4、IRF5、HLAが関わります。</p>
+<p>全身性エリテマトーデス（SLE）は、遺伝率が高い自己免疫疾患です（推定で約40〜65%）。ゲノムワイド研究では、ヨーロッパ系で数十の遺伝子座が見つかり（Benthamほか、2015年）、その後の解析でさらに増えています。<em>HLA</em>、<em>IRF5</em>、<em>STAT4</em>、<em>ITGAM</em>、<em>TYK2</em>など、免疫系の遺伝子に集中しています。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3127,7 +3158,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>インターフェロンの過剰と自己抗体が特徴です。</p>
+<p><strong>確立している点：</strong>免疫系が、細胞自身の核の成分に対する抗体を作ります。遺伝子座は、I型インターフェロン経路（<em>IRF5</em>、<em>STAT4</em>、<em>TYK2</em>）、死んだ細胞の残骸の除去（補体の遺伝子と<em>ITGAM</em>）、BおよびT細胞のシグナルを示しています。アポトーシスを起こした細胞の除去が不十分だと、核の抗原が免疫系にさらされます。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>紫外線やウイルス感染のような環境要因の役割。おそらくこの遺伝的背景と相互作用します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3152,7 +3184,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>乾癬はHLA-Cの影響が大きいです。</p>
+<p>乾癬は遺伝性が高く、HLA-C*06:02が最大の要因です。IL23R、IL12B、TNIP1なども関わり、感染、ストレス、体重、薬が悪化の引き金になります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3196,7 +3228,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>IL-23とTh17が皮膚の新陳代謝を速めます。</p>
+<p>活性化した免疫細胞がIL-23、IL-17、TNFを出し、皮膚細胞が急速に増えて厚い鱗屑ができます。関節の炎症や代謝・心血管リスクとも関連します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3221,7 +3253,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>多発性硬化症にはHLA-DRB1と免疫遺伝子が関わります。</p>
+<p>多発性硬化症（MS）は、脳と脊髄の自己免疫疾患で、遺伝率は約30%です。最大規模のゲノムワイド研究では233遺伝子座が見つかり、うち32はHLA領域にあります（International Multiple Sclerosis Genetics Consortium、2019年）。最も強い単一のシグナルは<em>HLA-DRB1</em>*15:01です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3260,7 +3292,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>免疫が髄鞘を攻撃します。</p>
+<p><strong>確立している点：</strong>MSでは、免疫系が神経線維を包む絶縁体のミエリンを攻撃し、炎症と神経の損傷を起こします。関連する遺伝子座は、免疫細胞、特にT細胞とB細胞、そして脳のミクログリアに多く含まれます。<em>HLA</em>遺伝子はペプチドをT細胞に提示します。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>正確な引き金。エプスタイン・バーウイルスが有力な候補ですが、感染した人のうちMSを発症するのはごく一部なので、ほかの要因も働いているはずです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3285,7 +3318,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>喘息とアレルギーでは17q21領域が知られています。</p>
+<p>喘息は遺伝性があり、型や発症年齢は様々です。17q21（ORMDL3、GSDMB）は小児喘息と強く関連し、IL33、IL1RL1、TSLPも知られます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3328,7 +3361,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>IL33などがアレルギー反応を導きます。</p>
+<p>刺激を受けた気道上皮がIL-33やTSLPを放出し、アレルギー型の免疫反応を起こします。気道は炎症で粘液が増え、狭くなりやすくなります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3353,7 +3386,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>自己免疫性甲状腺疾患にはPTPN22、CTLA4、HLAが関わります。</p>
+<p>自己免疫性甲状腺疾患は家族内に多く、女性に多い病気です。HLA、CTLA4、PTPN22と甲状腺特異的遺伝子が関わり、ヨウ素摂取や一部の薬も影響します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3404,7 +3437,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>免疫の攻撃でホルモンが減ります。</p>
+<p>甲状腺ペルオキシダーゼなどへの自己抗体ができ、免疫細胞が腺を徐々に傷めます。ホルモンが減ると下垂体がTSHを増やすため、TSHが最初の検査になります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3429,7 +3462,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>強直性脊椎炎はHLA-B27とERAP1が重要です。</p>
+<p>強直性脊椎炎（AS）は、脊椎と骨盤の炎症性の関節炎です。一般的な病気の中で最も遺伝性が高いものの1つです（双生児研究で90%超）。最も強い遺伝的要因は<em>HLA-B27</em>で、ヨーロッパ系の患者の約90%が持っています。ゲノムワイド研究では、<em>ERAP1</em>、<em>IL23R</em>、2p15などの遺伝子座が加わります（Cortesほか、2013年）。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3472,7 +3505,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>抗原処理とIL-23が炎症に関わります。</p>
+<p><strong>確立している点：</strong>HLA-B27は免疫細胞にペプチドを提示し、酵素<em>ERAP1</em>は、提示される前にペプチドを適切な長さに切ります。<em>ERAP1</em>のバリアントは、HLA-B27陽性の人でのみ意味を持ちます。<em>IL23R</em>とIL-17のシグナル経路は、腱が骨に付着する部位での炎症を促し、IL-17やTNFを阻害する薬は有効な治療です。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>HLA-B27が、誤って折りたたまれた蛋白質、珍しいペプチド、腸内細菌への影響のどれを通じて働くのか。3つともまだ仮説です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3500,7 +3534,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>寿命の遺伝性は高くありません。</p>
+<p>ヒトの寿命の遺伝率は、控えめです。寿命に関する最大規模の遺伝学研究は、約100万人の親の寿命を用いて、<em>APOE</em>、<em>LPA</em>、<em>CHRNA3/5</em>、<em>CDKN2B</em>を含む十数個の遺伝子座を見つけました（Timmersほか、2019年）。白血球のテロメアの長さは、より遺伝性が高く、100を超える遺伝子座が特定されており（Coddほか、2021年）、<em>TERT</em>、<em>TERC</em>、<em>OBFC1</em>、<em>NAF1</em>、<em>MYNN</em>などが含まれます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3535,7 +3569,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>心血管や脳の健康を通じて影響します。</p>
+<p><strong>確立している点：</strong>テロメアは、染色体の末端にあるDNAの反復配列で、細胞分裂のたびに短くなります。テロメラーゼ（<em>TERT</em>と<em>TERC</em>）がそれを伸ばし、CST複合体（<em>OBFC1</em>を含む）とシェルタリン複合体の蛋白質がそれを守り、調節します。寿命の遺伝子座は、主に心臓や血管の病気、脂質（<em>APOE</em>、<em>LPA</em>）、喫煙行動（<em>CHRNA3/5</em>）を通じて働きます（Timmersほか、2019年）。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>テロメアの長さが老化の指標ではなく、老化を引き起こす要因であること。これは議論があり、血液のテロメア測定は、個人の寿命の予測法として検証されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3560,7 +3595,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>テロメア長にはTERTやTERCが関わります。</p>
+<p>白血球のテロメア長は部分的に遺伝し、TERT、TERC、RTEL1、OBFC1など100を超える座位があります。年齢、性別、祖先、測定法も影響します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3603,7 +3638,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>染色体の末端を保護し、分裂で短くなります。</p>
+<p>テロメアは染色体末端の反復配列で、分裂のたびに短くなり、一部の細胞ではテロメラーゼが修復します。短すぎても長すぎても特定の病気と関連します。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3628,7 +3663,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>HDLコレステロールではCETPが主要な座位です。</p>
+<p>HDLコレステロール（「善玉」コレステロール）は、遺伝の影響が強いものです。Global Lipids Genetics Consortiumの165万人の研究では、少なくとも1つの血中脂質に関連する923領域が見つかり（Grahamほか、2021年）、<em>CETP</em>、<em>LIPC</em>、<em>LPL</em>、<em>ABCA1</em>、<em>APOA1</em>などの遺伝子が含まれます。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3663,7 +3698,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>リポタンパク質間で脂質を交換します。</p>
+<p><strong>確立している点：</strong>HDL粒子は、組織から肝臓へコレステロールを運び戻します（コレステロール逆転送）。この過程には<em>ABCA1</em>、<em>LCAT</em>、<em>CETP</em>が関わり、CETPはHDLとほかのリポ蛋白の間でコレステロールと中性脂肪を交換します。リポ蛋白リパーゼ（<em>LPL</em>）は、中性脂肪の多い粒子を分解し、HDLになる表面の物質を放出します。そのため、<em>LPL</em>の活性が高いほど、HDLは高く、中性脂肪は低くなります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>HDLそのものを上げれば動脈を守れること。HDLを上げる薬の試験では、明確な利益は示されておらず、HDLの値よりも機能のほうが重要かもしれません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3691,7 +3727,8 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>乳糖耐性はMCM6内の変異で主に決まります。</p>
+<p>ラクターゼ活性持続性、つまり大人になっても乳糖を消化できる能力は、人類の最近の進化の最も明確な例の1つです。ヨーロッパ系では、主に単一のバリアント、−13910 C&gt;T（rs4988235）で決まります。これは、ラクターゼ遺伝子<em>LCT</em>の隣にある<em>MCM6</em>遺伝子にあります（Enattahほか、2002年）。T（フォワード鎖ではA）アレルは、成人でもラクターゼを働かせ続けます。</p>
+<p>ラクターゼを持ち続ける人の割合は、北西ヨーロッパの80%超から、地中海沿岸や南東ヨーロッパでは半分をかなり下回る水準まで下がります。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3727,7 +3764,7 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>成人後もLCT遺伝子を働かせます。</p>
+<p><strong>確立している点：</strong>ラクターゼは、小腸の内壁にある酵素で、乳糖をグルコースとガラクトースに分解します。ほとんどの人では、<em>LCT</em>遺伝子は離乳後にオフになります。持続性のバリアントは<em>MCM6</em>の調節領域にあり、<em>LCT</em>を働かせ続けます。消化されなかった乳糖は大腸に届き、細菌に発酵されて、膨満感、ガス、軟便を起こします。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3752,7 +3789,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>アルコール代謝はADH1BとALDH2で異なります。</p>
+<p>飲酒は中程度に遺伝し、遺伝子は、体がアルコールをどう処理するかと、どれだけ飲むかの両方に影響します。最大規模の飲酒の研究は、最大120万人を対象に、1週間の飲酒量に関する約100の遺伝子座を見つけました（Liuほか、2019年）。最もよく知られた2つのバリアントは、アルコールを分解する酵素に影響します。<em>ADH1B</em>（rs1229984）と<em>ALDH2</em>（rs671）です。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3791,7 +3828,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>アセトアルデヒドの生成と分解を担います。</p>
+<p><strong>確立している点：</strong>アルコール脱水素酵素（<em>ADH1B</em>）は、エタノールをアセトアルデヒドに変えます。アセトアルデヒドは有毒で、発がん性が知られている物質です。アルデヒド脱水素酵素（<em>ALDH2</em>）は、アセトアルデヒドを無害な酢酸に変えます。<em>ADH1B</em>が速い、または<em>ALDH2</em>が遅いと、アセトアルデヒドがたまり、不快で、飲酒が抑えられます。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>脳の報酬系とストレス系の寄与。飲酒に関するほかの遺伝子座が示唆していますが、あまり解明されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3816,7 +3854,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>ビタミンDにはGC、CYP2R1、DHCR7が影響します。</p>
+<p>血中のビタミンD（25-ヒドロキシビタミンD）は、部分的に遺伝します。ゲノムワイド研究では、<em>GC</em>（ビタミンD結合蛋白）、<em>CYP2R1</em>（25-ヒドロキシビタミンDを作る肝臓の酵素）、<em>DHCR7</em>（皮膚での前駆体）の近くのバリアントが見つかり（Wangほか、2010年）、40万人を超えるUK Biobankの研究で、100を超える遺伝子座に広がりました（Jiangほか、2018年）。ただし、一般的バリアントを合わせても、ばらつきのごく一部しか説明できません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3855,7 +3893,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>運搬と活性化に関わります。</p>
+<p><strong>確立している点：</strong>紫外線Bは、皮膚の7-デヒドロコレステロールをビタミンD3に変えます。肝臓（<em>CYP2R1</em>）はそれを25-ヒドロキシビタミンD（血液で測る形）に変え、腎臓はそれを活性型ホルモンの1,25-ジヒドロキシビタミンDに変えます。<em>GC</em>蛋白質は、これらの形を血液中で運び、組織が利用できる遊離量に影響します。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>ほかの多くの遺伝子座。主に脂質代謝と皮膚に作用すると考えられますが、メカニズムまで特定されていません。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -3880,7 +3919,7 @@
                 <div class="narrative-unit narrative-unit--gwas">
 <div class="narrative-kicker">GWASの概要</div>
 <div class="narrative-text">
-<p>鉄過剰症は主にHFE C282Yと関連します。</p>
+<p>体が鉄を吸収しすぎる遺伝性ヘモクロマトーシスは、主に<em>HFE</em>の単一バリアントC282Y（rs1800562）によって起こり、1996年に特定されました（Federほか、1996年）。北ヨーロッパ系の人の約200人に1人が2コピー持っており、南・東ヨーロッパではより低い頻度です。2つ目のバリアントH63D（rs1799945）は、はるかに一般的で、重要性ははるかに低いものです。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--gwas">
@@ -3910,7 +3949,8 @@
 <div class="narrative-unit narrative-unit--deep">
 <div class="narrative-kicker">生物学的メカニズム</div>
 <div class="narrative-text">
-<p>ヘプシジン低下で鉄の吸収が増えます。</p>
+<p><strong>確立している点：</strong>肝臓は、腸での鉄の吸収と、貯蔵からの放出を制限するホルモン、ヘプシジンを作ります。<em>HFE</em>蛋白質は、肝臓が鉄を感知してヘプシジンを作るのを助けます。C282Yバリアントは<em>HFE</em>が細胞表面に届くのを妨げ、ヘプシジンが下がって、鉄が過剰に吸収され、肝臓、心臓、膵臓、関節に徐々にたまります。</p>
+<p><strong>もっともらしいが確実性は低い点：</strong>C282Yを2コピー持っていても、過剰が起こらない人がいる理由。ほかの遺伝子や、飲酒などの生活要因が関わっています。</p>
 </div>
 </div>
 <div class="narrative-unit narrative-unit--deep">
@@ -4042,6 +4082,119 @@
               </div>
             </div>
           </div>
+        </section>
+<section class="report-section" id="s_quality">
+        <h2 class="section-heading">品質と根拠に関する注記</h2>
+        <p class="pharma-intro">本版の確認方法、2026年12月の更新で再計算した内容、2026年11月16日版から変更せず引き継いだ内容を示します。</p>
+        <h3 class="q-h">1. 生データファイル</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>項目</th><th>結果</th></tr></thead>
+        <tbody>
+        <tr><td><strong>出所と形式</strong></td><td>MyHeritageの低深度全ゲノムシーケンス（形式MHv1.0）。遺伝子型はヒト参照ゲノムbuild 37（GRCh37）の順鎖で記載。ファイル日付は2026年6月13日（UTC）。</td></tr>
+        <tr><td><strong>内容</strong></td><td>遺伝子型584,898行、異なる位置584,894か所（4か所は重複）。X染色体は24,045行。Y染色体とミトコンドリアの行はありません。</td></tr>
+        <tr><td><strong>性別の確認</strong></td><td>X染色体にヘテロ接合はなく、男性として整合します。</td></tr>
+        <tr><td><strong>完全性</strong></td><td>欠損はありません。常染色体の約18.7%がヘテロ接合です。</td></tr>
+        <tr><td><strong>アレルの向き</strong></td><td>11月16日版で確認可能な全座位のアレルを研究側と照合しました（2,036件中2,036件が一致）。A/TとC/Gは文字だけでは鎖を確認できないため、再計算では頻度が参照パネルと合う場合のみ残しています（注5）。</td></tr>
+        <tr><td><strong>限界</strong></td><td>遺伝子型アレイではなく低深度シーケンスのファイルで、個々の判定に品質値はありません。親子トリオ確認（注3）で主要座位に矛盾はありませんでしたが、全判定の正しさを証明するものではありません。</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">2. 再計算した内容と引き継いだ内容</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>対象</th><th>状態</th><th>根拠</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLコレステロール、中性脂肪、BMI、身長</strong></td><td>再計算（2026年12月）</td><td>Pan-UKB欧州系研究、LDクランピング、統合欧州参照集団で評価。注3〜6で監査。</td></tr>
+        <tr><td><strong>その他の形質・疾患カード</strong></td><td>引き継ぎ</td><td>11月16日版のスコアと遺伝子型（GWAS Catalogの座位をトスカーナの頻度で中心化）。今回の監査は適用していません。</td></tr>
+        <tr><td><strong>HDLスコア（中性脂肪カード）、APOEマーカー、薬物応答遺伝子、ClinVar確認、生活習慣マーカー</strong></td><td>引き継ぎ</td><td>11月16日版から変更ありません。</td></tr>
+        <tr><td><strong>目・髪・肌の色（IrisPlex 2011モデル）</strong></td><td>引き継ぎ（更新予定）</td><td>公式のHIrisPlex-S解析はまだ実施していません。</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">3. 11月16日版の監査と家族確認</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>確認項目</th><th>結果</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLカード</strong></td><td>変更：典型的（z -0.04、79座位、トスカーナ参照のみ）から高い区分（z約+1.5、389座位、統合参照）へ。原因は特定していません（注4）。</td></tr>
+        <tr><td><strong>中性脂肪・BMI・身長のカード</strong></td><td>方向は11月版と一致します（当時のz +0.90、-0.15、-2.16、現在は約+0.8、約0、約-2.5）。中性脂肪は少数の座位に依存し、BMIは定まらず、身長は単一の値ではなく低い区分と範囲で示します。</td></tr>
+        <tr><td><strong>遺伝子型の整合性</strong></td><td>スコアに使う5,636件（389 + 718 + 940 + 3,589）はすべてファイルにあり、欠損や不整合はなく、生データとの相違は0件です。</td></tr>
+        <tr><td><strong>親子トリオ確認</strong></td><td>各形質で影響の大きい上位32座位を親子トリオで確認しました。重複を除く125座位は3人全員で判定でき、メンデル遺伝の矛盾は0件でした。</td></tr>
+        <tr><td><strong>兄弟との比較</strong></td><td>同じ座位とアレルで評価し、5,636件すべてが兄弟両方で判定できました。以下は指数の生の差です。</td></tr>
+        </tbody>
+        </table></div>
+        <div class="audit-wrap"><p style="font-size:.84rem;margin:6px 0">β重み付き指数の生の差（あなた − 兄弟。正の値はあなたが高いことを示します）。各モデル固有の単位であり、パーセンタイル、実測値、臨床結果ではなく、形質間で比較できません。</p></div><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>形質</th><th>座位数</th><th>あなた − 兄弟（生の単位）</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLコレステロール</strong></td><td>389</td><td>+0.464</td></tr>
+        <tr><td><strong>中性脂肪</strong></td><td>718</td><td>+1.265</td></tr>
+        <tr><td><strong>BMI</strong></td><td>940</td><td>-0.096</td></tr>
+        <tr><td><strong>身長</strong></td><td>3,589</td><td>-0.203（統合参照のSDで約-0.24）</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">4. 再計算した4スコアの頑健性</h3><p style="font-size:.9rem">すべての代替ルール、各参照パネル、染色体を1本ずつ除く方法で再計算しました。表はz（座位数）です。カードのパーセンタイル範囲はこの確認に基づきます。</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>形質</th><th>主要</th><th>厳格な代理（r² ≥ 0.8）</th><th>r&sup2; &ge; 0.6</th><th>最も緩い条件（r² ≥ 0.3）</th><th>統合パネルのr²のみ</th><th>座位間の除去なし</th><th>頻度確認なし</th><th>以前の固定ルール（両パネル）</th><th>以前の固定ルール（統合）</th><th>ファイル上のリード変異のみ</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLコレステロール</strong></td><td>+1.53 (389)</td><td>+1.39 (260)</td><td>+1.40 (352)</td><td>+1.31 (493)</td><td>+1.60 (400)</td><td>+1.60 (439)</td><td>+1.53 (390)</td><td>+1.52 (280)</td><td>+1.51 (292)</td><td>+1.69 (97)</td></tr>
+        <tr><td><strong>中性脂肪</strong></td><td>+0.77 (718)</td><td>+0.84 (461)</td><td>+0.68 (626)</td><td>+0.86 (916)</td><td>+0.89 (745)</td><td>+0.79 (799)</td><td>+0.79 (719)</td><td>+1.09 (491)</td><td>+1.21 (513)</td><td>+1.02 (151)</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.04 (940)</td><td>-0.96 (551)</td><td>-0.37 (814)</td><td>-0.48 (1,148)</td><td>-0.14 (958)</td><td>-0.09 (976)</td><td>-0.04 (940)</td><td>-1.17 (566)</td><td>-0.77 (586)</td><td>-0.16 (135)</td></tr>
+        <tr><td><strong>身長</strong></td><td>-2.54 (3,589)</td><td>-1.42 (2,212)</td><td>-2.25 (3,159)</td><td>-2.19 (4,648)</td><td>-2.51 (3,699)</td><td>-2.60 (3,926)</td><td>-2.54 (3,589)</td><td>-1.54 (2,335)</td><td>-1.59 (2,433)</td><td>-1.14 (684)</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>参照パネル別</strong>（主要ルール、z）：</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>形質</th><th>統合（313）</th><th>トスカーナ＋イベリア</th><th>ユタの欧州系</th><th>イベリア</th><th>トスカーナ</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLコレステロール</strong></td><td>+1.53</td><td>+1.55</td><td>+1.50</td><td>+1.52</td><td>+1.66</td></tr>
+        <tr><td><strong>中性脂肪</strong></td><td>+0.77</td><td>+0.73</td><td>+0.84</td><td>+0.84</td><td>+0.63</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.04</td><td>+0.00</td><td>-0.17</td><td>+0.06</td><td>-0.04</td></tr>
+        <tr><td><strong>身長</strong></td><td>-2.54</td><td>-2.44</td><td>-2.88</td><td>-2.31</td><td>-2.51</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>染色体を1本ずつ除外</strong>（統合参照）。集中度検定は染色体ごとのスコアを参照モデルと比べます。pが小さければ1本の染色体が支配的です。</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>形質</th><th>染色体除外時のzの範囲</th><th>負に傾く染色体</th><th>集中度検定p</th><th>最大の染色体|z|（p）</th><th>重みなし効果アレル数z</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLコレステロール</strong></td><td>+1.29 to +1.69</td><td>7 of 21</td><td>0.56</td><td>2.04 (p 0.60)</td><td>+2.11</td></tr>
+        <tr><td><strong>中性脂肪</strong></td><td>+0.37 to +1.11</td><td>10 of 22</td><td>0.51</td><td>2.13 (p 0.55)</td><td>+0.13</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.36 to +0.36</td><td>10 of 22</td><td>0.93</td><td>2.04 (p 0.60)</td><td>-0.41</td></tr>
+        <tr><td><strong>身長</strong></td><td>-2.77 to -2.11</td><td>14 of 22</td><td>0.45</td><td>1.85 (p 0.77)</td><td>-1.99</td></tr>
+        </tbody>
+        </table></div>
+        <p style="font-size:.9rem"><strong>根拠の質ごとのスコア</strong>（z、座位数）：リード変異がファイルにある座位、近い代理、弱い代理の順。</p><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>形質</th><th>直接判定</th><th>代理 r² ≥ 0.8</th><th>代理 r² 0.65-0.8</th><th>代理 r² 0.5-0.65</th></tr></thead>
+        <tbody>
+        <tr><td><strong>LDLコレステロール</strong></td><td>+1.69 (97)</td><td>+0.33 (150)</td><td>+1.31 (74)</td><td>+0.14 (68)</td></tr>
+        <tr><td><strong>中性脂肪</strong></td><td>+1.02 (151)</td><td>+0.06 (292)</td><td>-1.11 (126)</td><td>+1.55 (149)</td></tr>
+        <tr><td><strong>BMI</strong></td><td>-0.16 (135)</td><td>-1.24 (409)</td><td>+1.44 (190)</td><td>+0.91 (206)</td></tr>
+        <tr><td><strong>身長</strong></td><td>-1.14 (684)</td><td>-0.99 (1,483)</td><td>-2.00 (716)</td><td>-2.63 (706)</td></tr>
+        </tbody>
+        </table></div><p style="font-size:.9rem"><strong>確認結果の読み方。</strong>どの確認でもLDLは高い区分、身長は平均を大きく下回ります（主要ルールでは第10パーセンタイル未満、直接判定マーカーのみでは約13）。中性脂肪は典型的からやや高めの範囲です。BMIは、根拠の強い座位が低め、弱い代理が高めを示すため定まりません。身長の傾きはどの染色体や群を除いても残り、ゲノム全体に広がっています。これは本当に低い遺伝的傾向でも、研究集団・参照パネル・祖先の違いによる系統的なずれでも起こり得て、区別できません。一貫性の診断であり、偏りがない証明ではありません。</p>
+        <h3 class="q-h">5. 再計算（中心化）スコアの方法</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>手順</th><th>内容</th></tr></thead>
+        <tbody>
+        <tr><td><strong>出所</strong></td><td>Pan-UKBの欧州系、男女合算、逆順位正規化形質：LDL（30780）、中性脂肪（30870）、BMI（21001）、身長（50）。効果量は代替アレル1個あたりです。</td></tr>
+        <tr><td><strong>選択</strong></td><td>ゲノム全体で有意（p ≤ 5e-8）な変異。信頼度の低い行は除外：42,735（LDL）、76,593（中性脂肪）、79,322（BMI）、354,358（身長）。クランピングは一塩基変異のみ。</td></tr>
+        <tr><td><strong>使用可能な範囲</strong></td><td>584,898行のうち約500,000行。X染色体、挿入欠失、解決できない多アレル部位、低信頼行、頻度0.40〜0.60のA/T・C/Gは除外。</td></tr>
+        <tr><td><strong>クランピング</strong></td><td>313人の統合参照で有意な順に実施。リード変異は1 Mb以内でr² ≥ 0.1の変異を除きます。</td></tr>
+        <tr><td><strong>座位の代表</strong></td><td>使用可能ならリード変異、なければ250 kb以内でr²（統合とトスカーナ＋イベリアの低い方）が最も高く0.5以上の変異を、その効果量で使います。</td></tr>
+        <tr><td><strong>二重計上の回避</strong></td><td>1 Mb以内の採用済み変異とのr²が両パネルで0.1未満の場合のみ採用します。計算できない組は独立とみなしません。違反があれば解析を停止します。</td></tr>
+        <tr><td><strong>頻度確認</strong></td><td>統合参照との頻度差が0.10超の変異は印を付け、ユタのパネルとも0.10超異なる場合のみ除外します。</td></tr>
+        <tr><td><strong>中心化</strong></td><td>位相化した参照ハプロタイプから染色体ごとに作った仮想の10,000人と比較します（313人：ユタ99、イベリア107、トスカーナ107）。順位は経験的パーセンタイルで、zは目安です。</td></tr>
+        <tr><td><strong>区分と不確かさ</strong></td><td>区分：低い（第10パーセンタイル未満）、やや低い（10〜25）、平均的（25〜75）、やや高い（75〜90）、高い（90超）。参照313人を再抽出した95%区間は参照の抽出誤差のみを示します。区間：LDL 93.5〜96.7、中性脂肪 74.7〜81.8、BMI 42.9〜52.7、身長 0.2〜1.0。</td></tr>
+        <tr><td><strong>網羅率</strong></td><td>捉えた信号（分散加重）：LDL 46%、中性脂肪 40%、BMI 54%、身長 36%。使える指標のない座位とまれな変異が主な欠落で、部分的な指数です。</td></tr>
+        <tr><td><strong>再現性</strong></td><td>染色体除外解析は5つの参照すべてで主要スコアを正確に再現しました。プログラムは使用前に自己テストに合格しています。</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">6. 参照の範囲と頻度資源</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>項目</th><th>詳細</th></tr></thead>
+        <tbody>
+        <tr><td><strong>参照の人々</strong></td><td>1000 Genomesの313人：ユタ99（CEU）、イベリア107（IBS）、トスカーナ107（TSI）。</td></tr>
+        <tr><td><strong>祖先の適合</strong></td><td>1000 Genomesにブルガリアのパネルはありません。身長の平均はパネル間で標準偏差の半分以上異なるため、順位はパネルに左右されます。</td></tr>
+        <tr><td><strong>研究集団</strong></td><td>Pan-UKBの欧州系結果は主に英国の参加者に基づき、南東欧には正確に当てはまらない可能性があります。</td></tr>
+        <tr><td><strong>未使用</strong></td><td>ブルガリア人の頻度（gnomAD v2.1）による追加確認は実施していません。</td></tr>
+        </tbody>
+        </table></div>
+        <h3 class="q-h">7. 資源とバージョン</h3><div class="audit-wrap"><table class="audit-table">
+        <thead><tr><th>資源</th><th>用途</th></tr></thead>
+        <tbody>
+        <tr><td><strong>Pan-UKB欧州系要約統計</strong></td><td>LDL、中性脂肪、BMI、身長のスコア（30780、30870、21001、50）。</td></tr>
+        <tr><td><strong>1000 Genomes Phase 3（GRCh37）の313人</strong></td><td>連鎖不平衡、代理の選択、アレル頻度、仮想参照集団。</td></tr>
+        <tr><td><strong>GWAS Catalog、ClinVar、文献確認</strong></td><td>その他のカード（スコアと遺伝子型は11月16日版のまま）。「GWASの概要」「生物学的メカニズム」「解釈と限界」は12月に追加し、30枚では最初の2項目を兄弟のガイドの一般解説に置き換え、23枚では一般知識に基づき拡充しました。これらは出典で再確認していません。</td></tr>
+        <tr><td><strong>解析プログラム</strong></td><td>Pan-UKBスコア計算v2、染色体除外検証v1、トリオ・兄弟比較スクリプト（解析ファイルと共に保管）。</td></tr>
+        </tbody>
+        </table></div>
         </section>
       </div>
     </div>
